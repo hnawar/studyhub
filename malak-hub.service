@@ -1,0 +1,20 @@
+[Unit]
+Description=Malak's Year 8 Revision Hub (Coombe Girls' School)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/hatemnawar/dev/Tottoss
+Environment="HUB_DOMAIN=home.nawar.biz"
+Environment="HUB_PORT=3344"
+ExecStart=/home/hatemnawar/dev/Tottoss/start.sh
+Restart=always
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=default.target

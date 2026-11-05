@@ -1,0 +1,859 @@
+{
+  "subject": {
+    "id": "science",
+    "name": "Science (Biology, Chemistry & Physics)",
+    "icon": "🔬",
+    "color": "#059669",
+    "description": "Coombe Girls' Year 8 Science (Topics 1–11): Earth & Atmosphere, Energy/Power/Circuits, Digestion, Heating & Cooling, Acids & Alkalis, Plants, Engineering, Reaction of Metals, Speed, Interdependence, and Space",
+    "display_order": 2
+  },
+  "topics": [
+    {
+      "id": "sci-t1-earth-atmosphere",
+      "name": "Topic 1 (Chemistry): Earth and Atmosphere",
+      "summary": "Structure of the Earth, igneous/sedimentary/metamorphic rocks, the rock cycle, the carbon cycle, and the greenhouse effect.",
+      "key_points": [
+        "The Earth's structure from outside in: Crust (thin rocky outer layer), Mantle (semi-solid rock with convection currents), Outer Core (liquid iron/nickel), Inner Core (solid iron/nickel).",
+        "Three rock types: Igneous (cooled magma/lava — intrusive cools slowly with large crystals like granite; extrusive cools fast with small crystals like basalt), Sedimentary (compacted & cemented layers of sediment, often containing fossils like limestone/sandstone), Metamorphic (changed by intense heat & pressure without melting, like marble/slate).",
+        "Earth's modern atmosphere is approximately 78% Nitrogen, 21% Oxygen, ~0.9% Argon, and ~0.04% Carbon dioxide (plus water vapour).",
+        "The Carbon Cycle: Photosynthesis removes CO2 from the atmosphere; Respiration, Decomposition, and Combustion (burning fossil fuels) release CO2 back into the atmosphere."
+      ],
+      "reference_table": [
+        { "term": "Igneous Rock", "detail": "Cooled magma/lava; slow cooling = large crystals (granite), fast = small crystals (basalt)" },
+        { "term": "Sedimentary Rock", "detail": "Layers compacted & cemented over time; porous, soft, can contain fossils" },
+        { "term": "Metamorphic Rock", "detail": "Formed by heat & pressure (e.g. limestone → marble, mudstone → slate)" },
+        { "term": "Atmosphere Composition", "detail": "78% Nitrogen, 21% Oxygen, ~0.9% Argon, 0.04% Carbon dioxide" }
+      ],
+      "exam_tip": "Gigi's Tip: Remember why intrusive igneous rocks have BIG crystals: magma trapped underground cools SLOWLY, giving crystals more time to grow!",
+      "display_order": 1
+    },
+    {
+      "id": "sci-t2-energy-power-circuits",
+      "name": "Topic 2 (Physics): Energy, Power & Electrical Circuits",
+      "summary": "Energy stores and transfers, electrical power (Watts) and kWh cost, series vs parallel circuits, current, voltage, and resistance.",
+      "key_points": [
+        "Power is the rate of energy transfer: Power (W) = Energy transferred (J) ÷ Time (s), so Energy (J) = Power (W) × Time (s). 1 kilowatt (kW) = 1,000 W.",
+        "Household electricity is billed in kilowatt-hours (kWh): Energy (kWh) = Power (kW) × Time (hours).",
+        "In a SERIES circuit, current (Amps, measured in series with an ammeter) is the SAME everywhere, and voltage (Volts, measured in parallel with a voltmeter) is shared between components.",
+        "In a PARALLEL circuit, current splits across branches and voltage across each branch equals the supply voltage.",
+        "Ohm's Law relationship: Potential difference V = Current I × Resistance R (V = I × R)."
+      ],
+      "reference_table": [
+        { "term": "Power Equation", "detail": "Power (W) = Energy (J) ÷ Time (s)" },
+        { "term": "Ohm's Law", "detail": "Voltage (V) = Current (A) × Resistance (Ω)" },
+        { "term": "Series Circuit Rules", "detail": "Current is the same everywhere; Voltage is shared" },
+        { "term": "Parallel Circuit Rules", "detail": "Current splits at junctions; Voltage is the same across each branch" }
+      ],
+      "exam_tip": "Gigi's Tip: An Ammeter is always connected in SERIES (in the loop), while a Voltmeter is always connected in PARALLEL (hugging the component)!",
+      "display_order": 2
+    },
+    {
+      "id": "sci-t3-digestion",
+      "name": "Topic 3 (Biology): Digestion & Nutrition",
+      "summary": "Nutrients in a balanced diet, chemical food tests, organs of the digestive system, digestive enzymes, and villi adaptations.",
+      "key_points": [
+        "Chemical Food Tests: Iodine turns orange-brown → blue-black for Starch; Benedict's solution (heated) turns blue → brick-red for Reducing Sugars; Biuret solution turns blue → lilac/purple for Protein; Ethanol emulsion turns cloudy white for Lipids (fats).",
+        "Enzymes are biological catalysts: Amylase (carbohydrase) breaks down starch → simple sugars; Protease breaks down proteins → amino acids; Lipase breaks down lipids → fatty acids and glycerol.",
+        "Bile is made in the LIVER, stored in the GALL BLADDER, and released into the small intestine to neutralise stomach acid and emulsify fats into tiny droplets.",
+        "Villi in the small intestine have a large surface area, walls only one cell thick, and a rich network of blood capillaries for fast absorption."
+      ],
+      "reference_table": [
+        { "term": "Starch Test", "detail": "Iodine solution → turns blue-black" },
+        { "term": "Sugar Test", "detail": "Benedict's solution + heat → turns brick-red (or orange/green)" },
+        { "term": "Protein Test", "detail": "Biuret solution → turns purple / lilac" },
+        { "term": "Digestive Enzymes", "detail": "Amylase (starch→sugar), Protease (protein→amino acids), Lipase (lipids→fatty acids + glycerol)" }
+      ],
+      "exam_tip": "Gigi's Tip: Bile is NOT an enzyme! It emulsifies fats (breaks large fat globules into tiny droplets to increase surface area for lipase) and neutralises stomach acid.",
+      "display_order": 3
+    },
+    {
+      "id": "sci-t4-heating-cooling",
+      "name": "Topic 4 (Physics): Heating and Cooling",
+      "summary": "Temperature vs thermal energy, conduction in solids, convection in fluids, infrared radiation, evaporation, and insulation.",
+      "key_points": [
+        "Temperature measures the average kinetic energy of particles (°C), whereas thermal energy (J) depends on both temperature and the total mass/number of particles.",
+        "Conduction occurs mainly in solids: vibrating particles collide with neighbours and transfer kinetic energy. Metals are the best conductors because they have delocalised (free) electrons.",
+        "Convection occurs in fluids (liquids and gases): heated fluid expands, becomes LESS dense, and rises; cooler, denser fluid sinks to take its place, forming a convection current.",
+        "Infrared Radiation transfers thermal energy as electromagnetic waves and is the ONLY method that can travel through a vacuum (space). Matt black surfaces are the best emitters and absorbers; shiny silver surfaces are the best reflectors."
+      ],
+      "reference_table": [
+        { "term": "Conduction", "detail": "Particle vibrations & free electrons in solids (metals conduct best)" },
+        { "term": "Convection", "detail": "Warm fluid expands → becomes less dense → rises in liquids & gases" },
+        { "term": "Infrared Radiation", "detail": "Electromagnetic waves; requires NO particles (works in a vacuum)" },
+        { "term": "Matt Black vs Shiny Silver", "detail": "Matt black = best absorber/emitter; Shiny silver = best reflector / poorest emitter" }
+      ],
+      "exam_tip": "Gigi's Tip: Never say 'heat rises' or 'individual particles expand'! Say: 'the heated fluid expands because particles move further apart, so the fluid becomes LESS DENSE and rises'.",
+      "display_order": 4
+    },
+    {
+      "id": "sci-t5-acid-alkali",
+      "name": "Topic 5 (Chemistry): Acids and Alkalis",
+      "summary": "The pH scale, Universal Indicator and litmus, neutralisation reactions, naming salts, and reactions of acids with metals and carbonates.",
+      "key_points": [
+        "The pH scale runs from 0 to 14: pH 0–6 is acidic (red/orange/yellow in Universal Indicator), pH 7 is neutral (green), and pH 8–14 is alkaline (blue/purple).",
+        "Neutralisation: Acid + Alkali (or Base) → Salt + Water.",
+        "Naming salts: Hydrochloric acid makes CHLORIDE salts; Sulfuric acid makes SULFATE salts; Nitric acid makes NITRATE salts.",
+        "Metal Carbonate + Acid → Salt + Water + Carbon dioxide gas (turns limewater cloudy)."
+      ],
+      "reference_table": [
+        { "term": "pH Scale with Universal Indicator", "detail": "Strong acid = Red (pH 1) | Neutral = Green (pH 7) | Strong alkali = Purple (pH 14)" },
+        { "term": "Acid + Alkali", "detail": "Salt + Water (Neutralisation)" },
+        { "term": "Acid + Metal Carbonate", "detail": "Salt + Water + Carbon dioxide" },
+        { "term": "Acid → Salt Name", "detail": "Hydrochloric → chloride | Sulfuric → sulfate | Nitric → nitrate" }
+      ],
+      "exam_tip": "Gigi's Tip: To name a salt, take the first word from the metal/alkali (e.g. Copper oxide) and the second word from the acid (e.g. Sulfuric acid) → Copper sulfate!",
+      "display_order": 5
+    },
+    {
+      "id": "sci-t6-plants",
+      "name": "Topic 6 (Biology): Plants & Photosynthesis",
+      "summary": "Photosynthesis equation, limiting factors, leaf structure and adaptations, stomata, xylem/phloem, and plant mineral deficiencies.",
+      "key_points": [
+        "Photosynthesis word equation: Carbon dioxide + Water → (light & chlorophyll) → Glucose + Oxygen.",
+        "Leaf adaptations: Broad and flat (large surface area), palisade mesophyll layer packed with chloroplasts near the top, waxy cuticle to reduce water loss, and stomata on the lower epidermis for gas exchange.",
+        "Xylem vessels transport water and dissolved mineral ions upwards from roots to leaves; Phloem tubes transport dissolved sugars (sucrose) up and down the plant.",
+        "Essential plant minerals: Nitrates are needed to make amino acids and proteins for growth (deficiency = stunted growth); Magnesium is needed to make chlorophyll (deficiency = yellow leaves / chlorosis)."
+      ],
+      "reference_table": [
+        { "term": "Photosynthesis", "detail": "Carbon dioxide + Water → Glucose + Oxygen (in chloroplasts)" },
+        { "term": "Palisade Mesophyll Cell", "detail": "Tall, packed with chloroplasts near upper surface of leaf" },
+        { "term": "Nitrate Ions", "detail": "Needed to make amino acids / proteins for cell growth" },
+        { "term": "Magnesium Ions", "detail": "Needed to make green chlorophyll (lack causes yellow leaves)" }
+      ],
+      "exam_tip": "Gigi's Tip: Remember M for Magnesium = Makes leaves green (chlorophyll), and N for Nitrates = Needed for proteins & new growth!",
+      "display_order": 6
+    },
+    {
+      "id": "sci-t7-engineering",
+      "name": "Topic 7 (Physics): Engineering — Forces, Springs, Moments & Pressure",
+      "summary": "Hooke's Law and elastic deformation, turning moments and levers, and pressure in solids, liquids, and gases.",
+      "key_points": [
+        "Hooke's Law: The extension of a spring is directly proportional to the force applied (F = k × e), up until the elastic limit (limit of proportionality).",
+        "Moment of a force (turning effect): Moment (Nm) = Force (N) × Perpendicular distance from the pivot (m).",
+        "Principle of Moments (for a balanced seesaw/beam): Total clockwise moment = Total anticlockwise moment.",
+        "Pressure on a solid surface: Pressure (Pa or N/m²) = Force (N) ÷ Area (m²). Liquid pressure increases with depth because of the greater weight of water above."
+      ],
+      "reference_table": [
+        { "term": "Hooke's Law", "detail": "Force (N) = Spring constant (k) × Extension (e)" },
+        { "term": "Extension of a spring", "detail": "Stretched length − Original unstretched length" },
+        { "term": "Moment of a Force", "detail": "Moment (Nm) = Force (N) × Perpendicular distance to pivot (m)" },
+        { "term": "Pressure Formula", "detail": "Pressure = Force ÷ Area" }
+      ],
+      "exam_tip": "Gigi's Tip: Extension is NOT the total length of the spring! Always subtract the original unstretched length from the new stretched length to find extension.",
+      "display_order": 7
+    },
+    {
+      "id": "sci-t8-reaction-of-metals",
+      "name": "Topic 8 (Chemistry): Reactions of Metals",
+      "summary": "The Reactivity Series, reactions of metals with oxygen, water and dilute acids, displacement reactions, and metal extraction.",
+      "key_points": [
+        "Reactivity Series (most to least reactive): Potassium, Sodium, Lithium, Calcium, Magnesium, Aluminium, (Carbon), Zinc, Iron, Tin, Lead, (Hydrogen), Copper, Silver, Gold.",
+        "Metal + Oxygen → Metal Oxide (oxidation). Metal + Water → Metal Hydroxide + Hydrogen gas (for very reactive metals like K, Na, Li, Ca). Metal + Acid → Salt + Hydrogen gas.",
+        "Displacement Rule: A MORE reactive metal will displace a LESS reactive metal from a compound or solution (e.g. Magnesium + Copper sulfate → Magnesium sulfate + Copper).",
+        "Metals LESS reactive than Carbon (such as Zinc, Iron, Lead, Copper) can be extracted from their ores by reduction with Carbon; metals MORE reactive than Carbon require electrolysis."
+      ],
+      "reference_table": [
+        { "term": "Metal + Acid", "detail": "Salt + Hydrogen gas (squeaky pop with lit splint)" },
+        { "term": "Alkali Metal + Water", "detail": "Metal Hydroxide + Hydrogen gas" },
+        { "term": "Displacement Reaction", "detail": "More reactive metal displaces less reactive metal from its salt" },
+        { "term": "Extracting Iron (Blast Furnace)", "detail": "Iron oxide + Carbon → Iron + Carbon dioxide (since Carbon > Iron)" }
+      ],
+      "exam_tip": "Gigi's Tip: Copper, Silver, and Gold are below Hydrogen in the reactivity series, so they DO NOT react with dilute acids at all!",
+      "display_order": 8
+    },
+    {
+      "id": "sci-t9-speed",
+      "name": "Topic 9 (Physics): Speed & Motion Graphs",
+      "summary": "Calculating speed, distance and time, interpreting distance-time graphs, and relative speed.",
+      "key_points": [
+        "Speed (m/s) = Distance travelled (m) ÷ Time taken (s). Rearranged: Distance = Speed × Time, and Time = Distance ÷ Speed.",
+        "On a Distance-Time Graph: a flat horizontal line means the object is STATIONARY (stopped); a straight sloped line means CONSTANT speed; a steeper gradient means FASTER speed.",
+        "The gradient (steepness = change in distance ÷ change in time) of a distance-time graph equals the speed.",
+        "Relative motion: When two objects move in OPPOSITE directions (towards each other), add their speeds; when moving in the SAME direction, subtract their speeds."
+      ],
+      "reference_table": [
+        { "term": "Speed Equation", "detail": "Speed = Distance ÷ Time (standard unit: m/s)" },
+        { "term": "Horizontal line on Distance-Time graph", "detail": "Object is stationary (speed = 0 m/s)" },
+        { "term": "Gradient of Distance-Time graph", "detail": "Speed (steeper line = higher speed)" },
+        { "term": "Relative speed (opposite directions)", "detail": "Speed A + Speed B" }
+      ],
+      "exam_tip": "Gigi's Tip: On a distance-time graph, a curve getting steeper means the object is accelerating (speeding up), while a flat line means it has stopped!",
+      "display_order": 9
+    },
+    {
+      "id": "sci-t10-interdependence",
+      "name": "Topic 10 (Biology): Interdependence & Ecosystems",
+      "summary": "Food chains and webs, interdependence, predator-prey cycles, bioaccumulation, quadrats, and biodiversity.",
+      "key_points": [
+        "Producers (green plants/algae) make glucose via photosynthesis at the start of every food chain; arrows in a food chain show the direction of ENERGY transfer.",
+        "Interdependence means organisms in an ecosystem depend on each other for food, shelter, pollination, and seed dispersal — a change in one population affects others.",
+        "Bioaccumulation is the build-up of persistent toxins (like insecticides or mercury) along a food chain, reaching toxic levels in top (apex) predators.",
+        "Ecologists estimate plant populations using random sampling with a QUADRAT (a square frame of known area, e.g. 0.25 m² or 1 m²)."
+      ],
+      "reference_table": [
+        { "term": "Arrows in a Food Chain", "detail": "Show the direction of ENERGY transfer (eaten by)" },
+        { "term": "Producer → Primary → Secondary Consumer", "detail": "Photosynthetic organism → Herbivore → Carnivore/Omnivore" },
+        { "term": "Quadrat Sampling", "detail": "Placed randomly using coordinates to estimate population size" },
+        { "term": "Bioaccumulation", "detail": "Persistent toxins concentrate up the food chain in apex predators" }
+      ],
+      "exam_tip": "Gigi's Tip: When using quadrats to estimate a population across a field, always place quadrats RANDOMLY (using random coordinates) to avoid bias!",
+      "display_order": 10
+    },
+    {
+      "id": "sci-t11-space",
+      "name": "Topic 11 (Physics): Space, Gravity & Seasons",
+      "summary": "Mass vs weight (W = mg), the Solar System, day/night and seasons (Earth's 23.5° tilt), light years, and galaxies.",
+      "key_points": [
+        "Mass (kg) is the amount of matter in an object and stays constant everywhere; Weight (N) is the force of gravity acting on that mass: Weight (N) = Mass (kg) × Gravitational field strength g (N/kg).",
+        "On Earth, g ≈ 9.8 N/kg (often rounded to 10 N/kg at KS3). On the Moon, g ≈ 1.6 N/kg because the Moon has less mass than Earth.",
+        "Earth spins on its axis once every 24 hours (causing day and night) and orbits the Sun once every 365.25 days.",
+        "Seasons are caused by the Earth's 23.5° axial tilt (NOT Earth's distance from the Sun!): when the Northern Hemisphere tilts towards the Sun, the UK has summer with longer days and more concentrated sunlight.",
+        "A light year is the DISTANCE light travels in one year (approx. 9.5 trillion km)."
+      ],
+      "reference_table": [
+        { "term": "Weight Formula", "detail": "Weight (N) = Mass (kg) × Gravitational field strength g (N/kg)" },
+        { "term": "Mass vs Weight", "detail": "Mass (kg) never changes; Weight (N) changes with gravity" },
+        { "term": "Cause of Seasons", "detail": "Earth's 23.5° tilted axis as it orbits the Sun" },
+        { "term": "Light Year", "detail": "A measure of DISTANCE (how far light travels in 1 year), NOT time" }
+      ],
+      "exam_tip": "Gigi's Tip: Trap alert! A 'light year' measures DISTANCE, not time — and seasons happen because of Earth's 23.5° tilt, NOT because Earth gets closer to the Sun!",
+      "display_order": 11
+    }
+  ],
+  "questions": [
+    {
+      "id": "sci-t1-q1",
+      "topic_id": "sci-t1-earth-atmosphere",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "Which gas makes up approximately 78% of the Earth's modern atmosphere?",
+      "options": ["Nitrogen", "Oxygen", "Carbon dioxide", "Argon"],
+      "answer": "Nitrogen",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Earth's atmosphere is 78% Nitrogen, 21% Oxygen, ~0.9% Argon, and ~0.04% Carbon dioxide.",
+      "explanation": "Nitrogen is the most abundant gas in Earth's atmosphere at about 78%, followed by Oxygen at 21%."
+    },
+    {
+      "id": "sci-t1-q2",
+      "topic_id": "sci-t1-earth-atmosphere",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Why does granite (an intrusive igneous rock) have much larger crystals than basalt (an extrusive igneous rock)?",
+      "options": [
+        "Granite forms from magma that cools slowly underground, giving crystals more time to grow",
+        "Granite forms from lava that cools rapidly on the Earth's surface after an explosive volcanic eruption",
+        "Granite forms from layers of shell fragments and mud compressed under high pressure at the sea floor",
+        "Granite forms when existing limestone recrystallises under intense tectonic heat and directed pressure"
+      ],
+      "answer": "Granite forms from magma that cools slowly underground, giving crystals more time to grow",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Slow cooling of magma underground (intrusive) forms large crystals; rapid cooling of lava on the surface (extrusive) forms small crystals.",
+      "explanation": "Insulated by surrounding rock underground, magma cools slowly so mineral crystals grow large."
+    },
+    {
+      "id": "sci-t1-q3",
+      "topic_id": "sci-t1-earth-atmosphere",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "Which type of rock (igneous, sedimentary, or metamorphic) is formed from layers of sediment compacted and cemented over millions of years and often contains fossils?",
+      "options": [],
+      "answer": "Sedimentary",
+      "accepted_answers": ["sedimentary", "sedimentary rock", "sedimentary rocks"],
+      "required_keywords": ["sedimentary"],
+      "key_point": "Sedimentary rocks form by deposition, compaction, and cementation of sediment layers and are the main rock type containing fossils.",
+      "explanation": "Dead organisms trapped in layers of mud or sand become fossilised as sedimentary rock forms without the extreme heat that destroys fossils in igneous or metamorphic rocks."
+    },
+    {
+      "id": "sci-t2-q1",
+      "topic_id": "sci-t2-energy-power-circuits",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "In a SERIES circuit containing a battery and three bulbs, what is true about the electric current?",
+      "options": [
+        "The current is the same at every point in the circuit",
+        "The current splits equally between each parallel branch",
+        "The current decreases progressively after passing each bulb",
+        "The current increases as electrons accelerate back to the cell"
+      ],
+      "answer": "The current is the same at every point in the circuit",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "In a series circuit there is only one loop, so current (Amps) is the same everywhere.",
+      "explanation": "Charge is conserved around a single loop, so an ammeter placed anywhere in a series circuit gives the same reading."
+    },
+    {
+      "id": "sci-t2-q2",
+      "topic_id": "sci-t2-energy-power-circuits",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "A kettle has a power rating of 2,000 W. How much energy in Joules does it transfer in 30 seconds? (Write the number only).",
+      "options": [],
+      "answer": "60000",
+      "accepted_answers": ["60000", "60,000", "60000 J", "60 kJ"],
+      "required_keywords": [],
+      "key_point": "Energy transferred (J) = Power (W) × Time (s).",
+      "explanation": "E = P × t = 2,000 W × 30 s = 60,000 J (or 60 kJ)."
+    },
+    {
+      "id": "sci-t2-q3",
+      "topic_id": "sci-t2-energy-power-circuits",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "A lamp has a resistance of 8 Ω and a current of 3 A flowing through it. Calculate the potential difference (voltage) across the lamp in Volts (write the number only).",
+      "options": [],
+      "answer": "24",
+      "accepted_answers": ["24", "24 V", "24V", "24 volts"],
+      "required_keywords": [],
+      "key_point": "Potential difference V = Current I × Resistance R.",
+      "explanation": "V = I × R = 3 A × 8 Ω = 24 V."
+    },
+    {
+      "id": "sci-t3-q1",
+      "topic_id": "sci-t3-digestion",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "Which chemical reagent is used to test food for protein, turning from blue to purple/lilac?",
+      "options": ["Biuret solution", "Iodine solution", "Benedict's solution", "Ethanol"],
+      "answer": "Biuret solution",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Biuret solution tests for protein (turns purple/lilac); Iodine tests for starch (blue-black); Benedict's tests for sugar (brick-red).",
+      "explanation": "Biuret reagent changes colour from blue to lilac/purple when protein is present."
+    },
+    {
+      "id": "sci-t3-q2",
+      "topic_id": "sci-t3-digestion",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Where is bile produced, and where is it stored before being released into the small intestine?",
+      "options": [
+        "Produced in the liver; stored in the gall bladder",
+        "Produced in the gall bladder; stored in the pancreas",
+        "Produced in the stomach; stored in the liver",
+        "Produced in the pancreas; stored in the small intestine"
+      ],
+      "answer": "Produced in the liver; stored in the gall bladder",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Bile is made in the liver and stored in the gall bladder; it neutralises stomach acid and emulsifies fats.",
+      "explanation": "The liver produces bile, which is stored in the gall bladder and secreted into the small intestine."
+    },
+    {
+      "id": "sci-t3-q3",
+      "topic_id": "sci-t3-digestion",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "Which digestive enzyme breaks down proteins into amino acids?",
+      "options": [],
+      "answer": "Protease",
+      "accepted_answers": ["protease", "pepsin", "proteases"],
+      "required_keywords": [],
+      "key_point": "Protease breaks down proteins into amino acids.",
+      "explanation": "Protease enzymes digest long protein chains into soluble amino acids."
+    },
+    {
+      "id": "sci-t3-q4",
+      "topic_id": "sci-t3-digestion",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "Which chemical food test and positive colour change correctly identifies the presence of STARCH in a food sample?",
+      "options": [
+        "Adding iodine solution, which changes colour from orange-brown to blue-black",
+        "Heating with Benedict's solution, which changes colour from blue to brick-red",
+        "Adding Biuret reagent, which changes colour from pale blue to purple or lilac",
+        "Mixing with ethanol and water, which forms a cloudy white emulsion layer"
+      ],
+      "answer": "Adding iodine solution, which changes colour from orange-brown to blue-black",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Iodine solution turns from orange-brown to blue-black in the presence of starch.",
+      "explanation": "Starch reacts with iodine to form a dark blue-black complex; Benedict's tests for reducing sugars, Biuret for protein, and ethanol for lipids."
+    },
+    {
+      "id": "sci-t3-q5",
+      "topic_id": "sci-t3-digestion",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "Which major nutrient group in a balanced diet (found in meat, fish, eggs, beans, and lentils) is primarily needed for cell growth and tissue repair?",
+      "options": [],
+      "answer": "Proteins",
+      "accepted_answers": ["protein", "proteins"],
+      "required_keywords": ["protein"],
+      "key_point": "Proteins are needed for growth and repair of cells and tissues; carbohydrates provide fast energy; lipids provide energy storage and insulation.",
+      "explanation": "Dietary protein is digested into amino acids, which the body uses to build and repair cells and tissues."
+    },
+    {
+      "id": "sci-t3-q6",
+      "topic_id": "sci-t3-digestion",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "How are the microscopic villi lining the wall of the small intestine adapted to absorb digested food molecules rapidly into the bloodstream?",
+      "options": [
+        "They provide a huge surface area, have walls only one cell thick for a short diffusion pathway, and contain a dense network of blood capillaries",
+        "They secrete concentrated hydrochloric acid to dissolve solid fibre, have thick muscular walls to churn food, and store excess bile in pockets",
+        "They have a smooth, flat waterproof lining to prevent water loss, thick layers of cartilage for support, and valves that pump undigested starch",
+        "They contain green chloroplasts to synthesise glucose directly, thick waxy cuticles to trap heat, and wide air spaces for gaseous exchange"
+      ],
+      "answer": "They provide a huge surface area, have walls only one cell thick for a short diffusion pathway, and contain a dense network of blood capillaries",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Villi (and microvilli) maximise absorption in the small intestine via a huge surface area, a one-cell-thick wall, and a rich blood supply.",
+      "explanation": "A good blood supply maintains a steep concentration gradient, while the one-cell-thick wall keeps the diffusion distance very short."
+    },
+    {
+      "id": "sci-t3-q7",
+      "topic_id": "sci-t3-digestion",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "Which digestive enzyme (found in saliva and pancreatic juice) breaks down insoluble starch into soluble simple sugars (maltose)?",
+      "options": [],
+      "answer": "Amylase",
+      "accepted_answers": ["amylase", "carbohydrase", "salivary amylase"],
+      "required_keywords": [],
+      "key_point": "Amylase (a carbohydrase enzyme) catalyses the breakdown of starch into simple sugars.",
+      "explanation": "Digestion of starch begins in the mouth with salivary amylase and continues in the small intestine."
+    },
+    {
+      "id": "sci-t3-q8",
+      "topic_id": "sci-t3-digestion",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "What are the TWO products formed when the enzyme lipase digests lipids (fats and oils) in the small intestine?",
+      "options": [
+        "Fatty acids and glycerol",
+        "Simple sugars and glucose",
+        "Amino acids and polypeptides",
+        "Hydrochloric acid and bile salts"
+      ],
+      "answer": "Fatty acids and glycerol",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Lipase breaks down lipids (fats and oils) into fatty acids and glycerol.",
+      "explanation": "Amylase makes simple sugars, protease makes amino acids, and lipase makes fatty acids and glycerol."
+    },
+    {
+      "id": "sci-t3-q9",
+      "topic_id": "sci-t3-digestion",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "What is the main function of the large intestine (colon) before undigested waste leaves the body?",
+      "options": [],
+      "answer": "Absorbing water",
+      "accepted_answers": [
+        "absorbing water",
+        "absorbs water",
+        "reabsorbing water",
+        "water absorption",
+        "to absorb water",
+        "absorb water"
+      ],
+      "required_keywords": ["water"],
+      "key_point": "The small intestine absorbs digested nutrients into the blood; the large intestine absorbs water from the remaining undigested food waste.",
+      "explanation": "As undigested food passes through the large intestine (colon), water is absorbed back into the bloodstream, leaving semi-solid faeces."
+    },
+    {
+      "id": "sci-t3-q10",
+      "topic_id": "sci-t3-digestion",
+      "type": "mcq",
+      "difficulty": "challenge",
+      "prompt": "Bile is NOT an enzyme, yet it significantly speeds up the digestion of lipids by lipase in the small intestine. How does bile do this?",
+      "options": [
+        "It neutralises stomach acid to create an alkaline pH and emulsifies large fat globules into tiny droplets with a larger surface area",
+        "It heats the small intestine to 60°C so lipid molecules vibrate faster and chemically split into amino acids without needing a catalyst",
+        "It acts as a biological lock-and-key catalyst that directly breaks the chemical bonds between glycerol and insoluble starch chains",
+        "It coats the villi in a waterproof lipid layer so undigested fat globules can pass straight through the intestinal wall into capillaries"
+      ],
+      "answer": "It neutralises stomach acid to create an alkaline pH and emulsifies large fat globules into tiny droplets with a larger surface area",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Bile performs two vital jobs: 1) neutralising acidic chyme from the stomach, and 2) emulsifying fats into tiny droplets to give lipase a huge surface area.",
+      "explanation": "Emulsification is a physical breakdown into smaller droplets (not a chemical breakdown), which lets lipase enzymes work much faster."
+    },
+    {
+      "id": "sci-t3-q11",
+      "topic_id": "sci-t3-digestion",
+      "type": "non_mcq",
+      "difficulty": "challenge",
+      "prompt": "If a digestive enzyme is heated way above its optimum temperature (e.g. to 70°C), its active site permanently changes shape so the substrate no longer fits. What single biological word describes an enzyme whose active site has permanently lost its shape?",
+      "options": [],
+      "answer": "Denatured",
+      "accepted_answers": ["denatured", "denature", "denaturation"],
+      "required_keywords": ["denatur"],
+      "key_point": "High temperatures or extreme pH cause an enzyme's active site to change shape permanently — the enzyme is denatured (never say the enzyme 'died'!).",
+      "explanation": "Enzymes are protein molecules, not living cells, so they cannot 'die' — instead, they become denatured when their active site loses its shape."
+    },
+    {
+      "id": "sci-t4-q1",
+      "topic_id": "sci-t4-heating-cooling",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Why does warm water or air rise during convection?",
+      "options": [
+        "When heated, the fluid expands, becomes LESS dense than the cooler surrounding fluid, and rises",
+        "Individual fluid particles absorb heat energy, physically expand in size, and float to the surface",
+        "Conduction pushes vibrating particles upwards through empty spaces within the heated fluid",
+        "The surrounding cool fluid evaporates rapidly, forcing remaining warm fluid upwards into the air"
+      ],
+      "answer": "When heated, the fluid expands, becomes LESS dense than the cooler surrounding fluid, and rises",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "In convection, heated fluid particles move faster and further apart, so the fluid expands, becomes LESS dense, and rises.",
+      "explanation": "Particles themselves never expand; the spaces between particles increase, lowering the fluid's density so it rises."
+    },
+    {
+      "id": "sci-t4-q2",
+      "topic_id": "sci-t4-heating-cooling",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "Which method of thermal energy transfer (conduction, convection, or infrared radiation) is the ONLY one that can travel through the vacuum of space?",
+      "options": [],
+      "answer": "Infrared radiation",
+      "accepted_answers": ["infrared radiation", "radiation", "infrared"],
+      "required_keywords": ["radiation"],
+      "key_point": "Infrared radiation is an electromagnetic wave and does not need particles, so it can travel through a vacuum.",
+      "explanation": "Conduction and convection require particles, whereas infrared radiation travels as waves through space."
+    },
+    {
+      "id": "sci-t4-q3",
+      "topic_id": "sci-t4-heating-cooling",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "What is the scientific difference between 'temperature' (measured in °C) and 'thermal energy' (measured in Joules)?",
+      "options": [
+        "Temperature measures average kinetic energy of particles; thermal energy depends on both temperature and total number of particles",
+        "Temperature measures the total mass of an object in kilograms, whereas thermal energy measures only the surface area exposed to the surrounding air",
+        "Temperature and thermal energy are identical physical quantities that are both measured in degrees Celsius using a standard liquid thermometer",
+        "Temperature applies only to solid metallic conductors, whereas thermal energy applies exclusively to gases and liquids undergoing convection"
+      ],
+      "answer": "Temperature measures average kinetic energy of particles; thermal energy depends on both temperature and total number of particles",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "A warm swimming pool at 30°C stores more total thermal energy (J) than a cup of boiling water at 100°C because the pool contains billions more water particles.",
+      "explanation": "Temperature is the average kinetic energy per particle (°C), while thermal energy (J) is the total kinetic energy of all particles combined."
+    },
+    {
+      "id": "sci-t4-q4",
+      "topic_id": "sci-t4-heating-cooling",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Why are metals (like copper and aluminium) much better thermal conductors than non-metal solids (like wood, glass, or plastic)?",
+      "options": [
+        "Metals contain delocalised (free) electrons that move rapidly and collide with particles to transfer kinetic energy quickly",
+        "Metals have wide empty spaces between their atoms that allow hot air currents to rise freely through the solid by thermal convection",
+        "Metal atoms physically expand to twice their original diameter when heated, pushing neighbouring atoms towards the cooler end of the rod",
+        "Metals are transparent to electromagnetic waves, allowing infrared radiation to pass unimpeded through the centre of the metal bar"
+      ],
+      "answer": "Metals contain delocalised (free) electrons that move rapidly and collide with particles to transfer kinetic energy quickly",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Metals conduct heat rapidly because they have delocalised (free) electrons in addition to vibrating lattice particles.",
+      "explanation": "When one end of a metal rod is heated, free electrons gain kinetic energy and zip through the metal, colliding with ions and other electrons."
+    },
+    {
+      "id": "sci-t4-q5",
+      "topic_id": "sci-t4-heating-cooling",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "Which type of surface colour and finish (e.g. matt black vs shiny silver) is the BEST absorber and BEST emitter of infrared radiation?",
+      "options": [],
+      "answer": "Matt black",
+      "accepted_answers": ["matt black", "dull black", "black", "matte black"],
+      "required_keywords": ["black"],
+      "key_point": "Matt (dull) black surfaces are the best absorbers and best emitters of infrared radiation; shiny silver/white surfaces are the best reflectors and poorest emitters.",
+      "explanation": "Solar hot-water panels and car radiators are painted matt black to maximise absorption or emission of infrared radiation."
+    },
+    {
+      "id": "sci-t4-q6",
+      "topic_id": "sci-t4-heating-cooling",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "How does fibreglass loft insulation (or a thick woolly jumper) reduce thermal energy transfer from a warm house or body?",
+      "options": [
+        "It traps small pockets of air; air is a poor thermal conductor and trapping it stops convection currents from circulating",
+        "It contains millions of delocalised free electrons that conduct escaping thermal energy back down into the living room ceiling",
+        "It creates a complete vacuum inside the attic roof space so that neither conduction nor infrared radiation can escape upwards",
+        "It chemically reacts with warm water vapour in the roof to generate exothermic heat energy throughout the winter months"
+      ],
+      "answer": "It traps small pockets of air; air is a poor thermal conductor and trapping it stops convection currents from circulating",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Insulating materials (fibreglass, feathers, fleece, foam) work by trapping pockets of air: trapped air cannot convect and is a very poor conductor.",
+      "explanation": "On its own, air is a good insulator (gases conduct poorly), but free air transfers heat by convection; trapping the air in fibres stops convection too."
+    },
+    {
+      "id": "sci-t4-q7",
+      "topic_id": "sci-t4-heating-cooling",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "What is the name of the cooling process in which the fastest, most energetic particles escape from the surface of a liquid (below its boiling point) into the air as a gas, lowering the average kinetic energy and temperature of the remaining liquid?",
+      "options": [],
+      "answer": "Evaporation",
+      "accepted_answers": ["evaporation", "evaporating"],
+      "required_keywords": ["evaporat"],
+      "key_point": "Evaporation happens at any temperature below the boiling point when the highest-energy particles escape from the liquid's surface, cooling the remaining liquid (like sweat on skin).",
+      "explanation": "Because the most energetic particles leave the liquid during evaporation, the average kinetic energy of the particles left behind decreases, so the liquid cools."
+    },
+    {
+      "id": "sci-t4-q8",
+      "topic_id": "sci-t4-heating-cooling",
+      "type": "mcq",
+      "difficulty": "challenge",
+      "prompt": "When solid ice at 0°C is heated steadily until it melts into liquid water, the temperature stays flat at 0°C during the entire change of state. Why does the temperature not rise while the ice is melting?",
+      "options": [
+        "The thermal energy supplied goes into weakening and breaking the attractive forces between particles rather than raising their kinetic energy",
+        "The thermometer bulb stops conducting thermal energy whenever solid and liquid states are mixed together inside the same laboratory glass beaker",
+        "All of the thermal energy from the Bunsen burner is immediately reflected away by the shiny white surface of the melting ice crystals",
+        "Melting is an exothermic chemical reaction that destroys kinetic energy as water molecules split apart into hydrogen and oxygen gas"
+      ],
+      "answer": "The thermal energy supplied goes into weakening and breaking the attractive forces between particles rather than raising their kinetic energy",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "During a change of state (melting or boiling), energy goes into overcoming intermolecular forces between particles rather than raising their kinetic energy, so temperature stays constant.",
+      "explanation": "On a heating or cooling curve, the flat horizontal sections represent changes of state (melting/freezing or boiling/condensing) at a constant temperature."
+    },
+    {
+      "id": "sci-t4-q9",
+      "topic_id": "sci-t4-heating-cooling",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "A vacuum flask (Thermos) has a vacuum (no particles) between its double walls, plus shiny silvered surfaces. Which TWO methods of thermal energy transfer are completely stopped by the vacuum?",
+      "options": [],
+      "answer": "Conduction and convection",
+      "accepted_answers": [
+        "conduction and convection",
+        "convection and conduction",
+        "conduction, convection"
+      ],
+      "required_keywords": ["conduction", "convection"],
+      "key_point": "In a vacuum flask, the vacuum stops conduction and convection (which both need particles), while the shiny silvered walls reflect infrared radiation.",
+      "explanation": "Because there are no particles in a vacuum, neither conduction nor convection can take place across the gap."
+    },
+    {
+      "id": "sci-t4-q10",
+      "topic_id": "sci-t4-heating-cooling",
+      "type": "mcq",
+      "difficulty": "challenge",
+      "prompt": "Malak investigates which insulating material (bubble wrap, felt, or foil) keeps hot water warm the longest over 10 minutes. To make her experiment a fair test, which variables must she keep the SAME (control variables)?",
+      "options": [
+        "The starting volume of water, the initial temperature of the hot water, the size of the beakers, and the thickness of each material",
+        "The type of insulating material wrapped around each beaker and the final temperature recorded after ten minutes on the stopwatch",
+        "Only the room temperature of the laboratory, while using different volumes of water and different starting temperatures in each beaker",
+        "The brand of thermometer used, while allowing one beaker to have a lid and leaving the other two beakers completely uncovered"
+      ],
+      "answer": "The starting volume of water, the initial temperature of the hot water, the size of the beakers, and the thickness of each material",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "In a cooling-curve insulation investigation: Independent variable = type of insulator; Dependent variable = temperature change; Control variables = volume of water, starting temperature, beaker size, and insulator thickness.",
+      "explanation": "Controlling the volume of water, starting temperature, and thickness ensures that any difference in cooling rate is caused only by the insulating material."
+    },
+    {
+      "id": "sci-t5-q1",
+      "topic_id": "sci-t5-acid-alkali",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "A solution turns Universal Indicator dark purple. What does this tell you about the solution?",
+      "options": [
+        "It is a strong alkali (around pH 13–14)",
+        "It is a strong acid (around pH 1)",
+        "It is neutral (pH 7)",
+        "It is a weak acid (around pH 5)"
+      ],
+      "answer": "It is a strong alkali (around pH 13–14)",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Universal Indicator is Red for strong acid (pH 1), Green for neutral (pH 7), and Purple for strong alkali (pH 14).",
+      "explanation": "Purple in Universal Indicator corresponds to pH 13–14, indicating a strong alkali."
+    },
+    {
+      "id": "sci-t5-q2",
+      "topic_id": "sci-t5-acid-alkali",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "Name the salt formed when copper oxide reacts with nitric acid.",
+      "options": [],
+      "answer": "Copper nitrate",
+      "accepted_answers": ["copper nitrate"],
+      "required_keywords": ["copper", "nitrate"],
+      "key_point": "Take the metal from the base (Copper) and the salt ending from the acid (Nitric acid → nitrate).",
+      "explanation": "Copper oxide + Nitric acid → Copper nitrate + Water."
+    },
+    {
+      "id": "sci-t6-q1",
+      "topic_id": "sci-t6-plants",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "A plant has yellow older leaves due to a lack of chlorophyll. Which mineral ion is the plant deficient in?",
+      "options": ["Magnesium ions", "Nitrate ions", "Phosphate ions", "Calcium ions"],
+      "answer": "Magnesium ions",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Plants need magnesium ions to make green chlorophyll; a deficiency causes yellowing leaves (chlorosis).",
+      "explanation": "Magnesium is a core part of the chlorophyll molecule; without it, leaves turn yellow."
+    },
+    {
+      "id": "sci-t6-q2",
+      "topic_id": "sci-t6-plants",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "Complete the word equation for photosynthesis: Carbon dioxide + Water → ________ + Oxygen",
+      "options": [],
+      "answer": "Glucose",
+      "accepted_answers": ["glucose", "sugar"],
+      "required_keywords": [],
+      "key_point": "Photosynthesis: Carbon dioxide + Water → Glucose + Oxygen (using light and chlorophyll).",
+      "explanation": "Plants react carbon dioxide and water using light energy to make glucose and oxygen."
+    },
+    {
+      "id": "sci-t7-q1",
+      "topic_id": "sci-t7-engineering",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "An unstretched spring is 10 cm long. When a 6 N weight is hung from it, its total length becomes 14 cm. What is the extension of the spring?",
+      "options": ["4 cm", "14 cm", "24 cm", "6 cm"],
+      "answer": "4 cm",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Extension = Stretched length − Original unstretched length.",
+      "explanation": "Extension = 14 cm − 10 cm = 4 cm."
+    },
+    {
+      "id": "sci-t7-q2",
+      "topic_id": "sci-t7-engineering",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "A spanner is used to turn a nut. A force of 40 N is applied at a perpendicular distance of 0.25 m from the pivot. Calculate the moment of the force in Nm (write the number only).",
+      "options": [],
+      "answer": "10",
+      "accepted_answers": ["10", "10 Nm", "10Nm"],
+      "required_keywords": [],
+      "key_point": "Moment (Nm) = Force (N) × Perpendicular distance from the pivot (m).",
+      "explanation": "Moment = 40 N × 0.25 m = 10 Nm."
+    },
+    {
+      "id": "sci-t8-q1",
+      "topic_id": "sci-t8-reaction-of-metals",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "A piece of magnesium ribbon is placed into blue copper sulfate solution. What happens and why?",
+      "options": [
+        "Magnesium displaces copper because magnesium is more reactive than copper, forming magnesium sulfate + copper",
+        "Copper displaces magnesium because transition metals are always more reactive than alkaline earth metals in solution",
+        "No chemical reaction occurs because copper sulfate forms an unreactive protective oxide coating over the magnesium",
+        "Both metals decompose completely into copper hydroxide precipitate and release large bubbles of toxic sulfur dioxide"
+      ],
+      "answer": "Magnesium displaces copper because magnesium is more reactive than copper, forming magnesium sulfate + copper",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "A more reactive metal (magnesium) displaces a less reactive metal (copper) from its salt solution.",
+      "explanation": "Magnesium is higher in the reactivity series than copper, so it displaces copper: Magnesium + Copper sulfate → Magnesium sulfate + Copper."
+    },
+    {
+      "id": "sci-t8-q2",
+      "topic_id": "sci-t8-reaction-of-metals",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "Which gas is produced when zinc metal reacts with dilute hydrochloric acid?",
+      "options": [],
+      "answer": "Hydrogen",
+      "accepted_answers": ["hydrogen", "hydrogen gas", "h2"],
+      "required_keywords": ["hydrogen"],
+      "key_point": "Metal + Acid → Salt + Hydrogen gas (gives a squeaky pop with a lit splint).",
+      "explanation": "Zinc + Hydrochloric acid → Zinc chloride + Hydrogen gas."
+    },
+    {
+      "id": "sci-t9-q1",
+      "topic_id": "sci-t9-speed",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "On a distance-time graph, what does a flat horizontal line represent?",
+      "options": [
+        "The object is stationary (not moving)",
+        "The object is moving at a constant fast speed",
+        "The object is accelerating",
+        "The object is returning to the start"
+      ],
+      "answer": "The object is stationary (not moving)",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "On a distance-time graph, a horizontal line means distance is not changing over time, so speed = 0 m/s (stationary).",
+      "explanation": "If distance stays constant as time passes, the object has stopped."
+    },
+    {
+      "id": "sci-t9-q2",
+      "topic_id": "sci-t9-speed",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "A sprinter runs 200 metres in 25 seconds. Calculate her average speed in m/s (write the number only).",
+      "options": [],
+      "answer": "8",
+      "accepted_answers": ["8", "8 m/s", "8m/s"],
+      "required_keywords": [],
+      "key_point": "Speed = Distance ÷ Time.",
+      "explanation": "Speed = 200 m ÷ 25 s = 8 m/s."
+    },
+    {
+      "id": "sci-t10-q1",
+      "topic_id": "sci-t10-interdependence",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "What do the arrows in a food chain or food web represent?",
+      "options": [
+        "The direction of energy transfer from one organism to the next",
+        "The migration path of predators tracking prey across the habitat",
+        "The seasonal flow of mineral nutrients and water through the soil",
+        "Which organism in the food web has the largest biomass and numbers"
+      ],
+      "answer": "The direction of energy transfer from one organism to the next",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Arrows in a food chain always point in the direction of ENERGY transfer (from eaten → eater).",
+      "explanation": "An arrow pointing from grass to a rabbit shows energy being transferred from the grass to the rabbit when eaten."
+    },
+    {
+      "id": "sci-t10-q2",
+      "topic_id": "sci-t10-interdependence",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "What is the name of the square frame of known area placed randomly on the ground by ecologists to sample plant populations?",
+      "options": [],
+      "answer": "Quadrat",
+      "accepted_answers": ["quadrat", "a quadrat", "quadrats"],
+      "required_keywords": ["quadrat"],
+      "key_point": "A quadrat is a square frame used for random sampling of stationary organisms like plants.",
+      "explanation": "Be careful with spelling: a square sampling frame in ecology is a 'quadrat' (not quadrant!)."
+    },
+    {
+      "id": "sci-t11-q1",
+      "topic_id": "sci-t11-space",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Why does the UK experience warmer summer weather and longer daylight hours in June than in December?",
+      "options": [
+        "The Northern Hemisphere is tilted towards the Sun due to Earth's 23.5° axial tilt",
+        "The entire Earth travels significantly closer to the Sun in its elliptical orbit during June",
+        "The Sun's nuclear fusion core burns at a higher temperature during northern summer months",
+        "The Moon's gravitational pull slows down Earth's rotation to increase daytime heating"
+      ],
+      "answer": "The Northern Hemisphere is tilted towards the Sun due to Earth's 23.5° axial tilt",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Seasons are caused by the 23.5° tilt of Earth's axis as it orbits the Sun.",
+      "explanation": "In June, the Northern Hemisphere tilts towards the Sun, receiving sunlight at a more direct angle for more hours each day."
+    },
+    {
+      "id": "sci-t11-q2",
+      "topic_id": "sci-t11-space",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "An astronaut has a mass of 60 kg. On Earth, where gravitational field strength g = 10 N/kg, what is her weight in Newtons (N)? (Write the number only).",
+      "options": [],
+      "answer": "600",
+      "accepted_answers": ["600", "600 N", "600N", "588", "588 N"],
+      "required_keywords": [],
+      "key_point": "Weight (N) = Mass (kg) × Gravitational field strength g (N/kg).",
+      "explanation": "Using W = m × g: W = 60 kg × 10 N/kg = 600 N (or 588 N using g = 9.8 N/kg)."
+    }
+  ]
+}

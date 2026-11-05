@@ -1,0 +1,1153 @@
+{
+  "subject": {
+    "id": "geography",
+    "name": "Geography",
+    "icon": "🌍",
+    "color": "#0d9488",
+    "description": "Coombe Girls' Year 8 Geography: Weather vs Climate, Weather Instruments, Types of Rainfall, Rainfall in the UK, Microclimates, Wild Weather, Climate Change, Save Our Seas, Damage & Deforestation, and Tourism",
+    "display_order": 5
+  },
+  "topics": [
+    {
+      "id": "geog-weather-vs-climate",
+      "name": "Autumn 1: Weather vs Climate",
+      "summary": "The difference between weather and climate, the 30-year climate average, how to read climate graphs, and factors affecting climate (latitude, altitude, distance from the sea, prevailing winds).",
+      "key_points": [
+        "Weather is the short-term, day-to-day or hour-to-hour condition of the atmosphere (e.g. 'it is raining and 12°C this morning'); Climate is the long-term average weather pattern of a place measured over 30 years.",
+        "Climate Graphs show a place's average monthly climate over a year: the BLUE BAR CHART shows average monthly precipitation (rainfall in mm, read using the axis on the left/right) and the RED LINE GRAPH shows average monthly temperature (in °C).",
+        "Calculating climate graph statistics: Temperature Range = highest monthly temperature minus lowest monthly temperature; Total Annual Rainfall = add all 12 monthly rainfall bars together.",
+        "Four main factors affecting climate: 1) Latitude (places near the Equator are hotter because the sun's rays hit at a direct, concentrated angle; near the Poles rays are spread over a larger area), 2) Altitude (temperature drops by ~1°C for every 100 metres you go up a mountain), 3) Distance from the sea (the sea heats and cools slowly, keeping coastal winters milder and summers cooler than inland areas), and 4) Prevailing winds & Ocean currents (the warm North Atlantic Drift keeps the UK milder in winter than other places at the same latitude)."
+      ],
+      "reference_table": [
+        { "term": "Weather vs Climate", "detail": "Weather = day-to-day atmospheric state | Climate = 30-year average weather pattern" },
+        { "term": "Climate Graph Key", "detail": "Blue Bars = monthly rainfall (mm) | Red Line = monthly average temperature (°C)" },
+        { "term": "Latitude & Altitude", "detail": "Equator = concentrated overhead sun (hot) | Altitude = cools by ~1°C per 100m height" },
+        { "term": "North Atlantic Drift", "detail": "Warm ocean current from the Gulf of Mexico that keeps UK winters milder than expected for its latitude" }
+      ],
+      "exam_tip": "Gigi's Tip: On a Climate Graph, NEVER mix up the bars and the line! Remember: BLUE BARS = RAINFALL (mm) and RED LINE = TEMPERATURE (°C)!",
+      "display_order": 1
+    },
+    {
+      "id": "geog-weather-instruments",
+      "name": "Autumn 1: Weather Instruments",
+      "summary": "How meteorologists measure temperature, rainfall, wind speed, wind direction, air pressure, sunshine, and cloud cover, plus how a Stevenson Screen works.",
+      "key_points": [
+        "Thermometer (Max-Min Thermometer) measures air temperature in degrees Celsius (°C) and is kept inside a STEVENSON SCREEN so it measures true air temperature in the shade.",
+        "Why a Stevenson Screen is designed the way it is: 1) Painted WHITE to reflect direct sunlight/heat, 2) SLATTED sides (louvres) to allow air to circulate freely while keeping rain/sun out, 3) Raised on legs 1.2 metres above the ground to avoid heat radiating from the soil, and 4) Sited on grass in an open area away from buildings and overhanging trees.",
+        "Rain Gauge measures precipitation (rainfall) in millimetres (mm); it is sunk partly into the ground on open grass (away from trees and buildings that could shelter it or drip extra water in) with its rim ~30 cm above ground so splashes don't enter.",
+        "Anemometer measures wind speed (in mph, km/h, or knots) using three spinning cups; wind strength can also be estimated visually using the BEAUFORT SCALE (from 0 = calm to 12 = hurricane).",
+        "Wind Vane (weather vane) measures wind direction using compass points (N, E, S, W) — its arrow always points into the direction the wind is blowing FROM (e.g. a 'south-westerly wind' blows FROM the south-west).",
+        "Barometer measures atmospheric air pressure in millibars (mb) — high pressure (>1013 mb) brings calm dry weather; low pressure (<1000 mb) brings wind and rain. Cloud cover is measured in OKTAS (eighths of the sky, from 0 oktas = clear sky to 8 oktas = completely overcast), and a Campbell-Stokes sunshine recorder measures hours of bright sunshine."
+      ],
+      "reference_table": [
+        { "term": "Stevenson Screen", "detail": "White slatted box on 1.2m legs housing thermometers & barometers (shade + airflow)" },
+        { "term": "Rain Gauge", "detail": "Measures precipitation in millimetres (mm); sited in open ground away from trees/buildings" },
+        { "term": "Anemometer & Wind Vane", "detail": "Anemometer = wind speed (spinning cups) | Wind Vane = direction wind blows FROM" },
+        { "term": "Barometer & Oktas", "detail": "Barometer = air pressure in millibars (mb) | Oktas = cloud cover in eighths of the sky (0–8)" }
+      ],
+      "exam_tip": "Gigi's Tip: Watch out for wind direction! A 'westerly wind' does NOT blow towards the west — it blows FROM the west towards the east!",
+      "display_order": 2
+    },
+    {
+      "id": "geog-types-of-rainfall",
+      "name": "Autumn 1: Types of Rainfall",
+      "summary": "The 4-step process of cloud and rain formation, and the three types of rainfall: Relief (orographic), Convectional, and Frontal.",
+      "key_points": [
+        "All three types of rainfall share the same 4 final steps: 1) Warm, moist air is forced to RISE → 2) As it rises into lower pressure, the air expands and COOLS → 3) Cool air cannot hold as much moisture, so water vapour CONDENSES around tiny dust particles into water droplets (forming clouds) → 4) Droplets merge and fall as PRECIPITATION (rain). The only difference is WHAT makes the warm air rise!",
+        "1. Relief (Orographic) Rainfall: Warm, moist air blowing off the sea hits a coastal barrier of hills or mountains and is forced to rise up the WINDWARD slope. It cools, condenses, and rains heavily on the windward side. As the drier air sinks down the LEEWARD slope, it warms up and clouds evaporate, creating a dry area called a RAIN SHADOW.",
+        "2. Convectional Rainfall: On a hot sunny day, the sun heats the ground (land). The warm ground heats the air above it, causing warm moist air to rise rapidly in strong upward convection currents. It cools rapidly to form towering dark CUMULONIMBUS clouds, producing heavy afternoon downpours, thunder, and lightning.",
+        "3. Frontal Rainfall: Occurs when two different air masses meet at a weather front — a warm, moist tropical air mass meets a cold, dense polar air mass. Because warm air is lighter and less dense than cold air, the warm air is forced to rise up and over the heavier cold air, cooling and condensing into a broad band of cloud and steady rain."
+      ],
+      "reference_table": [
+        { "term": "The 4 Magic Rainfall Steps", "detail": "1) Warm moist air RISES → 2) COOLS at altitude → 3) Water vapour CONDENSES into clouds → 4) Rain falls" },
+        { "term": "Relief (Orographic) Rainfall", "detail": "Caused by hills/mountains forcing moist windward air up; leaves a dry 'rain shadow' on the leeward side" },
+        { "term": "Convectional Rainfall", "detail": "Caused by intense sun heating the ground; creates tall cumulonimbus thunderstorm clouds" },
+        { "term": "Frontal Rainfall", "detail": "Caused by a lighter warm air mass rising over a denser cold air mass along a warm or cold front" }
+      ],
+      "exam_tip": "Gigi's Tip: Never write 'clouds condense into rain'! Instead, write: 'water vapour (gas) condenses into tiny liquid water droplets to form clouds, which then fall as precipitation (rain)'.",
+      "display_order": 3
+    },
+    {
+      "id": "geog-rainfall-in-the-uk",
+      "name": "Autumn 1: Different Types of Rainfall in the UK",
+      "summary": "Why rainfall varies across the UK (west vs east), and where and when relief, convectional, and frontal rainfall happen in Britain.",
+      "key_points": [
+        "The UK's prevailing wind (most frequent wind direction) blows from the SOUTH-WEST across the warm Atlantic Ocean, picking up lots of moisture (Tropical Maritime / Polar Maritime air).",
+        "Relief Rainfall in the UK (West vs East): When moist south-westerly winds hit the high mountains of WESTERN Britain — such as Snowdonia (Wales), the Lake District (NW England), the Pennines, and the Scottish Highlands — air is forced to rise, giving western uplands over 2,000–3,000 mm of rain per year. By the time the air crosses to EASTERN Britain (e.g. East Anglia, London, Cambridge), it is in a RAIN SHADOW and receives only ~500–600 mm per year.",
+        "Convectional Rainfall in the UK: Most common in SOUTH-EAST and INLAND England (e.g. London, Surrey, East Anglia) during HOT SUMMER AFTERNOONS (July–August), when intense sunshine heats the flat land and triggers sudden afternoon thunderstorms.",
+        "Frontal Rainfall in the UK: The most common type of rainfall across the WHOLE of the UK all year round (especially in autumn and winter), because Atlantic low-pressure systems (depressions) constantly push warm fronts (wide band of steady drizzle/rain) and cold fronts (narrow band of heavy rain and gusty winds) from west to east across Britain."
+      ],
+      "reference_table": [
+        { "term": "UK Prevailing Wind", "detail": "From the South-West (across the Atlantic Ocean, bringing moist maritime air)" },
+        { "term": "Relief Rainfall in the UK", "detail": "Heavy (>2,000 mm) in Western highlands (Wales, Lake District, Scotland); dry Rain Shadow in East Anglia/London" },
+        { "term": "Convectional Rainfall in the UK", "detail": "South-East & inland England on hot summer afternoons (thunderstorms)" },
+        { "term": "Frontal Rainfall in the UK", "detail": "All over the UK, all year round (especially autumn/winter Atlantic depressions)" }
+      ],
+      "exam_tip": "Gigi's Tip: If an exam question asks 'Why is Snowdonia in Wales much wetter than Cambridge in eastern England?', always mention: 1) Prevailing SW winds off the Atlantic, 2) Relief rainfall over the Welsh mountains, and 3) Cambridge being in the Rain Shadow!",
+      "display_order": 4
+    },
+    {
+      "id": "geog-microclimates",
+      "name": "Autumn 1: Microclimates",
+      "summary": "What a microclimate is, the 5 factors that affect local microclimates (aspect, surface, shelter, buildings, physical features), the Urban Heat Island effect, and school fieldwork.",
+      "key_points": [
+        "A MICROCLIMATE is the distinctive climate of a very small, local area (such as a garden, woodland, valley, or different spots around Coombe Girls' School) that differs slightly from the general climate of the surrounding region.",
+        "5 Factors that Control a Microclimate: 1) ASPECT — the direction a slope or wall faces. In the UK (Northern Hemisphere), SOUTH-FACING slopes face the sun and are warmer and drier than shady NORTH-FACING slopes.",
+        "2) SURFACE (Colour & Material) — dark surfaces like tarmac/asphalt car parks and dark brick walls have a low albedo (reflect little light) and absorb solar heat, radiating it back to warm the air above them, whereas grass and light surfaces stay cooler.",
+        "3) SHELTER — walls, hedges, fences, and belts of trees act as windbreaks that reduce wind speed (and reduce wind-chill), making sheltered spots feel warmer.",
+        "4) BUILDINGS — buildings radiate artificial heat (from central heating, boilers, and air conditioning) and store daytime heat in brickwork; across a whole city like London, this creates an URBAN HEAT ISLAND (where the city centre is several degrees warmer than the surrounding countryside).",
+        "5) PHYSICAL FEATURES (Water & Vegetation) — ponds, lakes, and rivers cool the surrounding air in summer through evaporation; woodland trees give cool shade in summer and block wind.",
+        "School Microclimate Fieldwork: To make a school microclimate investigation fair and reliable, measure temperature and wind speed at multiple sites at the SAME TIME of day, hold the thermometer at the SAME HEIGHT (away from warm hands/breath), and wait for the reading to stabilise."
+      ],
+      "reference_table": [
+        { "term": "Microclimate", "detail": "Climate of a small local area (e.g. school playground vs woodland) differing from the wider region" },
+        { "term": "Aspect (in the UK)", "detail": "South-facing slopes/walls receive direct sunlight and are warmer than north-facing ones" },
+        { "term": "Surface & Urban Heat Island", "detail": "Dark tarmac/concrete absorbs heat (warmer than grass); cities are warmer than rural areas" },
+        { "term": "Shelter & Buildings", "detail": "Walls/hedges block wind (less wind-chill); buildings leak heating warmth (or create wind tunnels)" }
+      ],
+      "exam_tip": "Gigi's Tip: For a warm spot to eat lunch outside at school in winter, pick a site that is SOUTH-FACING (aspect), next to a heated BUILDING wall (shelter from wind + radiated heat), and over dark TARMAC (surface)!",
+      "display_order": 5
+    },
+    {
+      "id": "geog-wild-weather",
+      "name": "Autumn 1: Wild Weather (Air Masses, Depressions & Anticyclones)",
+      "summary": "The five air masses affecting the UK, low-pressure depressions vs high-pressure anticyclones, and extreme summer/winter weather hazards.",
+      "key_points": [
+        "An AIR MASS is a huge body of air with uniform temperature and moisture characteristics taken from its source region: 'Tropical' = warm (from the south), 'Polar/Arctic' = cold (from the north), 'Maritime' = wet (travelled over the ocean), 'Continental' = dry (travelled over land).",
+        "Five Air Masses affecting the UK: Tropical Maritime (SW — mild, cloudy & wet), Polar Maritime (NW — cool & showery), Tropical Continental (SE/Sahara — hot & dry summer heatwaves), Polar Continental (East/Siberia — 'Beast from the East', freezing winter snow), and Arctic Maritime (North — very cold & snowy in Scotland/northern UK).",
+        "Depressions (Low Pressure systems): Warm air rises, cools, and condenses, bringing unsettled weather, thick cloud cover, strong gusty winds (isobars packed closely together on a synoptic chart), and frontal rain.",
+        "Anticyclones (High Pressure systems): Air sinks slowly, warming as it descends so water vapour does not condense into clouds, bringing calm winds (widely spaced isobars) and clear skies — causing hot heatwaves and drought in SUMMER, or freezing clear nights, frost, ice, and morning radiation fog in WINTER."
+      ],
+      "reference_table": [
+        { "term": "Tropical Maritime vs Polar Maritime", "detail": "Tropical Maritime (SW) = mild & wet | Polar Maritime (NW) = cool & showery" },
+        { "term": "Polar Continental vs Tropical Continental", "detail": "Polar Continental (E) = freezing winter cold | Tropical Continental (SE) = hot, dry summer air" },
+        { "term": "Depression (Low Pressure)", "detail": "Air rises → cools & condenses → clouds, rain & strong winds (closely packed isobars)" },
+        { "term": "Anticyclone (High Pressure)", "detail": "Air sinks → warms, no clouds → calm & clear (summer heatwaves / winter frost & fog)" }
+      ],
+      "exam_tip": "Gigi's Tip: Decode any air mass name in two halves! First word = Temperature (Tropical = warm, Polar/Arctic = cold); Second word = Moisture (Maritime = wet sea, Continental = dry land)!",
+      "display_order": 6
+    },
+    {
+      "id": "geog-climate-change",
+      "name": "Autumn 2: Climate Change",
+      "summary": "Quaternary climate change & evidence, natural vs enhanced greenhouse effect, greenhouse gases, global impacts (thermal expansion, Maldives/Bangladesh), and mitigation vs adaptation.",
+      "key_points": [
+        "Evidence of Climate Change: Scientists reconstruct past climate using polar ice cores (air bubbles trapped in ancient ice layers show past CO2 and temperatures), tree rings (dendrochronology — wider rings in warm, wet years), historical diaries/paintings, retreating glaciers, and modern thermometer/satellite records.",
+        "Natural vs Human Causes: Natural climate cycles over the Quaternary period (cold glacial Ice Ages vs warm interglacials) were driven by Milankovitch orbital cycles, solar output (sunspots), and volcanic eruptions. Today's rapid warming is caused by the human Enhanced Greenhouse Effect.",
+        "The Natural Greenhouse Effect keeps Earth warm enough for life (~15°C average); the Enhanced Greenhouse Effect is caused by human activities releasing excess greenhouse gases that trap too much outgoing infrared heat radiation.",
+        "Major Greenhouse Gases & human sources: Carbon dioxide (CO2 — burning fossil fuels like coal, oil, gas, and deforestation), Methane (CH4 — cattle farming/livestock digestion, rice paddies, landfill decay), and Nitrous oxide (fertilisers, vehicle exhausts).",
+        "Impacts of Climate Change: Melting land ice (glaciers and polar ice sheets) AND thermal expansion (warming ocean water expands in volume), causing sea-level rise that threatens low-lying countries like the Maldives and Bangladesh with coastal flooding and saltwater intrusion, alongside coral bleaching and extreme weather.",
+        "Responding to Climate Change: MITIGATION means tackling the CAUSE by reducing greenhouse gases (e.g. renewable energy like wind/solar, afforestation/planting trees, electric vehicles, international agreements like the 2015 Paris Agreement); ADAPTATION means adjusting to cope with the EFFECTS (e.g. building sea walls/Thames Barrier, raised homes on stilts, drought-resistant crops)."
+      ],
+      "reference_table": [
+        { "term": "Evidence of Past Climate", "detail": "Ice cores (trapped CO2 bubbles), tree rings, glacier retreat, global temperature records" },
+        { "term": "Carbon Dioxide (CO2) & Methane (CH4)", "detail": "CO2: Fossil fuels & deforestation | CH4: Cattle farming, rice paddies & landfills" },
+        { "term": "Sea-Level Rise Causes", "detail": "1) Melting land ice (glaciers/ice sheets) + 2) Thermal expansion of warming seawater" },
+        { "term": "Mitigation (Tackling Causes)", "detail": "Renewable energy, afforestation (planting trees), carbon capture, 2015 Paris Agreement (1.5°C–2°C target)" },
+        { "term": "Adaptation (Coping with Effects)", "detail": "Sea walls, Thames Barrier, houses on stilts in Bangladesh, drought-resistant crops" }
+      ],
+      "exam_tip": "Gigi's Tip: Don't confuse the Greenhouse Effect with the 'ozone layer', and remember the 2 causes of sea-level rise: melting LAND ice (glaciers/ice sheets) + THERMAL EXPANSION as ocean water warms!",
+      "display_order": 7
+    },
+    {
+      "id": "geog-save-our-seas",
+      "name": "Spring 1: Save Our Seas",
+      "summary": "Marine ecosystems, coral reefs and coral bleaching, ocean plastic pollution and gyres, overfishing, and sustainable marine management.",
+      "key_points": [
+        "Oceans cover over 70% of the Earth's surface, regulate global climate via ocean currents, produce oxygen via phytoplankton, and absorb around 30% of human CO2 emissions.",
+        "Coral reefs are 'the rainforests of the sea' — warm, shallow, sunlit waters home to 25% of marine species. Rising sea temperatures and ocean acidification cause CORAL BLEACHING (corals expel their symbiotic algae and turn white).",
+        "Plastic pollution: Millions of tonnes of single-use plastic enter the oceans each year, trapped by rotating ocean currents into huge 'garbage patches' (gyres) and breaking down into microplastics that bioaccumulate in marine food webs.",
+        "Sustainable management includes Marine Protected Areas (MPAs), fishing quotas and larger net mesh sizes (to let juvenile fish escape and breed), and reducing single-use plastics."
+      ],
+      "reference_table": [
+        { "term": "Coral Bleaching", "detail": "Caused by warming seas & ocean acidification; corals expel algae and turn white" },
+        { "term": "Microplastics", "detail": "Tiny plastic fragments (<5 mm) ingested by plankton and fish, entering the food chain" },
+        { "term": "Ocean Gyre", "detail": "Large system of rotating ocean currents that traps floating plastic waste" },
+        { "term": "Sustainable Fishing", "detail": "Quotas, Marine Protected Areas (no-take zones), and larger mesh sizes to protect young fish" }
+      ],
+      "exam_tip": "Gigi's Tip: Remember that plastic does NOT biodegrade in the ocean — UV light and waves merely break it into smaller microplastics that enter marine food chains!",
+      "display_order": 8
+    },
+    {
+      "id": "geog-damage-deforestation",
+      "name": "Spring 2: Damage and Deforestation",
+      "summary": "Tropical rainforest structure and plant/animal adaptations, causes and impacts of deforestation in the Amazon, and sustainable management.",
+      "key_points": [
+        "Tropical rainforests lie near the Equator (0°) and have an equatorial climate: hot all year (26–28°C) and high rainfall (>2,000 mm/year), giving immense biodiversity.",
+        "Four rainforest layers from bottom to top: Forest Floor / Shrub Layer (dark, rapid decomposition) → Under Canopy → Main Canopy (continuous leafy roof where most wildlife lives) → Emergent Layer (giant trees up to 50m+).",
+        "Plant adaptations: Drip-tip leaves (shed heavy rain quickly so branches don't snap), Buttress roots (wide surface roots supporting tall trees in thin soil), Lianas and Epiphytes.",
+        "Main causes of deforestation in the Amazon: Cattle ranching (largest cause ~65–70%), commercial soy/palm oil farming, logging, mining, road building (Trans-Amazonian Highway), and hydroelectric dams.",
+        "Sustainable rainforest management: Selective logging (only cutting mature trees), replanting/afforestation, ecotourism, and protecting Indigenous territories."
+      ],
+      "reference_table": [
+        { "term": "4 Layers of the Rainforest", "detail": "Shrub/Forest Floor → Under Canopy → Canopy → Emergent Layer" },
+        { "term": "Drip-tip Leaves & Buttress Roots", "detail": "Drip-tips shed heavy rain; Buttress roots anchor tall trees & absorb surface nutrients" },
+        { "term": "Top Cause of Amazon Deforestation", "detail": "Cattle ranching (followed by commercial crop farming, logging, mining & roads)" },
+        { "term": "Selective Logging", "detail": "Only felling specific mature trees so the overall canopy and ecosystem survive" }
+      ],
+      "exam_tip": "Gigi's Tip: Explain the double climate impact of deforestation: 1) Cutting down trees stops them absorbing CO2 via photosynthesis, AND 2) Burning the cleared trees releases stored carbon as CO2!",
+      "display_order": 9
+    },
+    {
+      "id": "geog-tourism",
+      "name": "Summer 1 & 2: Tourism",
+      "summary": "Reasons for the global growth of tourism, economic/social/environmental impacts of mass tourism, and sustainable ecotourism.",
+      "key_points": [
+        "Global tourism has grown rapidly since the 1950s due to: higher disposable income, more paid holiday leave, cheaper air travel (budget airlines), larger jet aircraft, and online booking/social media.",
+        "Positive impacts of tourism: Creates jobs (the 'multiplier effect' as tourists spend money in hotels, restaurants, and transport), brings foreign currency (GDP), and funds infrastructure (airports, roads, clean water).",
+        "Negative impacts of mass tourism: Seasonal low-paid jobs, 'economic leakage' (profits going to foreign-owned hotel chains), footpath erosion, litter, water shortages, and loss of local culture.",
+        "Ecotourism is small-scale, sustainable tourism in fragile natural environments that minimises environmental damage, educates visitors, and employs local people directly."
+      ],
+      "reference_table": [
+        { "term": "Multiplier Effect", "detail": "Tourist spending creates jobs & income that circulate and boost the wider local economy" },
+        { "term": "Economic Leakage", "detail": "When tourist money leaves the host country to pay foreign-owned airlines and hotel chains" },
+        { "term": "Mass Tourism", "detail": "Large numbers of tourists visiting popular resorts (often causing congestion & pollution)" },
+        { "term": "Ecotourism", "detail": "Small-scale, nature-focused sustainable tourism that benefits local communities & conservation" }
+      ],
+      "exam_tip": "Gigi's Tip: When evaluating tourism in an exam question, categorise impacts into SEE: Social, Economic (Multiplier Effect vs Economic Leakage), and Environmental!",
+      "display_order": 10
+    }
+  ],
+  "questions": [
+    {
+      "id": "geog-ww-q1",
+      "topic_id": "geog-weather-vs-climate",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "What is the key difference between 'weather' and 'climate'?",
+      "options": [
+        "Weather is the day-to-day state of the atmosphere; climate is the average weather over a 30-year period",
+        "Weather measures annual precipitation patterns; climate records daily barometric pressure fluctuations",
+        "Weather describes regional seasonal variations; climate represents short-term morning temperature spikes",
+        "Weather is measured exclusively from satellites; climate is observed through ground-based weather vanes"
+      ],
+      "answer": "Weather is the day-to-day state of the atmosphere; climate is the average weather over a 30-year period",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Weather is short-term (hour-to-hour / day-to-day atmospheric conditions); Climate is long-term average weather over 30 years.",
+      "explanation": "Meteorologists define climate using 30-year averages of temperature and precipitation."
+    },
+    {
+      "id": "geog-wvc-q2",
+      "topic_id": "geog-weather-vs-climate",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "On a standard Climate Graph, what do the BLUE BARS and the RED LINE represent?",
+      "options": [
+        "Blue bars = average monthly rainfall (mm); Red line = average monthly temperature (°C)",
+        "Blue bars = sustained surface wind velocity (mph); Red line = average cloud cover (oktas)",
+        "Blue bars = average monthly temperature (°C); Red line = total monthly precipitation (mm)",
+        "Blue bars = daily bright sunshine hours; Red line = mean sea-level air pressure (millibars)"
+      ],
+      "answer": "Blue bars = average monthly rainfall (mm); Red line = average monthly temperature (°C)",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "On a climate graph, blue bars show monthly precipitation (rainfall in mm) and the red line shows average monthly temperature (°C).",
+      "explanation": "Always read the blue rainfall bars against the precipitation axis (mm) and the red temperature points against the temperature axis (°C)."
+    },
+    {
+      "id": "geog-wvc-q3",
+      "topic_id": "geog-weather-vs-climate",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "Over how many years do meteorologists calculate average weather data to define a region's 'climate'? (Write the number only).",
+      "options": [],
+      "answer": "30",
+      "accepted_answers": [
+        "30",
+        "30 years",
+        "thirty",
+        "thirty years"
+      ],
+      "required_keywords": [],
+      "key_point": "Climate is the average weather conditions of a place measured over a standard period of 30 years.",
+      "explanation": "The World Meteorological Organization uses a 30-year period to smooth out year-to-year weather variations."
+    },
+    {
+      "id": "geog-wvc-q4",
+      "topic_id": "geog-weather-vs-climate",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Why are places near the Equator (low latitude) much hotter than places near the North and South Poles (high latitude)?",
+      "options": [
+        "At the Equator, the sun's rays hit the Earth at a direct, concentrated angle over a smaller surface area; near the Poles, the curved Earth spreads the rays over a much wider area",
+        "The physical curvature of the globe places the Equator millions of kilometres closer to the sun's fiery outer corona than the northern and southern polar latitudes",
+        "Equatorial rainforest biomes lack any reflective stratospheric cloud cover, allowing solar thermal energy to penetrate directly into the continental bedrock",
+        "Dense polar ice sheets act like giant reflective refrigeration mirrors that deflect 100% of cosmic radiation while generating perpetual sub-zero winds"
+      ],
+      "answer": "At the Equator, the sun's rays hit the Earth at a direct, concentrated angle over a smaller surface area; near the Poles, the curved Earth spreads the rays over a much wider area",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Latitude controls temperature because overhead solar radiation at the Equator is concentrated on a small area, whereas oblique polar rays spread over a large area and pass through more atmosphere.",
+      "explanation": "Because the Earth's surface is curved, high-latitude polar regions receive low-angle, spread-out sunlight."
+    },
+    {
+      "id": "geog-wvc-q5",
+      "topic_id": "geog-weather-vs-climate",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "On a climate graph for London, the coldest month is January (5°C) and the warmest month is July (19°C). What is London's annual temperature range in °C? (Write the number only).",
+      "options": [],
+      "answer": "14",
+      "accepted_answers": [
+        "14",
+        "14°c",
+        "14 c",
+        "14 degrees"
+      ],
+      "required_keywords": [],
+      "key_point": "Annual temperature range = highest monthly average temperature minus lowest monthly average temperature (19 - 5 = 14°C).",
+      "explanation": "Subtract the coldest month (5°C) from the warmest month (19°C): 19 - 5 = 14°C."
+    },
+    {
+      "id": "geog-wvc-q6",
+      "topic_id": "geog-weather-vs-climate",
+      "type": "mcq",
+      "difficulty": "challenge",
+      "prompt": "Britain is at the same latitude as freezing Labrador in Canada, yet UK winters are much milder. Which warm ocean current (and global climate factor) keeps the UK's winter climate comparatively mild?",
+      "options": [
+        "The North Atlantic Drift (an extension of the Gulf Stream bringing warm water from the Caribbean)",
+        "The Polar Continental air stream (an easterly flow bringing sub-zero continental air from Siberia)",
+        "The high altitude relief of East Anglia (causing widespread adiabatic warming across valleys)",
+        "The Humboldt ocean current (bringing sub-Antarctic chilly swells northward along the coast)"
+      ],
+      "answer": "The North Atlantic Drift (an extension of the Gulf Stream bringing warm water from the Caribbean)",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "The North Atlantic Drift carries warm water across the Atlantic towards western Britain, warming the prevailing south-westerly winds in winter.",
+      "explanation": "Combined with the moderating effect of the surrounding sea, the North Atlantic Drift prevents UK ports from freezing in winter."
+    },
+    {
+      "id": "geog-ww-q4",
+      "topic_id": "geog-weather-instruments",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "Which weather instrument is used to measure wind speed (using spinning cups), and which instrument measures atmospheric air pressure (in millibars)?",
+      "options": [
+        "Anemometer measures wind speed; Barometer measures air pressure",
+        "Rain gauge measures wind speed; Thermometer measures air pressure",
+        "Wind vane measures rainfall; Anemometer measures cloud cover",
+        "Barometer measures sunshine hours; Thermometer measures wind direction"
+      ],
+      "answer": "Anemometer measures wind speed; Barometer measures air pressure",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Anemometer = wind speed; Wind vane = wind direction; Barometer = air pressure (millibars); Rain gauge = precipitation (mm); Thermometer = temperature (°C).",
+      "explanation": "Spinning cups on an anemometer measure how fast the wind is blowing, while a barometer measures high and low atmospheric pressure."
+    },
+    {
+      "id": "geog-ww-q5",
+      "topic_id": "geog-weather-instruments",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "In what unit (on a scale from 0 to 8, representing eighths of the sky) do meteorologists measure cloud cover?",
+      "options": [],
+      "answer": "Oktas",
+      "accepted_answers": [
+        "oktas",
+        "okta",
+        "eighths"
+      ],
+      "required_keywords": ["okta"],
+      "key_point": "Cloud cover is measured in oktas (eighths of the sky, where 0 oktas = completely clear sky and 8 oktas = completely overcast).",
+      "explanation": "Meteorologists divide the sky into 8 sections (oktas) using a mirror grid to estimate how many eighths are covered by cloud."
+    },
+    {
+      "id": "geog-wi-q3",
+      "topic_id": "geog-weather-instruments",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Why is a Stevenson Screen (the box used to hold weather-station thermometers) painted WHITE, built with SLATTED sides (louvres), and raised on legs 1.2 metres off the ground?",
+      "options": [
+        "White reflects direct solar heat, slatted sides let air circulate freely in the shade, and legs prevent heat radiating from the ground from affecting the thermometer",
+        "White absorbs solar heat to warm internal sensors, slatted sides let rainfall splash inside directly, and legs allow strong gale winds to rock the casing",
+        "White blends invisibly into surrounding snowbanks, slatted sides prevent wild birds from nesting near the dials, and legs keep animals away from the grass",
+        "White conducts geothermal energy upward, slatted sides trap moisture to test relative humidity, and legs keep the equipment elevated for satellite imaging"
+      ],
+      "answer": "White reflects direct solar heat, slatted sides let air circulate freely in the shade, and legs prevent heat radiating from the ground from affecting the thermometer",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "A Stevenson Screen measures true air temperature in the shade: white paint reflects sunlight, louvres allow ventilation, and 1.2m legs isolate it from ground heat.",
+      "explanation": "If a thermometer sits in direct sunlight, it heats up the glass/metal and gives a falsely high reading; the Stevenson Screen solves this."
+    },
+    {
+      "id": "geog-wi-q4",
+      "topic_id": "geog-weather-instruments",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Where should a Rain Gauge be sited to get the most accurate measurement of daily rainfall (in mm), and why?",
+      "options": [
+        "In an open grassy area well away from buildings and trees, with its rim 30 cm above ground so it is neither sheltered from rain nor affected by drips or ground splashes",
+        "Directly underneath a broad deciduous tree canopy where overhanging leaves can funnel intercepted rainwater droplets straight into the measuring cylinder",
+        "Sheltered tightly against a tall south-facing brick school wall where strong gale winds and gusts are blocked from knocking the brass collecting funnel",
+        "Mounted inside an enclosed wooden Stevenson Screen alongside the thermometers so collecting funnels remain entirely shielded from high evaporation rates"
+      ],
+      "answer": "In an open grassy area well away from buildings and trees, with its rim 30 cm above ground so it is neither sheltered from rain nor affected by drips or ground splashes",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "A rain gauge must be placed in an open site at least twice as far from buildings/trees as their height, preventing interception/shelter or extra leaf drips.",
+      "explanation": "Sinking the rain gauge into grass with the rim 30 cm high keeps it stable and stops raindrops splashing in from the ground."
+    },
+    {
+      "id": "geog-wi-q5",
+      "topic_id": "geog-weather-instruments",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "Which weather instrument has a rotating arrow above fixed compass points (N, E, S, W) to show the direction the wind is blowing FROM?",
+      "options": [],
+      "answer": "Wind vane",
+      "accepted_answers": [
+        "wind vane",
+        "a wind vane",
+        "weather vane",
+        "weathervane",
+        "windvane"
+      ],
+      "required_keywords": ["vane"],
+      "key_point": "A wind vane (weather vane) points into the wind to show the compass direction the wind is blowing FROM (whereas an anemometer measures wind speed).",
+      "explanation": "Don't mix up the two wind instruments: Anemometer = wind speed; Wind vane = wind direction."
+    },
+    {
+      "id": "geog-wi-q6",
+      "topic_id": "geog-weather-instruments",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "What is the name of the observational scale (from Force 0 'Calm' to Force 12 'Hurricane') that estimates wind speed by watching its effects on smoke, leaves, trees, or sea waves?",
+      "options": [],
+      "answer": "Beaufort scale",
+      "accepted_answers": [
+        "beaufort scale",
+        "the beaufort scale",
+        "beaufort"
+      ],
+      "required_keywords": ["beaufort"],
+      "key_point": "The Beaufort Scale (created by Admiral Sir Francis Beaufort) estimates wind force from 0 (calm, smoke rises vertically) to 12 (hurricane).",
+      "explanation": "When an anemometer isn't available, geographers can estimate wind force using the Beaufort Scale."
+    },
+    {
+      "id": "geog-ww-q3",
+      "topic_id": "geog-types-of-rainfall",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "Which type of rainfall (relief, convectional, or frontal) occurs when warm moist air from the sea is forced to rise over a mountain range?",
+      "options": [],
+      "answer": "Relief rainfall",
+      "accepted_answers": ["relief rainfall", "relief", "orographic rainfall", "orographic"],
+      "required_keywords": ["relief"],
+      "key_point": "Relief (orographic) rainfall happens when moist air is forced upwards over high land/hills, cooling and condensing into rain.",
+      "explanation": "As moist air rises up the windward slope of hills or mountains, it cools and condenses, causing relief rainfall."
+    },
+    {
+      "id": "geog-ww-q6",
+      "topic_id": "geog-types-of-rainfall",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Which sequence correctly explains how convectional rainfall forms on a hot summer afternoon?",
+      "options": [
+        "The sun heats the ground → warm air rises rapidly → air cools at higher altitude and water vapour condenses into tall cumulonimbus clouds → heavy rain and thunder fall",
+        "Cold polar air sinks over deep ocean trenches → warms rapidly near seabed vents → evaporates all maritime cloud cover → leaves clear sunny anticyclonic skies",
+        "Moist maritime air is forced up western mountain ranges → condenses into thin cirrus sheets → leaves a dry rain shadow on windward slopes → causes gentle drizzle",
+        "High atmospheric pressure descends from upper orbits → cools surface soil below freezing point → converts surface moisture into frost → freezes mountain glaciers"
+      ],
+      "answer": "The sun heats the ground → warm air rises rapidly → air cools at higher altitude and water vapour condenses into tall cumulonimbus clouds → heavy rain and thunder fall",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Convectional rainfall occurs when strong solar heating warms the ground, causing warm moist air to rise rapidly, cool, and condense into cumulonimbus storm clouds.",
+      "explanation": "Convectional rainfall is common in the south-east of England on hot summer afternoons and occurs daily in tropical rainforests."
+    },
+    {
+      "id": "geog-ww-q7",
+      "topic_id": "geog-types-of-rainfall",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "In relief (orographic) rainfall, what is the two-word geographical term for the dry area on the leeward (sheltered) side of a mountain range where air sinks and warms up, resulting in very little rain?",
+      "options": [],
+      "answer": "Rain shadow",
+      "accepted_answers": [
+        "rain shadow",
+        "the rain shadow",
+        "a rain shadow",
+        "rainshadow"
+      ],
+      "required_keywords": ["shadow"],
+      "key_point": "After losing its moisture on the windward slope of a mountain, air descends and warms on the leeward slope, creating a dry 'rain shadow'.",
+      "explanation": "Western Britain (e.g. Wales, the Lake District, Scottish Highlands) gets heavy relief rain on windward slopes, leaving eastern Britain in a drier rain shadow."
+    },
+    {
+      "id": "geog-ww-q8",
+      "topic_id": "geog-types-of-rainfall",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "What happens when a warm air mass meets a cold air mass to cause frontal rainfall?",
+      "options": [
+        "The lighter, less dense warm air is forced to rise over the heavier, denser cold air; as the warm air rises, it cools and condenses into clouds and rain",
+        "The heavier, moisture-rich warm air sinks rapidly underneath lighter polar cold air; as it descends into valleys it warms and dissolves all existing clouds",
+        "Both colliding air masses neutralise each other completely upon impact, generating an intense high-pressure anticyclone with calm winds and cloudless skies",
+        "Dense cold air pushes warm air sideways across flat plains without any upward movement, causing ground fog while preventing cloud formation or precipitation"
+      ],
+      "answer": "The lighter, less dense warm air is forced to rise over the heavier, denser cold air; as the warm air rises, it cools and condenses into clouds and rain",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Frontal rainfall occurs along a warm or cold front where warm, less dense air is forced upwards over cold, denser air, cooling and condensing into rain.",
+      "explanation": "Frontal rainfall is the most common type of rainfall across the UK because Atlantic depressions frequently bring warm and cold fronts over Britain."
+    },
+    {
+      "id": "geog-tr-q5",
+      "topic_id": "geog-types-of-rainfall",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "In all three types of rainfall, warm air rises and cools until invisible water vapour (gas) turns into tiny liquid water droplets to form clouds. What is the scientific word for gas turning into liquid droplets?",
+      "options": [],
+      "answer": "Condensation",
+      "accepted_answers": [
+        "condensation",
+        "condenses",
+        "condensing"
+      ],
+      "required_keywords": ["condens"],
+      "key_point": "The 4 steps of all rainfall: 1) Warm moist air rises → 2) Air cools → 3) Water vapour CONDENSES into water droplets (clouds) → 4) Precipitation falls.",
+      "explanation": "Including the key word 'condensation' (or 'condenses') is essential for full marks in any Geography rainfall question."
+    },
+    {
+      "id": "geog-ruk-q1",
+      "topic_id": "geog-rainfall-in-the-uk",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Why do upland areas in WESTERN Britain (such as Snowdonia in Wales, the Lake District, and the Scottish Highlands) receive over 2,000 mm of rainfall per year, whereas EASTERN England (such as East Anglia and London) receives only ~550 mm?",
+      "options": [
+        "Prevailing south-westerly winds blow moist air off the Atlantic Ocean, causing heavy relief rainfall over western mountains and leaving eastern England in a drier rain shadow",
+        "Eastern England has much taller mountain ranges than Wales and Scotland, causing massive relief downpours to fall across East Anglia before clouds reach the west",
+        "The Atlantic Ocean borders eastern London while the arid Sahara desert lies immediately west of Wales, blowing scorching dry winds across the Irish Sea into Snowdonia",
+        "Western Britain receives almost all its moisture from intense winter convectional heating, whereas eastern lowlands experience perpetual anticyclonic rain storms"
+      ],
+      "answer": "Prevailing south-westerly winds blow moist air off the Atlantic Ocean, causing heavy relief rainfall over western mountains and leaving eastern England in a drier rain shadow",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Western UK uplands face moist prevailing SW Atlantic winds and get heavy relief rainfall; eastern England lies in the leeward rain shadow.",
+      "explanation": "By the time air masses have crossed the Welsh mountains or the Pennines, they have lost most of their moisture and sink/warm over eastern England."
+    },
+    {
+      "id": "geog-ruk-q2",
+      "topic_id": "geog-rainfall-in-the-uk",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Where and when is CONVECTIONAL rainfall most likely to occur in the UK?",
+      "options": [
+        "In South-East and inland England (such as London and East Anglia) during hot summer afternoons",
+        "Along high exposed mountain summits of the Scottish Highlands during freezing January blizzards",
+        "Exclusively along the coastal headlands of Cornwall and Devon during fierce midwinter gales",
+        "Inside insulated Stevenson Screens across automated weather stations during calm anticyclones"
+      ],
+      "answer": "In South-East and inland England (such as London and East Anglia) during hot summer afternoons",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Convectional rainfall in the UK is most frequent in South-East and inland England on hot summer afternoons when strong sunshine heats the land.",
+      "explanation": "Southern and eastern England reach the highest summer daytime temperatures in the UK, triggering strong upward convection currents and summer thunderstorms."
+    },
+    {
+      "id": "geog-ruk-q3",
+      "topic_id": "geog-rainfall-in-the-uk",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "From which compass direction does the UK's PREVAILING wind (most frequent wind direction, blowing moist air off the Atlantic Ocean) come?",
+      "options": [],
+      "answer": "South-west",
+      "accepted_answers": [
+        "south-west",
+        "south west",
+        "southwest",
+        "sw",
+        "south-westerly",
+        "south westerly"
+      ],
+      "required_keywords": [],
+      "key_point": "The UK's prevailing wind blows from the south-west (SW) across the Atlantic Ocean.",
+      "explanation": "Because the prevailing south-westerly wind travels over thousands of miles of warm Atlantic Ocean, it brings mild, moist air to western Britain."
+    },
+    {
+      "id": "geog-ruk-q4",
+      "topic_id": "geog-rainfall-in-the-uk",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Which type of rainfall occurs across ALL regions of the UK throughout the whole year (and especially in autumn and winter) as Atlantic low-pressure depressions pass over Britain?",
+      "options": [
+        "Frontal rainfall (where warm and cold air masses meet along weather fronts)",
+        "Tropical monsoon depressions (which occur exclusively during summer typhoons)",
+        "Convectional desert precipitation (caused by arid midday sandstorm heating)",
+        "Orographic rain shadow evaporation (which dissolves low cloud across valleys)"
+      ],
+      "answer": "Frontal rainfall (where warm and cold air masses meet along weather fronts)",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Frontal rainfall affects the whole UK all year round as Atlantic depressions carry warm and cold fronts from west to east.",
+      "explanation": "The UK sits right on the boundary (the Polar Front) where warm tropical air from the south meets cold polar air from the north."
+    },
+    {
+      "id": "geog-ruk-q5",
+      "topic_id": "geog-rainfall-in-the-uk",
+      "type": "mcq",
+      "difficulty": "challenge",
+      "prompt": "As an Atlantic depression passes over the UK from west to east, how does the rainfall at the WARM FRONT differ from the rainfall at the COLD FRONT?",
+      "options": [
+        "The warm front brings a wide band of steady, prolonged light-to-moderate rain; the cold front brings a narrower band of heavy downpours and gusty winds",
+        "The warm front causes freezing blizzards and heavy hailstorms; the cold front generates a scorching cloudless heatwave with gentle tropical breezes",
+        "Neither front produces condensation or clouds because frontal boundaries only alter barometric pressure without carrying any atmospheric water vapour",
+        "Both weather fronts remain entirely cloudless over lowlands and only trigger localized drizzle over upland summits that exceed 4,000 metres in altitude"
+      ],
+      "answer": "The warm front brings a wide band of steady, prolonged light-to-moderate rain; the cold front brings a narrower band of heavy downpours and gusty winds",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "At a warm front, warm air rises gently over cold air (hours of steady rain); at a steep cold front, cold air undercuts warm air rapidly (heavy rain showers and squally winds).",
+      "explanation": "On a weather map, a warm front is shown with red semicircles and a cold front is shown with blue triangles."
+    },
+    {
+      "id": "geog-mc-q1",
+      "topic_id": "geog-microclimates",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "What is a 'microclimate'?",
+      "options": [
+        "The distinctive climate of a very small, local area (such as a school playground, garden, or woodland) that differs from the surrounding region",
+        "The long-term average atmospheric pattern measured across an entire continental landmass over a geological epoch spanning more than 10,000 years",
+        "A specialized microscopic precision thermometer calibrated inside university laboratories to record minute fluctuations in subatomic air particles",
+        "A category 5 tropical revolving hurricane system that spans thousands of kilometres across open ocean waters before making landfall on coastlines"
+      ],
+      "answer": "The distinctive climate of a very small, local area (such as a school playground, garden, or woodland) that differs from the surrounding region",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "A microclimate is the local climate of a small-scale area (a few metres to a few kilometres across) where temperature, wind, or moisture differs from the wider region.",
+      "explanation": "'Micro' means small: factors like walls, trees, slope direction, and tarmac create distinct local microclimates around a school or town."
+    },
+    {
+      "id": "geog-mc-q2",
+      "topic_id": "geog-microclimates",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "In the UK (Northern Hemisphere), how does 'ASPECT' (the direction a slope or wall faces) affect a local microclimate?",
+      "options": [
+        "South-facing slopes and walls receive more direct sunlight and are warmer and drier than shady north-facing slopes",
+        "North-facing slopes and walls receive maximum midday solar radiation and are consistently much hotter and drier",
+        "East-facing hillslopes are permanently sheltered from precipitation and never record any measurable rainfall totals",
+        "Aspect exclusively controls regional barometric air pressure and has zero measurable effect on local surface temperatures"
+      ],
+      "answer": "South-facing slopes and walls receive more direct sunlight and are warmer and drier than shady north-facing slopes",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Aspect is the compass direction a slope faces; in the Northern Hemisphere (including the UK), south-facing slopes face the sun and are warmer than north-facing slopes.",
+      "explanation": "Because the UK is north of the Equator, the midday sun shines from the south, warming south-facing walls, gardens, and hillsides."
+    },
+    {
+      "id": "geog-mc-q3",
+      "topic_id": "geog-microclimates",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "During a sunny afternoon at Coombe Girls' School, why is the air directly above a dark tarmac car park or court warmer than the air above a grassy sports field?",
+      "options": [
+        "Dark tarmac has a low albedo and absorbs solar heat energy strongly, radiating warmth into the air above it, whereas grass reflects more light and cools the air via evapotranspiration",
+        "Dark tarmac surfaces have a very high reflective albedo that bounces almost 100% of incoming solar radiation into the troposphere, whereas green grass retains all thermal energy within roots",
+        "School playing field turf generates artificial thermal energy through subterranean gas heating pipes, while playground tarmac remains at constant ambient temperature",
+        "Tarmac court surfaces are constructed at higher topographic elevations than school grass fields, exposing them to stronger solar insolation and lower air density"
+      ],
+      "answer": "Dark tarmac has a low albedo and absorbs solar heat energy strongly, radiating warmth into the air above it, whereas grass reflects more light and cools the air via evapotranspiration",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Surface colour and material affect microclimates: dark tarmac/asphalt and brick absorb heat and warm the air, while grass stays cooler.",
+      "explanation": "This surface-heating effect is also a major reason why cities with lots of concrete and tarmac are warmer than the countryside."
+    },
+    {
+      "id": "geog-mc-q4",
+      "topic_id": "geog-microclimates",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "What three-word geographical term describes how a large city (like London) has a noticeably warmer microclimate than the surrounding rural countryside because of dark tarmac/concrete, heat from buildings/traffic, and less wind?",
+      "options": [],
+      "answer": "Urban heat island",
+      "accepted_answers": [
+        "urban heat island",
+        "the urban heat island",
+        "urban heat island effect",
+        "heat island"
+      ],
+      "required_keywords": ["heat", "island"],
+      "key_point": "An Urban Heat Island (UHI) occurs when a town or city is significantly warmer than its surrounding rural areas due to heat-absorbing surfaces (concrete/tarmac) and heat escaping from buildings and vehicles.",
+      "explanation": "Central London can be up to 4–6°C warmer at night than the surrounding countryside because buildings and roads slowly release stored daytime heat."
+    },
+    {
+      "id": "geog-mc-q5",
+      "topic_id": "geog-microclimates",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "A Year 8 Geography class is carrying out a microclimate fieldwork enquiry to find the warmest, most sheltered spot for new outdoor benches at school. How should they make sure their temperature and wind measurements are FAIR and RELIABLE?",
+      "options": [
+        "Take measurements at all sites at the same time of day, hold the thermometer at the same height off the ground (in the shade, away from warm hands), and let the reading stabilise",
+        "Record Site A at 8:00 am during heavy rain and Site B at 2:00 pm in clear midday sunshine while grasping the glass thermometer bulb firmly inside a bare warm hand",
+        "Measure data at a single accessible location on Monday morning and estimate all remaining survey sites across the campus using regional television weather forecasts",
+        "Lock the digital anemometer and wet-and-dry bulb hygrometer inside a sealed indoor corridor locker so exterior gusts and rainfall cannot disturb the sensitive sensors"
+      ],
+      "answer": "Take measurements at all sites at the same time of day, hold the thermometer at the same height off the ground (in the shade, away from warm hands), and let the reading stabilise",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Fair microclimate fieldwork requires controlling variables: measuring at the same time of day, at a consistent height (~1.2m), shading the thermometer bulb, and repeating readings to calculate an average.",
+      "explanation": "If you measure different sites hours apart, the weather itself might change—so synchronised, standardised readings are essential for valid fieldwork."
+    },
+    {
+      "id": "geog-mc-q6",
+      "topic_id": "geog-microclimates",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "Which of the 5 microclimate factors (Aspect, Surface, Shelter, Buildings, or Physical features) describes the compass direction a slope or wall faces (e.g. south-facing vs north-facing)?",
+      "options": [],
+      "answer": "Aspect",
+      "accepted_answers": [
+        "aspect"
+      ],
+      "required_keywords": ["aspect"],
+      "key_point": "Aspect is the compass direction that a slope or wall faces (south-facing is warmest in the UK).",
+      "explanation": "Remember the 5 microclimate factors: Aspect, Surface, Shelter, Buildings, and Physical features (trees/water)."
+    },
+    {
+      "id": "geog-ww-q2",
+      "topic_id": "geog-wild-weather",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Why does an anticyclone (high-pressure weather system) bring dry, clear skies?",
+      "options": [
+        "Air is sinking and warming as it descends, preventing water vapour from condensing into clouds",
+        "Warm moist maritime air is forced to rise rapidly over mountain ridges to cool into dense stratus",
+        "Steep cold front boundaries undercut tropical air masses and violently push warm moisture upwards",
+        "Global deep-water ocean conveyor currents temporarily halt circulation beneath high-pressure ridges"
+      ],
+      "answer": "Air is sinking and warming as it descends, preventing water vapour from condensing into clouds",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "In an anticyclone (high pressure), air sinks and warms up, so condensation and cloud formation do not occur.",
+      "explanation": "Unlike depressions where rising air cools and condenses into rain clouds, sinking air in an anticyclone brings calm, cloudless weather."
+    },
+    {
+      "id": "geog-ww-q9",
+      "topic_id": "geog-wild-weather",
+      "type": "mcq",
+      "difficulty": "challenge",
+      "prompt": "Which air mass travels to the UK from the south-west across the Atlantic Ocean, bringing mild, cloudy, and wet weather?",
+      "options": [
+        "Tropical Maritime",
+        "Polar Continental",
+        "Arctic Maritime",
+        "Tropical Continental"
+      ],
+      "answer": "Tropical Maritime",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "'Tropical' means warm/mild (from the south) and 'Maritime' means wet/moist (travelled over the Atlantic Ocean), so Tropical Maritime brings mild, wet weather from the south-west.",
+      "explanation": "By contrast, Polar Continental (from Siberia in the east) brings very cold, dry/snowy winter weather, and Tropical Continental (from the south-east/Sahara) brings hot, dry summer heatwaves."
+    },
+    {
+      "id": "geog-ww-q10",
+      "topic_id": "geog-wild-weather",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "How does the weather brought by an anticyclone (high pressure) in the UK differ between summer and winter?",
+      "options": [
+        "Summer anticyclones bring hot, sunny heatwaves and drought risk; winter anticyclones bring clear, very cold days with night-time frost and morning fog",
+        "Summer anticyclones cause severe sub-zero blizzard conditions across lowland valleys; winter anticyclones generate tropical heatwave droughts and wildfires",
+        "Anticyclones produce gale-force westerly squalls, torrential frontal downpours, and violent coastal storm surges in both summer and winter",
+        "Anticyclones develop exclusively over tropical rainforests near the Equator and are deflected entirely away from high European latitudes"
+      ],
+      "answer": "Summer anticyclones bring hot, sunny heatwaves and drought risk; winter anticyclones bring clear, very cold days with night-time frost and morning fog",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Because anticyclones have sinking air and clear skies (no clouds), the sun heats the ground strongly in summer, whereas in winter heat escapes rapidly into space at night, causing frost and radiation fog.",
+      "explanation": "Clouds act like a blanket: without clouds in a winter anticyclone, temperatures plummet overnight, causing ice, frost, and fog."
+    },
+    {
+      "id": "geog-ww-q11",
+      "topic_id": "geog-wild-weather",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "What geographical term is used for a LOW-PRESSURE weather system where warm air rises, cools, and condenses to bring clouds, rain, and strong winds to the UK?",
+      "options": [],
+      "answer": "Depression",
+      "accepted_answers": [
+        "depression",
+        "a depression",
+        "depressions",
+        "low pressure system",
+        "cyclone"
+      ],
+      "required_keywords": ["depression"],
+      "key_point": "A depression is a low-pressure weather system (rising air → clouds, wind, and frontal rain), whereas an anticyclone is a high-pressure system (sinking air → clear, calm weather).",
+      "explanation": "Depressions form over the Atlantic Ocean and move west-to-east across the UK, bringing unsettled, wet, and windy weather."
+    },
+    {
+      "id": "geog-ww-q12",
+      "topic_id": "geog-wild-weather",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "In winter, which air mass travels to the UK from Siberia and eastern Europe (sometimes nicknamed the 'Beast from the East'), bringing freezing temperatures and snow?",
+      "options": [
+        "Polar Continental",
+        "Tropical Maritime",
+        "Tropical Continental",
+        "Equatorial Maritime"
+      ],
+      "answer": "Polar Continental",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Polar Continental air originates over freezing high-latitude land (Siberia/Eastern Europe); if it picks up moisture crossing the North Sea, it brings heavy snow to eastern Britain.",
+      "explanation": "'Polar' = cold and 'Continental' = from the land mass of Eurasia to the east of the UK."
+    },
+    {
+      "id": "geog-cc-q1",
+      "topic_id": "geog-climate-change",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "Which two human activities are the largest sources of excess methane (CH4) and carbon dioxide (CO2) driving the enhanced greenhouse effect?",
+      "options": [
+        "Burning fossil fuels/deforestation (CO2) and cattle farming/rice paddies/landfills (methane)",
+        "Constructing offshore wind turbines (CO2) and manufacturing domestic solar panels (methane)",
+        "Planting broadleaf woodland forests (CO2) and implementing selective timber logging (methane)",
+        "Erecting concrete tidal sea walls (CO2) and operating kerbside glass recycling hubs (methane)"
+      ],
+      "answer": "Burning fossil fuels/deforestation (CO2) and cattle farming/rice paddies/landfills (methane)",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "CO2 comes mainly from burning fossil fuels and deforestation; Methane comes mainly from livestock (cattle), rice paddies, and landfills.",
+      "explanation": "Both carbon dioxide and methane are potent greenhouse gases that trap outgoing infrared heat in the atmosphere."
+    },
+    {
+      "id": "geog-cc-q2",
+      "topic_id": "geog-climate-change",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "Is building higher sea walls and flood barriers an example of climate change 'mitigation' or 'adaptation'?",
+      "options": [],
+      "answer": "Adaptation",
+      "accepted_answers": ["adaptation", "adapting"],
+      "required_keywords": ["adapt"],
+      "key_point": "Adaptation means adjusting to cope with the effects of climate change (like sea walls); Mitigation means reducing greenhouse gas emissions.",
+      "explanation": "Sea walls do not reduce greenhouse gases (mitigation); they protect communities from rising sea levels (adaptation)."
+    },
+    {
+      "id": "geog-cc-q3",
+      "topic_id": "geog-climate-change",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "What is the key difference between the 'Natural Greenhouse Effect' and the 'Enhanced Greenhouse Effect'?",
+      "options": [
+        "The Natural Greenhouse Effect keeps Earth warm enough to support life (~15°C), whereas the Enhanced Greenhouse Effect is caused by human activities adding extra greenhouse gases that trap too much heat",
+        "The Natural Greenhouse Effect is caused by industrial coal power stations, whereas the Enhanced Greenhouse Effect represents beneficial heat trapping produced naturally by equatorial rainforest biomes",
+        "The Natural Greenhouse Effect chills the planetary atmosphere to -50°C, whereas the Enhanced Greenhouse Effect destabilises gravitational pull and removes the protective outer stratospheric ozone shield",
+        "Both scientific terms describe identical atmospheric phenomena driven exclusively by orbital cycles, having zero connection to human fossil fuel emissions or industrial greenhouse gas concentrations"
+      ],
+      "answer": "The Natural Greenhouse Effect keeps Earth warm enough to support life (~15°C), whereas the Enhanced Greenhouse Effect is caused by human activities adding extra greenhouse gases that trap too much heat",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Without the Natural Greenhouse Effect, Earth would be frozen (~-18°C); the Enhanced Greenhouse Effect is human-driven warming from excess CO2, methane, and nitrous oxide.",
+      "explanation": "Human activities since the Industrial Revolution have thickened the 'blanket' of greenhouse gases, trapping extra outgoing infrared radiation."
+    },
+    {
+      "id": "geog-cc-q4",
+      "topic_id": "geog-climate-change",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "How do scientists use deep polar ice cores drilled in Antarctica and Greenland as evidence of past climate change?",
+      "options": [
+        "Tiny air bubbles trapped in deep layers of ice preserve samples of the ancient atmosphere, allowing scientists to measure past CO2 levels and temperatures over hundreds of thousands of years",
+        "Glacial ice strata contain preserved fossilised tree bark and handwritten Roman parchment journals documenting catastrophic storm surges and severe temperature extremes across ancient Europe",
+        "Drilled polar cores record only short-term hourly meteorological fluctuations from yesterday afternoon, offering zero empirical data regarding long-term prehistoric climate trends",
+        "Polar research teams transport millions of extracted ice cylinders directly to alpine reservoir dams to melt them for zero-carbon hydroelectric electricity generation during winter"
+      ],
+      "answer": "Tiny air bubbles trapped in deep layers of ice preserve samples of the ancient atmosphere, allowing scientists to measure past CO2 levels and temperatures over hundreds of thousands of years",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Polar ice cores contain annual layers of snowfall with trapped air bubbles that record atmospheric CO2 concentrations and temperatures up to 800,000 years ago.",
+      "explanation": "Alongside tree rings (dendrochronology) and glacier retreat, ice cores provide decisive scientific proof that current CO2 levels are far higher than in past natural cycles."
+    },
+    {
+      "id": "geog-cc-q5",
+      "topic_id": "geog-climate-change",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "Global sea-level rise is caused by two main processes: 1) melting land ice (glaciers and polar ice sheets), and 2) 'thermal ______', where ocean water itself expands and takes up more space as it warms. What is the missing word?",
+      "options": [],
+      "answer": "Expansion",
+      "accepted_answers": [
+        "expansion",
+        "thermal expansion"
+      ],
+      "required_keywords": ["expansion"],
+      "key_point": "Global sea-level rise has two main causes: melting land ice (glaciers and ice sheets) and thermal expansion (warming seawater expands in volume).",
+      "explanation": "As ocean water absorbs heat, its molecules move further apart and expand in volume—a process called thermal expansion."
+    },
+    {
+      "id": "geog-cc-q6",
+      "topic_id": "geog-climate-change",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Why are low-lying countries such as the Maldives (in the Indian Ocean) and coastal Bangladesh so severely threatened by climate change?",
+      "options": [
+        "Much of their land is only 1–2 metres above sea level, so rising seas and stronger storm surges cause coastal flooding, erosion, loss of homes, and saltwater contamination of farmland and freshwater",
+        "Their major urban population centres sit high within the Himalayan plateau where melting glaciers cause immediate seasonal burial under deep avalanches and severe sub-zero blizzard conditions",
+        "Both nations are entirely landlocked continental states lacking any ocean coastline, making them exceptionally vulnerable to transcontinental desertification and sudden international river diversions",
+        "Rising oceanic water levels threaten only uninhabited sub-polar Antarctic coastlines, while equatorial archipelagoes and delta nations experience rapid land elevation through volcanic activity"
+      ],
+      "answer": "Much of their land is only 1–2 metres above sea level, so rising seas and stronger storm surges cause coastal flooding, erosion, loss of homes, and saltwater contamination of farmland and freshwater",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Low-lying island nations (like the Maldives) and delta countries (like Bangladesh) face existential risks from sea-level rise, coastal flooding, climate displacement, and salinisation of soil/drinking water.",
+      "explanation": "Over 80% of the Maldives' coral islands sit less than 1 metre above sea level, making sea-level rise a critical threat."
+    },
+    {
+      "id": "geog-cc-q7",
+      "topic_id": "geog-climate-change",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Which of the following strategies is an example of climate change MITIGATION (tackling the root causes) rather than adaptation?",
+      "options": [
+        "Switching from coal and gas power stations to renewable wind and solar energy, and planting trees (afforestation) to absorb CO2",
+        "Constructing family residential homes on raised timber stilts across flood-vulnerable river delta communities in Bangladesh",
+        "Constructing movable mechanical flood gates like the Thames Barrier alongside taller reinforced concrete coastal sea walls",
+        "Developing and cultivating genetically modified drought-resistant staple crops to protect harvest yields in semi-arid zones"
+      ],
+      "answer": "Switching from coal and gas power stations to renewable wind and solar energy, and planting trees (afforestation) to absorb CO2",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Mitigation reduces or prevents greenhouse gas emissions (e.g. renewable energy, afforestation, electric vehicles); Adaptation adjusts to the impacts (e.g. stilts, sea walls, drought crops).",
+      "explanation": "Renewable energy and planting trees directly reduce atmospheric CO2, so they mitigate (reduce the cause of) climate change."
+    },
+    {
+      "id": "geog-cc-q8",
+      "topic_id": "geog-climate-change",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "What single geographical word means planting trees to create new forests that act as a 'carbon sink' by absorbing carbon dioxide from the atmosphere during photosynthesis?",
+      "options": [],
+      "answer": "Afforestation",
+      "accepted_answers": [
+        "afforestation",
+        "reforestation",
+        "tree planting",
+        "planting trees"
+      ],
+      "required_keywords": [],
+      "key_point": "Afforestation (planting new trees/forests) and reforestation are key mitigation strategies because trees absorb CO2 via photosynthesis and store carbon in their biomass.",
+      "explanation": "Afforestation is the opposite of deforestation: growing trees removes CO2 from the atmosphere."
+    },
+    {
+      "id": "geog-cc-q9",
+      "topic_id": "geog-climate-change",
+      "type": "mcq",
+      "difficulty": "challenge",
+      "prompt": "Long before humans burned fossil fuels, Earth's climate naturally cycled between cold Glacial periods (Ice Ages) and warmer Interglacial periods during the Quaternary period. Which three NATURAL factors caused those ancient cycles?",
+      "options": [
+        "Milankovitch cycles (changes in Earth's orbit and axial tilt), variations in solar output (sunspots), and major volcanic eruptions",
+        "Emissions from industrial coal-fired power stations, internal combustion petrol engine exhausts, and synthetic microplastic pollution",
+        "Rotating subtropical ocean gyres, commercial selective hardwood logging, and community ecotourism initiatives",
+        "Deploying mechanical sea barriers, calibrating slatted Stevenson screens, and reading spinning-cup anemometers"
+      ],
+      "answer": "Milankovitch cycles (changes in Earth's orbit and axial tilt), variations in solar output (sunspots), and major volcanic eruptions",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Natural climate change over thousands of years is driven by Milankovitch orbital cycles, solar output variations (sunspots), and volcanic ash/aerosols.",
+      "explanation": "While natural factors explain slow Ice Age cycles over 100,000-year timescales, only human greenhouse gas emissions explain the rapid warming since 1850."
+    },
+    {
+      "id": "geog-cc-q10",
+      "topic_id": "geog-climate-change",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "In which French capital city was the landmark 2015 UN Climate Agreement signed (the '______ Agreement'), where nearly 200 countries pledged to keep global warming well below 2°C and pursue 1.5°C?",
+      "options": [],
+      "answer": "Paris",
+      "accepted_answers": [
+        "paris",
+        "the paris agreement",
+        "paris agreement",
+        "paris climate agreement"
+      ],
+      "required_keywords": ["paris"],
+      "key_point": "The 2015 Paris Agreement (COP21) is the global climate mitigation treaty aiming to limit global temperature rise to 1.5°C–2°C above pre-industrial levels.",
+      "explanation": "Under the 2015 Paris Agreement, countries submit national targets (NDCs) to cut greenhouse gas emissions and reach net zero."
+    },
+    {
+      "id": "geog-cc-q11",
+      "topic_id": "geog-climate-change",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Why does large-scale deforestation (cutting down and burning forests) accelerate the Enhanced Greenhouse Effect in TWO distinct ways?",
+      "options": [
+        "Fewer living trees remain to absorb CO2 via photosynthesis, AND burning or decaying the felled trees releases their stored carbon back into the atmosphere as CO2",
+        "Felled rainforest trees release chlorofluorocarbons that puncture the ozone layer, AND bare tropical soil reflects 100% of incoming solar radiation back into space",
+        "Tree roots stop absorbing geothermal heat from the Earth's mantle, AND replanted saplings release vast quantities of methane gas through their drip-tip leaves",
+        "Clearing forest canopies increases relief rainfall on mountain slopes, AND floating timber logs block warm ocean currents like the North Atlantic Drift from flowing"
+      ],
+      "answer": "Fewer living trees remain to absorb CO2 via photosynthesis, AND burning or decaying the felled trees releases their stored carbon back into the atmosphere as CO2",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Deforestation is a double blow to the climate: it destroys a vital 'carbon sink' (less photosynthesis) and turns it into a 'carbon source' when wood is burned or rots.",
+      "explanation": "Forests store billions of tonnes of carbon in their biomass; clearing and burning them both releases CO2 and removes the trees that would have absorbed future CO2."
+    },
+    {
+      "id": "geog-cc-q12",
+      "topic_id": "geog-climate-change",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "What two-word term describes the total amount of greenhouse gases (especially carbon dioxide and methane) emitted directly or indirectly by an individual, event, product, or country? (Hint: Carbon ______).",
+      "options": [],
+      "answer": "Carbon footprint",
+      "accepted_answers": [
+        "carbon footprint",
+        "a carbon footprint",
+        "footprint"
+      ],
+      "required_keywords": ["footprint"],
+      "key_point": "A carbon footprint measures the total greenhouse gas emissions caused by a person, activity, or product (usually measured in tonnes of CO2 equivalent).",
+      "explanation": "Walking, cycling, insulating your home, and eating less red meat all help reduce an individual's carbon footprint."
+    },
+    {
+      "id": "geog-cc-q13",
+      "topic_id": "geog-climate-change",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "How is climate change predicted to affect the United Kingdom's weather and environment over the coming decades?",
+      "options": [
+        "Hotter, drier summers with more heatwaves and droughts, milder but wetter winters with more frequent river flooding, and faster coastal erosion along eastern cliffs",
+        "Permanent year-round arctic glaciation across southern England, an end to all frontal depressions, and a 50-metre drop in sea level around the Thames Estuary",
+        "The formation of equatorial tropical rainforests in Scotland, daily afternoon monsoons in January, and the complete disappearance of prevailing south-westerly winds",
+        "Identical temperatures every single month of the year with zero precipitation, turning the entire Pennines mountain range into a cold polar desert biome"
+      ],
+      "answer": "Hotter, drier summers with more heatwaves and droughts, milder but wetter winters with more frequent river flooding, and faster coastal erosion along eastern cliffs",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "UK climate change impacts include hotter/drier summers (heatwaves, water shortages, crop stress), milder/wetter winters (flash and river flooding), and coastal erosion/flooding.",
+      "explanation": "Warmer air holds more moisture, making UK winter storms and depressions wetter, while summer anticyclones bring more intense heatwaves."
+    },
+    {
+      "id": "geog-cc-q14",
+      "topic_id": "geog-climate-change",
+      "type": "non_mcq",
+      "difficulty": "challenge",
+      "prompt": "What is the name of the movable flood barrier across the River Thames in East London that protects the capital from storm surges and rising sea levels (a classic UK example of climate change adaptation)?",
+      "options": [],
+      "answer": "Thames Barrier",
+      "accepted_answers": [
+        "thames barrier",
+        "the thames barrier"
+      ],
+      "required_keywords": ["thames", "barrier"],
+      "key_point": "The Thames Barrier is a major flood defence (adaptation strategy) protecting London from tidal storm surges and sea-level rise.",
+      "explanation": "Raising the steel gates of the Thames Barrier stops high North Sea storm surges from flooding central London."
+    },
+    {
+      "id": "geog-sos-q1",
+      "topic_id": "geog-save-our-seas",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "What happens during 'coral bleaching' when ocean temperatures rise?",
+      "options": [
+        "Stressed corals expel the microscopic algae living in their tissues, turning white and risking starvation",
+        "Corals rapidly accelerate calcification rates, depositing twice as much limestone and turning vibrant purple",
+        "Floating microplastic particles adhere to polyps and coat the entire barrier reef surface in synthetic white film",
+        "Predatory deep-sea pelagic fish migrate into shallow lagoons to consume the calcium carbonate skeleton of the reef"
+      ],
+      "answer": "Stressed corals expel the microscopic algae living in their tissues, turning white and risking starvation",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Warming sea temperatures stress corals into expelling their symbiotic algae (zooxanthellae), turning the coral white ('coral bleaching').",
+      "explanation": "Without their symbiotic algae, corals lose both their colour and their primary source of food."
+    },
+    {
+      "id": "geog-sos-q2",
+      "topic_id": "geog-save-our-seas",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "What term is used for tiny plastic particles (smaller than 5 mm) formed when ocean plastic waste breaks down and enters marine food chains?",
+      "options": [],
+      "answer": "Microplastics",
+      "accepted_answers": ["microplastics", "microplastic", "micro-plastics"],
+      "required_keywords": ["microplastic"],
+      "key_point": "Microplastics are plastic fragments under 5 mm that are ingested by plankton and fish and bioaccumulate up the food web.",
+      "explanation": "Waves and UV sunlight fragment larger plastic litter into microplastics."
+    },
+    {
+      "id": "geog-dd-q1",
+      "topic_id": "geog-damage-deforestation",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "Why do many tropical rainforest leaves have 'drip-tips' (pointed, waxy tips)?",
+      "options": [
+        "To allow heavy equatorial rain to run off quickly so the leaf is not weighed down or damaged by fungus/moss",
+        "To retain puddles of intercepted precipitation so tree frogs can lay eggs and swim safely across leaf blades",
+        "To provide sharp barbed thorns that deter herbivorous arboreal primates from grazing on tender canopy foliage",
+        "To capture and insulate falling winter snow so delicate interior cellular structures avoid severe frost damage"
+      ],
+      "answer": "To allow heavy equatorial rain to run off quickly so the leaf is not weighed down or damaged by fungus/moss",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Drip-tip leaves shed heavy daily rainfall rapidly, preventing broken branches and fungal growth.",
+      "explanation": "With over 2,000 mm of rain a year, rainforest plants need waxy drip-tips to channel water off their leaves."
+    },
+    {
+      "id": "geog-dd-q2",
+      "topic_id": "geog-damage-deforestation",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "What is the single largest human cause of deforestation in the Amazon rainforest?",
+      "options": [
+        "Cattle ranching (clearing forest for beef pasture)",
+        "Small-scale community ecotourism and guided walking trails",
+        "Sustainable rubber tapping conducted by Indigenous tribes",
+        "Constructing commercial wind turbine farms and solar parks"
+      ],
+      "answer": "Cattle ranching (clearing forest for beef pasture)",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Cattle ranching accounts for roughly 65–70% of deforestation in the Amazon rainforest.",
+      "explanation": "Large areas of rainforest are cleared and burned to create pasture for beef cattle, alongside commercial soy farming, logging, and mining."
+    },
+    {
+      "id": "geog-dd-q3",
+      "topic_id": "geog-damage-deforestation",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "What is the name of the tallest layer of the tropical rainforest, where giant trees (up to 50m+) poke out above the main canopy?",
+      "options": [],
+      "answer": "Emergent layer",
+      "accepted_answers": ["emergent layer", "emergent", "the emergent layer", "emergents"],
+      "required_keywords": ["emergent"],
+      "key_point": "The 4 rainforest layers from bottom to top are: Shrub/Forest Floor → Under Canopy → Canopy → Emergent Layer.",
+      "explanation": "The Emergent Layer consists of the tallest trees that rise above the dense main canopy."
+    },
+    {
+      "id": "geog-tour-q1",
+      "topic_id": "geog-tourism",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "In the geography of tourism, what is meant by 'economic leakage'?",
+      "options": [
+        "When money spent by tourists leaves the local host country because airlines, tour operators, and all-inclusive hotel chains are owned by foreign companies",
+        "When millions of litres of chlorinated freshwater leak uncontrollably from coastal hotel swimming pools and filtration systems into marine nature reserves",
+        "When overseas international visitors distribute generous informal cash tips directly to independent domestic taxi operators, market stallholders, and local tour guides",
+        "When national treasury officials reinvest airport departure taxes into building rural secondary schools and health clinics"
+      ],
+      "answer": "When money spent by tourists leaves the local host country because airlines, tour operators, and all-inclusive hotel chains are owned by foreign companies",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Economic leakage occurs when tourism revenue flows back to foreign-owned multinational companies rather than staying in the local community.",
+      "explanation": "All-inclusive package holidays often cause high economic leakage because bookings go to overseas corporations."
+    },
+    {
+      "id": "geog-tour-q2",
+      "topic_id": "geog-tourism",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "What single word describes small-scale, environmentally responsible tourism to natural areas that conserves the environment and supports local people?",
+      "options": [],
+      "answer": "Ecotourism",
+      "accepted_answers": ["ecotourism", "eco-tourism", "sustainable tourism"],
+      "required_keywords": ["eco"],
+      "key_point": "Ecotourism is small-scale sustainable tourism that protects ecosystems and benefits local communities.",
+      "explanation": "Ecotourism educates travellers, limits visitor numbers, and channels income directly to local conservation and residents."
+    }
+  ]
+}

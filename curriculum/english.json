@@ -1,0 +1,564 @@
+{
+  "subject": {
+    "id": "english",
+    "name": "English Literature & Language",
+    "icon": "🖋️",
+    "color": "#7c3aed",
+    "description": "Coombe Girls' Year 8 English: The Victorian Novel & Gothic ('The Hound of the Baskervilles'), Modernism & Social Change ('Journey's End' & WWI Poetry), 'Twelfth Night' & Comic Writing, and PEEL / SPaG",
+    "display_order": 3
+  },
+  "topics": [
+    {
+      "id": "eng-victorian-gothic-baskervilles",
+      "name": "Autumn: The Victorian Novel, Crime & The Gothic ('The Hound of the Baskervilles')",
+      "summary": "Sir Arthur Conan Doyle's 'The Hound of the Baskervilles', Gothic & detective conventions, pathetic fallacy, rationality vs superstition, and narrative tension.",
+      "key_points": [
+        "In 'The Hound of the Baskervilles', Conan Doyle juxtaposes Sherlock Holmes's scientific rationalism and deduction (London/Enlightenment) with the supernatural curse and gothic wilderness of Dartmoor.",
+        "Gothic conventions include isolated, bleak settings (Grimpen Mire on Dartmoor), eerie fog, family curses, ancient mansions (Baskerville Hall), and the uncanny.",
+        "Pathetic fallacy uses weather and nature (such as the dense Dartmoor fog and howling wind) to mirror characters' fear, mystery, and moral danger.",
+        "Dr John Watson acts as the first-person narrator and 'foil' to Holmes: seeing clues through Watson's eyes withholds solutions from the reader to build suspense.",
+        "In 'The Curious Incident of the Dog in the Night-Time' (Year 8 mini-unit), Christopher Boone's logical, observant perspective also draws on Sherlock Holmes's detective methods."
+      ],
+      "reference_table": [
+        { "term": "Pathetic Fallacy", "detail": "Using weather/environment (e.g. Dartmoor fog) to reflect mood or danger" },
+        { "term": "Juxtaposition in Baskervilles", "detail": "Rational science & logic (Holmes) vs Superstition & Gothic terror (the Hound)" },
+        { "term": "Narrative Foil (Dr Watson)", "detail": "Contrasts with Holmes to highlight Holmes's brilliance and keep the reader guessing" },
+        { "term": "Red Herring", "detail": "A misleading clue in detective fiction (e.g. Barrymore's midnight candle signals to Selden)" }
+      ],
+      "exam_tip": "Gigi's Tip: When analysing an extract from 'The Hound of the Baskervilles', always connect descriptions of Dartmoor (the mire, fog, granite tors) to the theme of the unknown vs rational deduction!",
+      "display_order": 1
+    },
+    {
+      "id": "eng-modernism-journeys-end-poetry",
+      "name": "Spring: Modernism & Social Change ('Journey's End', War Poetry & Persuasive Writing)",
+      "summary": "R.C. Sherriff's 'Journey's End', World War I poetry, themes of conflict, trauma and women's rights, and persuasive article writing (DAFOREST).",
+      "key_points": [
+        "R.C. Sherriff's play 'Journey's End' (set in a claustrophobic dugout in St Quentin, 1918) explores the psychological toll of trench warfare through Captain Stanhope, Lieutenant Osborne ('Uncle'), Raleigh, and Hibbert.",
+        "Hero-worship vs Reality: Young 2nd Lieutenant Raleigh arrives idolising Stanhope from school, unaware that three years of trench horror have driven Stanhope to alcoholism and trauma (shell shock).",
+        "WWI War Poetry contrasts patriotic propaganda (e.g. Jessie Pope / Rupert Brooke) with the visceral realism and pity of war (e.g. Wilfred Owen's 'Dulce et Decorum Est' and Siegfried Sassoon).",
+        "Poetic techniques: Enjambment (lines running over without punctuation), Caesura (mid-line pause using punctuation), Sibilance (repeating 's'/'sh' sounds), and Simile/Metaphor.",
+        "Persuasive Article Writing (Section C) uses DAFOREST: Direct address, Alliteration/Anecdote, Facts, Opinions, Rhetorical questions, Emotive language, Statistics, and Triplets (Rule of Three)."
+      ],
+      "reference_table": [
+        { "term": "Captain Stanhope & Osborne", "detail": "Stanhope = brave but traumatised commander; Osborne ('Uncle') = calm, paternal second-in-command" },
+        { "term": "Enjambment vs Caesura", "detail": "Enjambment = line runs on without punctuation; Caesura = mid-line pause caused by punctuation" },
+        { "term": "Sibilance", "detail": "Repetition of 's'/'sh' sounds (e.g. whistling shells or sinister quiet in the trenches)" },
+        { "term": "DAFOREST (Persuasive Writing)", "detail": "Direct address, Alliteration, Facts, Opinions, Rhetorical questions, Emotive language, Statistics, Triplets" }
+      ],
+      "exam_tip": "Gigi's Tip: In 'Journey's End', pay close attention to STAGE DIRECTIONS and props (like Stanhope's whiskey glass or Osborne reading 'Alice in Wonderland') — they reveal how the men cope with unbearable tension!",
+      "display_order": 2
+    },
+    {
+      "id": "eng-twelfth-night-comedy",
+      "name": "Summer: Shakespeare's 'Twelfth Night' & Comic Writing",
+      "summary": "Shakespearean comedy in 'Twelfth Night', dramatic irony, disguise and gender, subverting status (Malvolio), and comic methods.",
+      "key_points": [
+        "In 'Twelfth Night', shipwrecked Viola disguises herself as a male page named 'Cesario' to serve Duke Orsino in Illyria, creating a love triangle: Viola loves Orsino, Orsino loves Olivia, and Olivia falls in love with 'Cesario'!",
+        "Dramatic irony drives the comedy: the audience knows 'Cesario' is actually Viola in disguise (and that her twin brother Sebastian is alive), while the characters on stage are baffled.",
+        "The subplot mocks Puritanical hypocrisy and self-love (hubris): Sir Toby Belch, Maria, Sir Andrew Aguecheek, and Feste trick Olivia's pompous steward Malvolio into wearing yellow stockings and cross-garters.",
+        "Iambic pentameter (10 syllables, 5 'da-DUM' beats) is used mainly for noble verse, while prose is often used for comic scenes, letters, and lower-status or drunken characters.",
+        "Comic techniques include slapstick (physical comedy), wordplay/puns, hyperbole (exaggeration), mistaken identity, and role reversal (topsy-turvy 'Twelfth Night' festival disorder)."
+      ],
+      "reference_table": [
+        { "term": "Love Triangle in Illyria", "detail": "Viola (as Cesario) → loves Orsino → loves Olivia → loves 'Cesario'" },
+        { "term": "Dramatic Irony", "detail": "Audience knows Viola is disguised as Cesario while Olivia & Orsino do not" },
+        { "term": "Malvolio's Downfall", "detail": "Tricked by Maria's forged letter into wearing yellow stockings & smiling constantly" },
+        { "term": "Soliloquy", "detail": "A character speaks alone on stage (e.g. Viola's 'I left no ring with her' speech)" }
+      ],
+      "exam_tip": "Gigi's Tip: Link the title 'Twelfth Night' to the Elizabethan Feast of Epiphany, when social order was turned upside down — explaining why servants (Maria/Feste) outwit their social superior (Malvolio)!",
+      "display_order": 3
+    },
+    {
+      "id": "eng-peel-spag-mastery",
+      "name": "Core Skills: PEEL Analytical Essays & SPaG Mastery",
+      "summary": "Structuring Section B reading analysis essays using PEEL, embedding quotations, clauses, semicolons/colons, and active/passive voice.",
+      "key_points": [
+        "PEEL Paragraph Structure: Point (clear argument answering the question), Evidence (short embedded quotation), Explain/Zoom-in (analyse specific word choices, connotations, and literary techniques), Link (connect to writer's purpose/context).",
+        "A main (independent) clause makes complete sense on its own; a subordinate (dependent) clause begins with a subordinating conjunction (Although, Because, While, Since) and cannot stand alone.",
+        "A semicolon (;) joins two closely related main clauses without a conjunction; a colon (:) introduces a list, quotation, or explanation after a complete main clause.",
+        "Active vs Passive voice: Active = subject performs the action ('Conan Doyle creates tension'); Passive = subject receives the action ('Tension is created by Conan Doyle')."
+      ],
+      "reference_table": [
+        { "term": "PEEL + Zoom-In", "detail": "Point → Embedded Quote → Explain & Zoom in on a keyword's connotations → Link to context/reader" },
+        { "term": "Semicolon (;)", "detail": "Separates two complete, closely linked independent clauses" },
+        { "term": "Colon (:)", "detail": "Follows a main clause to introduce an explanation, reveal, or list" },
+        { "term": "Oxymoron", "detail": "Two contradictory words placed directly together (e.g. 'sweet sorrow', 'deafening silence')" }
+      ],
+      "exam_tip": "Gigi's Tip: In Section B essay questions, embed short 2–5 word quotations inside your own sentence rather than dropping in huge unanalysed blocks of text!",
+      "display_order": 4
+    }
+  ],
+  "questions": [
+    {
+      "id": "eng-vg-q1",
+      "topic_id": "eng-victorian-gothic-baskervilles",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "In 'The Hound of the Baskervilles', which literary device is used when Conan Doyle describes the thick, gloomy Dartmoor fog and bleak moorland to mirror the characters' fear and danger?",
+      "options": ["Pathetic fallacy", "Extended metaphor", "Dramatic monologue", "Anthropomorphism"],
+      "answer": "Pathetic fallacy",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Pathetic fallacy uses weather and natural scenery (like Dartmoor's fog and mire) to reflect human emotion and atmosphere.",
+      "explanation": "Conan Doyle uses the menacing weather and landscape of Dartmoor as pathetic fallacy to heighten gothic suspense."
+    },
+    {
+      "id": "eng-vg-q2",
+      "topic_id": "eng-victorian-gothic-baskervilles",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Which key thematic contrast (juxtaposition) lies at the heart of 'The Hound of the Baskervilles'?",
+      "options": [
+        "Scientific rationalism and logical deduction vs supernatural superstition and the Gothic curse",
+        "Elizabethan romantic comedy and court disguises vs tragic revenge and family rivalry",
+        "Brutal industrial trench warfare in Western Europe vs domestic recruitment propaganda on the British home front",
+        "Strict Victorian domestic gender roles in London vs chaotic political rebellion abroad"
+      ],
+      "answer": "Scientific rationalism and logical deduction vs supernatural superstition and the Gothic curse",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "The novel juxtaposes Sherlock Holmes's rational, scientific deduction with the gothic legend of the supernatural curse.",
+      "explanation": "Holmes represents Victorian science and logic triumphing over ancient superstition and fear."
+    },
+    {
+      "id": "eng-vg-q3",
+      "topic_id": "eng-victorian-gothic-baskervilles",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "In detective fiction like 'The Hound of the Baskervilles', what is the two-word term for a misleading clue that distracts the detective and reader from the real culprit?",
+      "options": [],
+      "answer": "Red herring",
+      "accepted_answers": ["red herring", "a red herring", "red herrings"],
+      "required_keywords": ["red", "herring"],
+      "key_point": "A 'red herring' is a false or misleading clue planted in a mystery story to build suspense.",
+      "explanation": "Clues like Barrymore signalling with a candle (actually helping the escaped convict Selden) act as red herrings."
+    },
+    {
+      "id": "eng-vg-q4",
+      "topic_id": "eng-victorian-gothic-baskervilles",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "Who is the first-person narrator of 'The Hound of the Baskervilles' who accompanies Sir Henry to Baskerville Hall and sends reports back to Sherlock Holmes?",
+      "options": [],
+      "answer": "Dr Watson",
+      "accepted_answers": ["dr watson", "watson", "john watson", "dr john watson"],
+      "required_keywords": ["watson"],
+      "key_point": "Dr John Watson narrates the story and serves as a foil to Sherlock Holmes.",
+      "explanation": "Using Dr Watson as the narrator allows Conan Doyle to hide Holmes's deductions until the dramatic reveal."
+    },
+    {
+      "id": "eng-vg-q5",
+      "topic_id": "eng-victorian-gothic-baskervilles",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "In 'The Hound of the Baskervilles', how does the villain Jack Stapleton make the giant mastiff-bloodhound appear like a glowing supernatural demon from hell on the dark moor?",
+      "options": [
+        "He coats the hound's muzzle and fur in glowing, odourless phosphorus paint to exploit the Baskerville family superstition",
+        "He attaches battery-powered electric lanterns to the hound's collar while projecting holographic illusions across the mire",
+        "He trains a pack of wild Dartmoor wolves to howl in unison while firing flares from the roof of Merripit House at midnight",
+        "He bribes Dr Mortimer to poison Sir Henry's drink with hallucinogenic herbs so that ordinary sheepdogs look like monsters"
+      ],
+      "answer": "He coats the hound's muzzle and fur in glowing, odourless phosphorus paint to exploit the Baskerville family superstition",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Stapleton uses cunning scientific trickery (phosphorus paint on a real starved hound) to weaponise the gothic legend of the Baskerville curse.",
+      "explanation": "This reveal reinforces Conan Doyle's central theme: what appears supernatural and terrifying has a rational, human explanation."
+    },
+    {
+      "id": "eng-vg-q6",
+      "topic_id": "eng-victorian-gothic-baskervilles",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "What is the name of the treacherous, deadly bog on Dartmoor where ponies and men can be sucked under the mud, and where Stapleton hides the hound?",
+      "options": [],
+      "answer": "Grimpen Mire",
+      "accepted_answers": ["grimpen mire", "the grimpen mire", "grimpen"],
+      "required_keywords": ["grimpen"],
+      "key_point": "The Grimpen Mire symbolises physical danger, moral corruption, and the untamed gothic wilderness of Dartmoor.",
+      "explanation": "Even the name 'Grimpen Mire' uses harsh, ominous sounds ('grim', 'mire') to create a Gothic atmosphere of entrapment and death."
+    },
+    {
+      "id": "eng-vg-q7",
+      "topic_id": "eng-victorian-gothic-baskervilles",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Why does Conan Doyle choose Dr Watson (rather than Sherlock Holmes himself) to narrate 'The Hound of the Baskervilles' and travel to Dartmoor without Holmes in the middle chapters?",
+      "options": [
+        "Because Watson shares the reader's limited knowledge and fear, withholding Holmes's brilliant deductions to build mystery and suspense",
+        "Because Sherlock Holmes refuses to leave Baker Street during the entire novel and never sets foot on Dartmoor at any point in the plot",
+        "Because Dr Watson is secretly in league with Jack Stapleton and uses his diary letters to mislead the police at Scotland Yard",
+        "Because Victorian publishing laws forbade detective novelists from writing stories from the perspective of an unmarried sleuth"
+      ],
+      "answer": "Because Watson shares the reader's limited knowledge and fear, withholding Holmes's brilliant deductions to build mystery and suspense",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Dr Watson acts as a narrative foil: his loyal but ordinary perspective keeps the reader in suspense while highlighting Holmes's genius.",
+      "explanation": "If Holmes narrated the story himself, he would solve the clues too quickly and spoil the Gothic tension."
+    },
+    {
+      "id": "eng-vg-q8",
+      "topic_id": "eng-victorian-gothic-baskervilles",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Which of the following is a classic convention of Victorian Gothic fiction found in 'The Hound of the Baskervilles'?",
+      "options": [
+        "An isolated ancestral estate (Baskerville Hall) haunted by an ancient family curse and surrounded by bleak, wild moorland",
+        "A cheerful, sunlit Mediterranean courtyard where disguised aristocrats exchange witty romantic puns and playful love letters",
+        "A futuristic orbital space station where artificial intelligence systems rebel against their human software engineers",
+        "A bustling modern suburban shopping centre where teenagers debate the pros and cons of smartphone social media apps"
+      ],
+      "answer": "An isolated ancestral estate (Baskerville Hall) haunted by an ancient family curse and surrounded by bleak, wild moorland",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Key Gothic conventions include bleak, isolated settings, ancient mansions, ancestral curses, secrecy, night-time terror, and the boundary between the natural and supernatural.",
+      "explanation": "Baskerville Hall and Dartmoor embody classic Gothic tropes of isolation, ancient curses, and foreboding atmosphere."
+    },
+    {
+      "id": "eng-vg-q9",
+      "topic_id": "eng-victorian-gothic-baskervilles",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "What secret family relationship does Sherlock Holmes deduce when he looks closely at the portrait of wicked Sir Hugo Baskerville hanging in Baskerville Hall?",
+      "options": [],
+      "answer": "Stapleton is a Baskerville",
+      "accepted_answers": [
+        "stapleton is a baskerville",
+        "jack stapleton is a baskerville",
+        "stapleton is related to the baskervilles",
+        "stapleton is sir henry's cousin",
+        "stapleton is rodger baskerville's son",
+        "he is a baskerville"
+      ],
+      "required_keywords": ["baskerville"],
+      "key_point": "By covering the 17th-century hat and curls on Sir Hugo's portrait, Holmes proves Jack Stapleton is actually a Baskerville (son of Rodger Baskerville) plotting to inherit the estate.",
+      "explanation": "This gives Stapleton his rational motive: killing Sir Charles and Sir Henry so he can claim the Baskerville fortune."
+    },
+    {
+      "id": "eng-vg-q10",
+      "topic_id": "eng-victorian-gothic-baskervilles",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "In Mark Haddon's 'The Curious Incident of the Dog in the Night-Time' (studied alongside detective fiction in Year 8), how does 15-year-old narrator Christopher Boone resemble Sherlock Holmes?",
+      "options": [
+        "He admires Holmes's logical deduction, notices tiny factual details others miss, and rejects superstition while investigating Wellington's death",
+        "He lives at 221B Baker Street in Victorian London and travels by steam train to Devonshire with Dr Watson to hunt a phosphorescent mastiff on the moor",
+        "He relies on supernatural ghosts, gothic family legends, and emotional guesswork rather than mathematics or scientific observation to solve mysteries",
+        "He is a retired professional Scotland Yard police inspector who writes sensational gothic horror novels using complex metaphorical and figurative prose"
+      ],
+      "answer": "He admires Holmes's logical deduction, notices tiny factual details others miss, and rejects superstition while investigating Wellington's death",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Christopher Boone in 'The Curious Incident of the Dog in the Night-Time' explicitly models his investigation on Sherlock Holmes ('The Hound of the Baskervilles' is his favourite book) and uses prime numbers for his chapters.",
+      "explanation": "Haddon uses Christopher's hyper-logical, literal first-person perspective to subvert traditional detective fiction."
+    },
+    {
+      "id": "eng-vg-q11",
+      "topic_id": "eng-victorian-gothic-baskervilles",
+      "type": "non_mcq",
+      "difficulty": "challenge",
+      "prompt": "In Gothic creative writing (Section C), what is the literary term for describing an inanimate object or the natural environment as if it has human actions or feelings (e.g. 'the gnarled trees stretched out their skeletal fingers' or 'the wind whispered')?",
+      "options": [],
+      "answer": "Personification",
+      "accepted_answers": ["personification"],
+      "required_keywords": ["personification"],
+      "key_point": "Personification gives human qualities, body parts, or actions to non-human things to create a sinister Gothic atmosphere.",
+      "explanation": "Personifying the landscape or architecture makes the setting feel alive and threatening in Gothic narrative writing."
+    },
+    {
+      "id": "eng-vg-q12",
+      "topic_id": "eng-victorian-gothic-baskervilles",
+      "type": "mcq",
+      "difficulty": "challenge",
+      "prompt": "When writing a Gothic or detective narrative for Section C of your Year 8 English assessment, how can you use sentence structure to build tension at a climactic moment?",
+      "options": [
+        "Build up detail with longer complex sentences, then switch suddenly to short, sharp simple sentences or a single-word paragraph to jolt the reader",
+        "Write the entire story as one unbroken 500-word sentence joined exclusively with 'and then' so the reader never pauses for breath from start to finish",
+        "Avoid all adjectives, sensory descriptions, and punctuation marks, listing only the characters' ages and heights in bulleted factual tables",
+        "Reveal the identity of the villain and the explanation of every mystery in the very first sentence so that there are no surprises left at the end"
+      ],
+      "answer": "Build up detail with longer complex sentences, then switch suddenly to short, sharp simple sentences or a single-word paragraph to jolt the reader",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Varying sentence length — contrasting multi-clause atmospheric sentences with sudden short, punchy simple sentences or fragments — controls pace and heightens suspense.",
+      "explanation": "A sudden short sentence (e.g. 'The footsteps stopped. Silence.') speeds up the heartbeat of the prose and creates shock."
+    },
+    {
+      "id": "eng-mod-q1",
+      "topic_id": "eng-modernism-journeys-end-poetry",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "In R.C. Sherriff's WWI play 'Journey's End', why is Captain Stanhope initially horrified when young 2nd Lieutenant Raleigh is assigned to his company?",
+      "options": [
+        "Raleigh hero-worships Stanhope from school and is the brother of Stanhope's fiancée, and Stanhope fears Raleigh will see how war and alcohol have changed him",
+        "Raleigh has previously failed officer training in England and Stanhope believes his lack of battlefield experience will endanger the entire frontline trench garrison",
+        "Stanhope and Raleigh had a violent public quarrel before the war and Stanhope expects Raleigh to report his severe shell-shock symptoms directly to the Colonel",
+        "Raleigh is secretly in contact with German intelligence officers and Stanhope suspects him of leaking tactical trench maps ahead of the planned Spring Offensive"
+      ],
+      "answer": "Raleigh hero-worships Stanhope from school and is the brother of Stanhope's fiancée, and Stanhope fears Raleigh will see how war and alcohol have changed him",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Stanhope fears Raleigh will write home to Madge (Raleigh's sister) revealing that trench trauma has driven Stanhope to heavy drinking.",
+      "explanation": "Stanhope's anger and anxiety stem from shame and psychological trauma after three years at the front."
+    },
+    {
+      "id": "eng-mod-q2",
+      "topic_id": "eng-modernism-journeys-end-poetry",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "In WWI poetry analysis, what is it called when a sentence runs over from the end of one line of verse onto the next line without any punctuation?",
+      "options": ["Enjambment", "Onomatopoeia", "Personification", "Internal rhyme"],
+      "answer": "Enjambment",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Enjambment is when a poetic line runs over into the next without punctuation, creating urgency or breathless panic.",
+      "explanation": "War poets like Wilfred Owen use enjambment to mirror the chaos and breathless panic of a gas attack."
+    },
+    {
+      "id": "eng-mod-q3",
+      "topic_id": "eng-modernism-journeys-end-poetry",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "In 'Journey's End', what is the affectionate nickname given by the soldiers to the calm, kind-hearted Lieutenant Osborne?",
+      "options": [],
+      "answer": "Uncle",
+      "accepted_answers": ["uncle", "uncle osborne"],
+      "required_keywords": ["uncle"],
+      "key_point": "Lieutenant Osborne is affectionately called 'Uncle' because of his calm, wise, and paternal support for Stanhope and Raleigh.",
+      "explanation": "Osborne acts as a steadying father/uncle figure in the dugout, making his death on the raid especially devastating."
+    },
+    {
+      "id": "eng-mod-q4",
+      "topic_id": "eng-modernism-journeys-end-poetry",
+      "type": "non_mcq",
+      "difficulty": "challenge",
+      "prompt": "What is the technical term for a pause in the middle of a line of poetry created by punctuation (such as a full stop, dash, or comma)?",
+      "options": [],
+      "answer": "Caesura",
+      "accepted_answers": ["caesura"],
+      "required_keywords": ["caesura"],
+      "key_point": "A caesura is a mid-line pause in poetry caused by punctuation, often used in war poetry to jolt the reader.",
+      "explanation": "Poets use caesura to break the rhythm abruptly, mimicking gunfire, shock, or a sudden halt."
+    },
+    {
+      "id": "eng-tn-q1",
+      "topic_id": "eng-twelfth-night-comedy",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "In Shakespeare's 'Twelfth Night', what name does Viola adopt when she disguises herself as a male page to serve Duke Orsino?",
+      "options": ["Cesario", "Sebastian", "Malvolio", "Feste"],
+      "answer": "Cesario",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Viola disguises herself as the young man 'Cesario' in Duke Orsino's court in Illyria.",
+      "explanation": "Viola's disguise as Cesario creates the central dramatic irony and love triangle of 'Twelfth Night'."
+    },
+    {
+      "id": "eng-tn-q2",
+      "topic_id": "eng-twelfth-night-comedy",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "How do Maria, Sir Toby Belch, and Feste trick Olivia's pompous steward Malvolio in the comic subplot of 'Twelfth Night'?",
+      "options": [
+        "Maria forges a love letter in Olivia's handwriting persuading Malvolio to wear yellow stockings, cross-garters, and smile constantly",
+        "They convince Duke Orsino to disguise Malvolio as an Illyrian ambassador to test whether Olivia's refusal to marry is genuine",
+        "Sir Toby Belch challenges Malvolio to an absurd midnight sword duel in Olivia's cellar after Malvolio threatens to banish him from Illyria",
+        "Feste dresses in priest's robes and tricks Malvolio into signing away his steward salary to fund Sir Andrew Aguecheek's wedding to Maria"
+      ],
+      "answer": "Maria forges a love letter in Olivia's handwriting persuading Malvolio to wear yellow stockings, cross-garters, and smile constantly",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Maria exploits Malvolio's vanity (self-love) with a forged letter telling him to wear yellow stockings and cross-garters, which Olivia actually hates.",
+      "explanation": "Because Olivia is in mourning and hates yellow and cross-garters, Malvolio's behaviour makes her think he has gone mad."
+    },
+    {
+      "id": "eng-tn-q3",
+      "topic_id": "eng-twelfth-night-comedy",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "What dramatic technique is at work when the audience knows that 'Cesario' is actually Viola in disguise, while Olivia and Orsino do not know?",
+      "options": [],
+      "answer": "Dramatic irony",
+      "accepted_answers": ["dramatic irony", "irony"],
+      "required_keywords": ["irony"],
+      "key_point": "Dramatic irony occurs when the audience knows vital information that the characters on stage do not know.",
+      "explanation": "The audience's secret knowledge makes Viola's double-meaning lines to Orsino and Olivia humorous and poignant."
+    },
+    {
+      "id": "eng-tn-q4",
+      "topic_id": "eng-twelfth-night-comedy",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "What do we call a speech in a Shakespeare play where a character stands alone on stage (such as Viola after receiving Olivia's ring) and speaks their private thoughts aloud?",
+      "options": [],
+      "answer": "Soliloquy",
+      "accepted_answers": ["soliloquy", "a soliloquy"],
+      "required_keywords": ["soliloquy"],
+      "key_point": "A soliloquy is a speech delivered alone on stage revealing a character's inner thoughts to the audience.",
+      "explanation": "In her Act 2 Scene 2 soliloquy ('I left no ring with her'), Viola realises Olivia has fallen in love with her disguise."
+    },
+    {
+      "id": "eng-ps-q1",
+      "topic_id": "eng-peel-spag-mastery",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "Which sentence uses a semicolon (;) accurately to join two independent clauses?",
+      "options": [
+        "Holmes examined the footprints carefully; Watson stood guard with his revolver.",
+        "Although the dark moor was foggy; the two men kept walking steadily.",
+        "Viola needed three essential things in Illyria; courage, disguise, and wit.",
+        "Because the dugout was freezing cold; Captain Stanhope lit a candle."
+      ],
+      "answer": "Holmes examined the footprints carefully; Watson stood guard with his revolver.",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "A semicolon joins two complete, closely related main (independent) clauses.",
+      "explanation": "Both clauses on either side of the semicolon could stand alone as complete sentences."
+    },
+    {
+      "id": "eng-ps-q2",
+      "topic_id": "eng-peel-spag-mastery",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "In the sentence 'Although the fog was thick, Holmes tracked the hound across the moor', what type of clause is 'Although the fog was thick'?",
+      "options": [
+        "Subordinate (dependent) clause",
+        "Main (independent) clause",
+        "Imperative command clause",
+        "Coordinated prepositional phrase"
+      ],
+      "answer": "Subordinate (dependent) clause",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "A clause starting with a subordinating conjunction ('Although') cannot stand alone and is a subordinate clause.",
+      "explanation": "'Although the fog was thick' depends on the main clause to form a complete thought."
+    },
+    {
+      "id": "eng-ps-q3",
+      "topic_id": "eng-peel-spag-mastery",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "What literary term describes two contradictory words placed directly together, such as 'deafening silence' or 'sweet sorrow'?",
+      "options": [],
+      "answer": "Oxymoron",
+      "accepted_answers": ["oxymoron", "an oxymoron"],
+      "required_keywords": ["oxymoron"],
+      "key_point": "An oxymoron combines two opposite words immediately next to each other.",
+      "explanation": "Pairing opposite words like 'deafening' and 'silence' creates an oxymoron."
+    },
+    {
+      "id": "eng-ps-q4",
+      "topic_id": "eng-peel-spag-mastery",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "In a PEEL analytical paragraph for Section B, what do the four letters P-E-E-L stand for?",
+      "options": [],
+      "answer": "Point, Evidence, Explain, Link",
+      "accepted_answers": [
+        "point, evidence, explain, link",
+        "point, evidence, explanation, link",
+        "point evidence explain link"
+      ],
+      "required_keywords": ["point", "evidence", "link"],
+      "key_point": "PEEL stands for Point, Evidence, Explain (or Explanation), and Link.",
+      "explanation": "PEEL ensures every paragraph makes a clear Point, supports it with Evidence (quotation), Explains the language/effect, and Links back to the question."
+    },
+    {
+      "id": "eng-ps-q5",
+      "topic_id": "eng-peel-spag-mastery",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "Which sentence uses a COLON (:) accurately to introduce an explanation or reveal after a complete main clause?",
+      "options": [
+        "Sir Henry froze at the edge of the moor: a chilling howl echoed through the dense fog.",
+        "Although Sir Henry froze at the edge of: the moor, a chilling howl echoed in the fog.",
+        "The three detectives walked: across the dark moor towards the distant flickering candle.",
+        "Because the fog was: so terribly thick, Dr Watson could barely see the granite path."
+      ],
+      "answer": "Sir Henry froze at the edge of the moor: a chilling howl echoed through the dense fog.",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "A colon (:) must follow a complete main clause and introduces a dramatic reveal, explanation, or list.",
+      "explanation": "'Sir Henry froze at the edge of the moor' is a complete independent clause, and the colon dramatically reveals why he froze."
+    },
+    {
+      "id": "eng-ps-q6",
+      "topic_id": "eng-peel-spag-mastery",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "What is the grammatical difference between the ACTIVE voice ('The hound chased Sir Henry') and the PASSIVE voice ('Sir Henry was chased by the hound')?",
+      "options": [
+        "In the active voice, the subject performs the action; in the passive voice, the subject receives the action",
+        "In the active voice, the verb is always in the future tense; in the passive voice, the verb is always in the past",
+        "In the active voice, no adjectives or adverbs are allowed; in the passive voice, every noun must be plural",
+        "In the active voice, the narrator speaks in the first person; in the passive voice, the narrator uses dialogue"
+      ],
+      "answer": "In the active voice, the subject performs the action; in the passive voice, the subject receives the action",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Active voice = subject does the action; Passive voice = subject has the action done to them (often used in Gothic writing to make characters feel powerless or hide the agent: 'The door was opened slowly').",
+      "explanation": "Gothic writers often use the passive voice ('A cry was heard across the mire') to withhold who or what is causing the terror."
+    },
+    {
+      "id": "eng-ps-q7",
+      "topic_id": "eng-peel-spag-mastery",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "In the Explain ('Zoom-In') step of a PEEL paragraph, what do we call the implied associations, feelings, or deeper ideas suggested by a specific word beyond its literal dictionary meaning?",
+      "options": [],
+      "answer": "Connotations",
+      "accepted_answers": ["connotations", "connotation"],
+      "required_keywords": ["connotation"],
+      "key_point": "Denotation is the literal dictionary meaning of a word; Connotations are the emotional associations and deeper ideas a word suggests.",
+      "explanation": "Zooming in on the connotations of a specific verb, adjective, or noun (e.g. the connotations of 'shroud' or 'spectral') is the key to top-band Section B essay marks."
+    },
+    {
+      "id": "eng-ps-q8",
+      "topic_id": "eng-peel-spag-mastery",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Which of the following demonstrates the BEST way to embed a quotation smoothly inside a Section B PEEL analytical paragraph?",
+      "options": [
+        "Conan Doyle portrays Dartmoor as an oppressive, funerary landscape where the 'white shroud of fog' threatens to suffocate the travellers.",
+        "Conan Doyle uses a quote in chapter fourteen. The quote is 'white shroud of fog'. This quote is a metaphor that means it is very foggy.",
+        "Here is my evidence: 'The white shroud of fog lay over the grim mire and we could not see the path.' This quotation has fifteen words.",
+        "In the novel there are lots of gothic words and quotations about the weather on the moor that make the reader want to read on and on."
+      ],
+      "answer": "Conan Doyle portrays Dartmoor as an oppressive, funerary landscape where the 'white shroud of fog' threatens to suffocate the travellers.",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Embedded quotations weave a short, precise phrase ('white shroud of fog') seamlessly inside the grammar of your own analytical sentence.",
+      "explanation": "Embedding short quotations inside your own sentence reads fluently and lets you zoom straight in on keywords like 'shroud' (connotations of death and burial)."
+    },
+    {
+      "id": "eng-ps-q9",
+      "topic_id": "eng-peel-spag-mastery",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "Which word class (part of speech: noun, verb, adjective, or adverb) is the word 'silently' in the sentence 'Holmes crept silently across the wet heather'?",
+      "options": [],
+      "answer": "Adverb",
+      "accepted_answers": ["adverb", "an adverb"],
+      "required_keywords": ["adverb"],
+      "key_point": "An adverb modifies a verb (telling us how, when, or where an action happens, e.g. 'crept silently'), whereas an adjective describes a noun.",
+      "explanation": "'Silently' describes how the verb 'crept' was performed, making it an adverb of manner."
+    },
+    {
+      "id": "eng-ps-q10",
+      "topic_id": "eng-peel-spag-mastery",
+      "type": "mcq",
+      "difficulty": "challenge",
+      "prompt": "Which sentence uses apostrophes of possession and contraction with 100% SPaG accuracy?",
+      "options": [
+        "It's clear that Sir Charles's footprints led towards the moor's edge, where the dogs' howls echoed.",
+        "Its clear that Sir Charles' footprints led towards the moors' edge, where the dog's howls echoed.",
+        "It's clear that Sir Charleses' footprints led towards the moors edge, where the dogs howl's echoed.",
+        "Its' clear that Sir Charles's footprint's led towards the moor's edge, where the dogs howls echoed."
+      ],
+      "answer": "It's clear that Sir Charles's footprints led towards the moor's edge, where the dogs' howls echoed.",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "'It's' = It is (contraction); 'its' = belonging to it (possessive). Singular possession adds 's ('the moor's edge'); plural nouns ending in s add an apostrophe after the s ('the dogs' howls').",
+      "explanation": "'It's' contracts 'It is', 'moor's' shows singular possession, and 'dogs'' shows plural possession."
+    }
+  ]
+}

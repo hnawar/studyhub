@@ -1,0 +1,1019 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Malak's Hub • Coombe Girls' | Year 8 Revision Hub 🦒</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body class="savanna-canvas">
+  <!-- ====================================================================
+       PASSWORD LOCK SCREEN OVERLAY (STITCH TACTILE 3D GAMIFIED CARD)
+       ==================================================================== -->
+  <div id="lock-screen" class="lock-screen">
+    <div class="lock-card">
+      <div class="lock-mascot-badge-wrap">
+        <div class="lock-giraffe-stage" id="lock-giraffe-svg"></div>
+        <span class="mascot-floating-pill">🦒 Gigi • CGS Mascot</span>
+      </div>
+      <div class="school-pill">🏫 Coombe Girls' School • Year 8</div>
+      <h1>Malak's Revision Hub</h1>
+      <p class="lock-subtitle">
+        Hey Malak! Gigi the Giraffe has your 55 Coombe Girls' Cheat Sheets, active-recall flashcards, and custom quizzes ready to go! ✨
+      </p>
+      <form id="login-form" class="login-form" autocomplete="off">
+        <label for="login-password" class="sr-only">Secret Password</label>
+        <div class="password-input-row">
+          <input
+            type="password"
+            id="login-password"
+            placeholder="Enter your secret password..."
+            required
+            autofocus
+          />
+          <button type="button" id="toggle-pwd-btn" class="tactile-btn icon-btn" title="Show/Hide Password">👁️</button>
+        </div>
+        <div id="login-error" class="error-banner hidden" role="alert"></div>
+        <button type="submit" class="tactile-btn btn btn-emerald btn-lg btn-block">
+          <span class="material-symbols-outlined">lock_open</span>
+          <span>Unlock Malak's Hub</span>
+        </button>
+      </form>
+      <details class="password-hint">
+        <summary>Need a password hint?</summary>
+        <p>Use your configured hub password (initial default on fresh installs: <code>changeme</code>, changeable anytime in ⚙️ Settings!)</p>
+      </details>
+    </div>
+  </div>
+
+  <!-- ====================================================================
+       MAIN APPLICATION SHELL (STITCH "TACTILE SCHOLASTIC GAMIFICATION")
+       ==================================================================== -->
+  <div id="app-shell" class="app-shell hidden">
+    <!-- TOP GAMIFIED HEADER -->
+    <header class="top-header">
+      <!-- Left: App Identity -->
+      <div class="brand-group">
+        <div class="brand-avatar-ring" id="header-mini-giraffe" title="Gigi the Giraffe"></div>
+        <div>
+          <div class="brand-title-row">
+            <span class="brand-title">Malak's Hub • Coombe Girls'</span>
+            <span class="cgs-badge">Yr 8</span>
+          </div>
+          <p class="brand-subtitle">
+            <span>Coombe Girls' School</span> • <strong id="header-rank-title">Savanna Scholar</strong>
+          </p>
+        </div>
+      </div>
+
+      <!-- Center: Tactile Duolingo 3D Gamification Counters -->
+      <div class="header-stats">
+        <!-- Streak Pill -->
+        <div class="tactile-pill streak-pill" title="Daily Revision Streak">
+          <span class="material-symbols-outlined fill-icon amber-icon">local_fire_department</span>
+          <strong id="header-streak">1 Day Streak</strong>
+        </div>
+
+        <!-- Level Pill -->
+        <div class="tactile-pill level-pill" title="Current Savanna Scholar Level">
+          <span class="material-symbols-outlined fill-icon gold-icon">military_tech</span>
+          <strong id="header-level">Lv 1 Scholar</strong>
+        </div>
+
+        <!-- 3D Candy Gauge XP Bar Card -->
+        <div class="xp-pill" title="Experience Points toward next Level &amp; Giraffe Accessories">
+          <span class="material-symbols-outlined fill-icon gold-icon">bolt</span>
+          <div class="xp-pill-inner">
+            <div class="xp-pill-top">
+              <span id="header-xp">0 XP</span>
+              <span id="header-next-xp" class="xp-bonus-tag">/ 100 XP</span>
+            </div>
+            <div class="candy-bar-track">
+              <div id="header-xp-bar" class="candy-bar-fill xp-gradient" style="width: 12%">
+                <div class="candy-bar-shine"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mistake Crusher Pill -->
+        <button type="button" id="header-mistakes-btn" class="tactile-btn tactile-pill mistake-pill" title="Crush Tricky Questions">
+          <span class="material-symbols-outlined fill-icon error-icon">track_changes</span>
+          <strong id="header-mistakes">0 Tricky Left</strong>
+        </button>
+      </div>
+
+      <!-- Right: Quick Search + Sound Toggle + Settings + Lock -->
+      <div class="header-actions">
+        <div class="header-quick-search">
+          <span class="material-symbols-outlined">search</span>
+          <input
+            type="search"
+            id="header-cs-search"
+            placeholder="Quick search cheat sheets..."
+            aria-label="Quick search cheat sheets"
+          />
+        </div>
+        <button type="button" id="sound-toggle-btn" class="tactile-btn icon-action-btn" title="Toggle Celebratory Sound Effects">
+          <span class="material-symbols-outlined" id="sound-toggle-icon">volume_up</span>
+        </button>
+        <button type="button" id="open-settings-btn" class="tactile-btn icon-action-btn" title="Settings, Password &amp; Backup">
+          <span class="material-symbols-outlined">settings</span>
+        </button>
+        <button type="button" id="lock-hub-btn" class="tactile-btn profile-lock-btn" title="Lock Hub">
+          <span class="material-symbols-outlined">lock</span>
+          <span class="hide-sm">Lock</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- SECONDARY TACTILE SUB-NAVIGATION BAR -->
+    <nav class="main-nav" aria-label="Primary Navigation">
+      <div class="main-nav-inner">
+        <button type="button" class="nav-tab tactile-btn active" data-tab="dashboard">
+          <span class="material-symbols-outlined fill-icon">dashboard</span>
+          <span>Dashboard &amp; Mastery</span>
+          <span class="tab-pill cgs-pill">Yr 8</span>
+        </button>
+        <button type="button" class="nav-tab tactile-btn" data-tab="cheatsheets">
+          <span class="material-symbols-outlined">menu_book</span>
+          <span>Cheat Sheets Library</span>
+          <span id="nav-cs-count" class="tab-pill amber-pill">55</span>
+        </button>
+        <button type="button" class="nav-tab tactile-btn" data-tab="quiz-builder">
+          <span class="material-symbols-outlined">quiz</span>
+          <span>Custom Quiz Builder</span>
+          <span class="material-symbols-outlined tab-plus-icon">add_circle</span>
+        </button>
+        <button type="button" class="nav-tab tactile-btn" data-tab="question-bank">
+          <span class="material-symbols-outlined">help_center</span>
+          <span>Question Bank</span>
+          <span id="nav-q-count" class="tab-pill blue-pill">145</span>
+        </button>
+        <button type="button" class="nav-tab tactile-btn" data-tab="giraffe-wardrobe">
+          <span class="material-symbols-outlined">styler</span>
+          <span>Gigi's Wardrobe &amp; Badges</span>
+          <span class="tab-sparkle">🦒✨</span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- MAIN STUDY CANVAS -->
+    <main class="main-container">
+      <!-- SECURITY & NEW DEVICE / IP LOGIN ALERT BANNER -->
+      <div id="security-alert-banner" class="security-alert-banner hidden" role="alert"></div>
+
+      <!-- ================================================================
+           TAB 1: DASHBOARD & MASTERY (STITCH BENTO LAYOUT)
+           ================================================================ -->
+      <section id="tab-dashboard" class="tab-panel active">
+        <!-- 1. GIGI'S SAVANNA STUDY LOUNGE HERO BANNER -->
+        <div class="stitch-hero-banner">
+          <div class="hero-watermark" aria-hidden="true">
+            <span class="material-symbols-outlined">school</span>
+          </div>
+
+          <div class="stitch-hero-grid">
+            <!-- Left 7 Cols: Tilted 3D Gigi Mascot Frame + Comic Speech Bubble + 3D Action Buttons -->
+            <div class="hero-left-cluster">
+              <div class="mascot-tilt-frame-wrap" data-goto-tab="giraffe-wardrobe" title="Click to dress up Gigi!">
+                <div class="mascot-tilt-frame" id="dashboard-giraffe-svg"></div>
+                <div class="mascot-corner-badge" id="giraffe-mood-label">✨ CGS Mascot</div>
+              </div>
+
+              <div class="hero-speech-and-ctas">
+                <div class="comic-speech-bubble">
+                  <div class="speech-header-row">
+                    <span class="gigi-says-label">🦒 GIGI SAYS:</span>
+                    <span class="nopeek-pill-tag">⚡ +15 XP No-Peek Bonus Active</span>
+                  </div>
+                  <p id="giraffe-message" class="speech-body-text">
+                    "Hey Malak! Ready to smash Year 8 at Coombe Girls' today? Tip: Answer quiz questions without peeking at the Cheat Sheet for a juicy <strong>+15 XP No-Peek Bonus</strong>! 🦒✨"
+                  </p>
+                </div>
+
+                <div class="hero-tactile-ctas">
+                  <button type="button" id="quick-daily-mix-btn" class="tactile-btn btn btn-emerald">
+                    <span class="material-symbols-outlined fill-icon">bolt</span>
+                    <span>Start Daily 10-Question Mix</span>
+                  </button>
+                  <button type="button" id="quick-mistakes-quiz-btn" class="tactile-btn btn btn-coral">
+                    <span class="material-symbols-outlined fill-icon">track_changes</span>
+                    <span id="hero-crush-btn-label">Crush My Tricky Questions</span>
+                  </button>
+                  <button type="button" id="quick-open-cheatsheets-btn" class="tactile-btn btn btn-primary">
+                    <span class="material-symbols-outlined">menu_book</span>
+                    <span>Open Cheat Sheets Library</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right 5 Cols: 2x2 Tactile Revision Snapshot Grid -->
+            <div class="snapshot-2x2-grid">
+              <div class="snapshot-tile rim-blue">
+                <div class="snapshot-tile-top">
+                  <span>Accuracy</span>
+                  <span class="material-symbols-outlined emerald-icon">trending_up</span>
+                </div>
+                <div class="snapshot-big-num primary-text" id="stat-overall-accuracy">0%</div>
+                <div class="snapshot-sub-note emerald-text">📈 Year 8 Mastery</div>
+              </div>
+
+              <div class="snapshot-tile rim-amber">
+                <div class="snapshot-tile-top">
+                  <span>Practiced</span>
+                  <span class="material-symbols-outlined fill-icon gold-icon">checklist</span>
+                </div>
+                <div class="snapshot-big-num" id="stat-questions-answered">0</div>
+                <div class="snapshot-sub-note">🎯 145 in CGS Bank</div>
+              </div>
+
+              <div class="snapshot-tile rim-emerald">
+                <div class="snapshot-tile-top">
+                  <span>Memorized</span>
+                  <span class="material-symbols-outlined fill-icon emerald-icon">psychology</span>
+                </div>
+                <div class="snapshot-big-num emerald-text" id="stat-memorized-points">0 / 0</div>
+                <div class="snapshot-sub-note emerald-text">🧠 +5 XP per Key Point</div>
+              </div>
+
+              <div class="snapshot-tile rim-brown">
+                <div class="snapshot-tile-top">
+                  <span>Quizzes Done</span>
+                  <span class="material-symbols-outlined fill-icon amber-icon">emoji_events</span>
+                </div>
+                <div class="snapshot-big-num amber-text" id="stat-quizzes-taken">0</div>
+                <div class="snapshot-sub-note amber-text">🏆 Practice &amp; Exam</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Saved Custom Quiz Presets Quick Strip -->
+          <div class="hero-saved-presets-bar">
+            <div class="saved-presets-label">
+              <span class="material-symbols-outlined">bookmark_star</span>
+              <span>Malak's Saved Quiz Presets:</span>
+            </div>
+            <div id="dashboard-saved-quizzes" class="saved-quiz-pills"></div>
+            <button type="button" class="link-btn" data-goto-tab="quiz-builder">+ Build New Custom Quiz</button>
+          </div>
+        </div>
+
+        <!-- 2. COOMBE GIRLS' YEAR 8 SUBJECT MASTERY WORKBENCHES (9 BENTO CARDS) -->
+        <div class="section-header-bar">
+          <div>
+            <div class="section-title-group">
+              <h2>Year 8 Subject Mastery Workbenches</h2>
+              <span class="term-pill">Coombe Girls' Official Curriculum</span>
+            </div>
+            <p class="section-subtitle">
+              Tap any topic chip to pop open its Cheat Sheet, or launch a focused subject quiz.
+            </p>
+          </div>
+          <div class="dept-filter-pills" id="dashboard-dept-filters">
+            <button type="button" class="dept-pill active" data-dept-filter="all">All 9 Subjects</button>
+            <button type="button" class="dept-pill" data-dept-filter="stem">🔬 STEM (Maths/Sci/CS)</button>
+            <button type="button" class="dept-pill" data-dept-filter="langs">🗣️ English, French &amp; Latin</button>
+            <button type="button" class="dept-pill" data-dept-filter="humanities">🌍 Humanities (Hist/Geog/RS)</button>
+          </div>
+        </div>
+
+        <div id="subjects-grid" class="subjects-bento-grid"></div>
+
+        <!-- 3. LOWER SPLIT SECTION: MISTAKE CRUSHER (5 COLS) + FEATURED CHEAT SHEET PREVIEW (7 COLS) -->
+        <div class="dashboard-split-12">
+          <!-- Left 5 Cols: Tricky Questions Mistake Crusher + Recent Sessions -->
+          <div class="split-col-5">
+            <div class="tactile-card rim-coral">
+              <div class="card-header-row">
+                <div class="icon-heading-group">
+                  <div class="square-icon-badge bg-coral">
+                    <span class="material-symbols-outlined fill-icon">local_fire_department</span>
+                  </div>
+                  <div>
+                    <h3>Mistake Crusher</h3>
+                    <p class="coral-sublabel" id="mistake-crusher-subtitle">Questions to conquer today</p>
+                  </div>
+                </div>
+                <button type="button" id="crush-mistakes-btn" class="tactile-btn btn btn-coral btn-sm">
+                  🚀 Crush All
+                </button>
+              </div>
+              <p class="card-subtitle mb-sm">
+                Getting a tricky question right removes it from your Mistake Bank and unlocks the <strong>Mistake Crusher</strong> badge!
+              </p>
+              <div id="mistake-bank-list" class="mistake-bank-list"></div>
+            </div>
+
+            <div class="tactile-card rim-blue mt-md">
+              <div class="card-header-row">
+                <div class="icon-heading-group">
+                  <div class="square-icon-badge bg-primary">
+                    <span class="material-symbols-outlined">history</span>
+                  </div>
+                  <div>
+                    <h3>Recent Quiz Sessions</h3>
+                    <p class="card-subtitle">Your latest Practice &amp; Exam mode scores</p>
+                  </div>
+                </div>
+              </div>
+              <div id="recent-attempts-list" class="recent-attempts-list"></div>
+            </div>
+          </div>
+
+          <!-- Right 7 Cols: Interactive Featured Cheat Sheet Workbench Preview -->
+          <div class="split-col-7">
+            <div class="tactile-card rim-blue featured-cs-workbench">
+              <div class="card-header-row">
+                <div class="icon-heading-group">
+                  <div class="square-icon-badge bg-amber">
+                    <span class="material-symbols-outlined">sticky_note_2</span>
+                  </div>
+                  <div>
+                    <h3>Interactive Cheat Sheet Spotlight</h3>
+                    <p class="card-subtitle">Preview &amp; tick off key points right from your Dashboard (+5 XP each!)</p>
+                  </div>
+                </div>
+                <div class="spotlight-controls">
+                  <select id="spotlight-topic-select" class="spotlight-select" aria-label="Choose Topic Cheat Sheet"></select>
+                </div>
+              </div>
+
+              <div id="dashboard-spotlight-cs"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           TAB 2: CHEAT SHEETS & KEY POINTS LIBRARY
+           ================================================================ -->
+      <section id="tab-cheatsheets" class="tab-panel">
+        <div class="tactile-card rim-blue cheatsheets-toolbar">
+          <div class="cs-toolbar-top">
+            <div>
+              <h2>📖 Year 8 Cheat Sheets &amp; Flashcard Library (55 Topics)</h2>
+              <p class="section-subtitle">
+                Every Coombe Girls' topic has must-memorize facts, a formula/grammar reference table, and Gigi's exam tip. Tick off points as you learn them for <strong>+5 XP each</strong>!
+              </p>
+            </div>
+            <div class="cs-toolbar-toggles">
+              <button type="button" id="cs-memory-mode-btn" class="tactile-btn btn btn-outline">
+                🙈 Flashcard Memory Mode: OFF
+              </button>
+              <button type="button" id="cs-starred-only-btn" class="tactile-btn btn btn-outline">
+                ⭐ Starred Only
+              </button>
+            </div>
+          </div>
+
+          <div class="cs-filter-row">
+            <div id="cs-subject-pills" class="subject-filter-pills"></div>
+            <div class="cs-search-box">
+              <input
+                type="search"
+                id="cs-search-input"
+                placeholder="🔍 Search topics, formulas, French verbs, Tudors, Python..."
+              />
+            </div>
+          </div>
+        </div>
+
+        <div id="cheatsheets-grid" class="cheatsheets-grid"></div>
+      </section>
+
+      <!-- ================================================================
+           TAB 3: CUSTOM QUIZ BUILDER
+           ================================================================ -->
+      <section id="tab-quiz-builder" class="tab-panel">
+        <div class="builder-layout">
+          <div class="tactile-card rim-blue builder-main-card">
+            <div class="card-header-row">
+              <div>
+                <h2>🎯 Build a Custom Revision Quiz</h2>
+                <p class="card-subtitle">
+                  Mix and match subjects, Coombe Girls' Year 8 topics, Multiple-Choice (MCQ) and Written (Non-MCQ) questions.
+                </p>
+              </div>
+            </div>
+
+            <form id="quiz-builder-form" class="builder-form">
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="qb-title">Quiz Title (optional)</label>
+                  <input
+                    type="text"
+                    id="qb-title"
+                    placeholder="e.g., Malak's Tuesday Science &amp; French Booster"
+                  />
+                </div>
+                <div class="form-group">
+                  <label>Quiz Mode</label>
+                  <div class="mode-selector">
+                    <label class="mode-card active" id="mode-card-practice">
+                      <input type="radio" name="qb-mode" value="practice" checked />
+                      <span class="mode-title">🌱 Practice &amp; Study Mode</span>
+                      <span class="mode-desc">Instant feedback + peek at linked Cheat Sheet (+15 XP No-Peek bonus!)</span>
+                    </label>
+                    <label class="mode-card" id="mode-card-exam">
+                      <input type="radio" name="qb-mode" value="exam" />
+                      <span class="mode-title">⏱️ Exam / Test Mode</span>
+                      <span class="mode-desc">Optional countdown timer; Cheat Sheets unlock at the end (+20 XP/correct)</span>
+                    </label>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Step 1: Choose Subjects -->
+              <div class="form-group">
+                <div class="label-with-actions">
+                  <label>1. Choose Subjects</label>
+                  <div class="mini-btns">
+                    <button type="button" id="qb-select-all-subjects" class="link-btn">Select All 9</button>
+                    <span>•</span>
+                    <button type="button" id="qb-clear-subjects" class="link-btn">Clear</button>
+                  </div>
+                </div>
+                <div id="qb-subjects-selector" class="subject-chip-grid"></div>
+              </div>
+
+              <!-- Step 2: Choose Specific Topics -->
+              <div class="form-group">
+                <div class="label-with-actions">
+                  <label>2. Filter Specific Topics (leave unselected to include all topics from chosen subjects)</label>
+                  <div class="mini-btns">
+                    <button type="button" id="qb-select-all-topics" class="link-btn">Select All Shown</button>
+                    <span>•</span>
+                    <button type="button" id="qb-clear-topics" class="link-btn">Clear Topics</button>
+                  </div>
+                </div>
+                <div id="qb-topics-selector" class="topic-chip-grid"></div>
+              </div>
+
+              <!-- Step 3: Question Format, Difficulty, Pool, Count -->
+              <div class="form-row-4">
+                <div class="form-group">
+                  <label for="qb-question-type">3. Question Format</label>
+                  <select id="qb-question-type">
+                    <option value="all">✨ Mix of MCQ &amp; Written (Non-MCQ)</option>
+                    <option value="mcq">🔘 Multiple Choice (MCQ) Only</option>
+                    <option value="non_mcq">✍️ Written / Non-MCQ Only</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="qb-difficulty">4. Difficulty Level</label>
+                  <select id="qb-difficulty">
+                    <option value="all">🌈 All Difficulties (Foundation → Challenge)</option>
+                    <option value="foundation">🟢 Foundation Only</option>
+                    <option value="core">🔵 Core Year 8 Only</option>
+                    <option value="challenge">🟣 Challenge / Stretch Only</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="qb-pool">5. Question Pool</label>
+                  <select id="qb-pool">
+                    <option value="all">📚 All Matching Questions</option>
+                    <option value="mistakes">🎯 My Mistake Bank (Tricky Only)</option>
+                    <option value="unpracticed">🆕 Unpracticed Questions Only</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="qb-count">6. Number of Questions</label>
+                  <select id="qb-count">
+                    <option value="5">5 Questions (Quick Burst)</option>
+                    <option value="10" selected>10 Questions (Standard)</option>
+                    <option value="15">15 Questions (Deep Practice)</option>
+                    <option value="20">20 Questions (Full Exam Paper)</option>
+                    <option value="50">All Matching (Up to 50)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div id="qb-timer-row" class="form-group hidden">
+                <label for="qb-timer">⏱️ Exam Countdown Timer (Minutes, 0 = Untimed)</label>
+                <input type="number" id="qb-timer" min="0" max="120" value="15" />
+              </div>
+
+              <!-- Optional: Hand-Pick Questions -->
+              <details class="handpick-details">
+                <summary>
+                  🔍 Optional: Hand-Pick Specific Questions (<span id="qb-matching-count">0</span> matching your filters)
+                </summary>
+                <div class="handpick-Hint">
+                  Tick specific questions below if you want to build an exact list, or leave unticked to let Gigi pick a balanced random mix!
+                </div>
+                <div id="qb-handpick-list" class="handpick-list"></div>
+              </details>
+
+              <div class="builder-actions">
+                <button type="submit" class="tactile-btn btn btn-emerald btn-lg">
+                  <span class="material-symbols-outlined fill-icon">rocket_launch</span>
+                  <span>Start Custom Quiz Now</span>
+                </button>
+                <button type="button" id="qb-save-preset-btn" class="tactile-btn btn btn-outline btn-lg">
+                  <span class="material-symbols-outlined">bookmark_add</span>
+                  <span>Save Quiz Preset for Later</span>
+                </button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Saved Custom Quiz Presets Sidebar -->
+          <div class="tactile-card rim-amber builder-sidebar-card">
+            <h3>📌 Saved Custom Quizzes</h3>
+            <p class="card-subtitle">Launch your favorite revision mixes with one click.</p>
+            <div id="saved-quizzes-list" class="saved-quizzes-vertical"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           TAB 4: QUESTION BANK & CUSTOM QUESTION CREATOR
+           ================================================================ -->
+      <section id="tab-question-bank" class="tab-panel">
+        <div class="qbank-layout">
+          <!-- Add Custom Question Card -->
+          <div class="tactile-card rim-emerald qbank-creator-card">
+            <h3>➕ Add a New Question</h3>
+            <p class="card-subtitle">
+              Add a homework question, teacher tip, or extra CGS practice question linked to a Topic Cheat Sheet.
+            </p>
+            <form id="create-question-form" class="creator-form">
+              <div class="form-group">
+                <label for="cq-subject">Subject</label>
+                <select id="cq-subject" required></select>
+              </div>
+              <div class="form-group">
+                <label for="cq-topic">Linked Topic Cheat Sheet</label>
+                <select id="cq-topic" required></select>
+              </div>
+              <div class="form-row-2">
+                <div class="form-group">
+                  <label for="cq-type">Question Type</label>
+                  <select id="cq-type">
+                    <option value="mcq">Multiple Choice (MCQ)</option>
+                    <option value="non_mcq">Written / Short Answer (Non-MCQ)</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="cq-difficulty">Difficulty</label>
+                  <select id="cq-difficulty">
+                    <option value="foundation">Foundation</option>
+                    <option value="core" selected>Core</option>
+                    <option value="challenge">Challenge</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="cq-prompt">Question Prompt</label>
+                <textarea id="cq-prompt" rows="3" placeholder="Write the question here..." required></textarea>
+              </div>
+
+              <div id="cq-mcq-options-group" class="form-group">
+                <label>4 Multiple-Choice Options (Include the correct answer in one of the boxes!)</label>
+                <div class="mcq-inputs-grid">
+                  <input type="text" id="cq-opt-1" placeholder="Option A (e.g. Correct answer)" />
+                  <input type="text" id="cq-opt-2" placeholder="Option B" />
+                  <input type="text" id="cq-opt-3" placeholder="Option C" />
+                  <input type="text" id="cq-opt-4" placeholder="Option D" />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="cq-answer">Correct Answer (Exact match of correct MCQ option, or primary model answer)</label>
+                <input type="text" id="cq-answer" placeholder="e.g. x = 7" required />
+              </div>
+
+              <div id="cq-non-mcq-extra" class="form-group hidden">
+                <label for="cq-accepted">Accepted Alternative Answers (comma-separated, for Non-MCQ)</label>
+                <input type="text" id="cq-accepted" placeholder="e.g. 7, +7" />
+                <label for="cq-keywords" class="mt-sm">Required Keywords for Longer Explanations (optional, comma-separated)</label>
+                <input type="text" id="cq-keywords" placeholder="e.g. chlorophyll, light" />
+              </div>
+
+              <div class="form-group">
+                <label for="cq-keypoint">💡 Linked Key Point to Memorize</label>
+                <input
+                  type="text"
+                  id="cq-keypoint"
+                  placeholder="1-sentence rule or formula Malak needs to know for this question"
+                  required
+                />
+                <label class="checkbox-inline mt-xs">
+                  <input type="checkbox" id="cq-add-to-cs" checked />
+                  <span>Also append this Key Point to the Topic Cheat Sheet library</span>
+                </label>
+              </div>
+
+              <div class="form-group">
+                <label for="cq-explanation">Step-by-Step Explanation</label>
+                <textarea
+                  id="cq-explanation"
+                  rows="2"
+                  placeholder="Explain why the answer is correct so Malak learns from it..."
+                  required
+                ></textarea>
+              </div>
+
+              <button type="submit" class="tactile-btn btn btn-emerald btn-block">
+                ✨ Save Question to Bank
+              </button>
+            </form>
+          </div>
+
+          <!-- Browse & Filter Question Bank -->
+          <div class="tactile-card rim-blue qbank-browser-card">
+            <div class="card-header-row">
+              <div>
+                <h3>📚 Question Bank Explorer</h3>
+                <p class="card-subtitle">
+                  All questions live in modular <code>curriculum/*.json</code> files and sync non-destructively into SQLite.
+                </p>
+              </div>
+              <button type="button" id="sync-curriculum-btn" class="tactile-btn btn btn-outline btn-sm" title="Reload curriculum/*.json files into SQLite">
+                🔄 Reload JSON Bank
+              </button>
+            </div>
+
+            <div class="qbank-filters">
+              <select id="qbank-filter-subject">
+                <option value="all">All Subjects</option>
+              </select>
+              <select id="qbank-filter-type">
+                <option value="all">MCQ &amp; Non-MCQ</option>
+                <option value="mcq">MCQ Only</option>
+                <option value="non_mcq">Non-MCQ Only</option>
+              </select>
+              <input type="search" id="qbank-search" placeholder="🔍 Search questions or key points..." />
+            </div>
+
+            <div id="qbank-list" class="qbank-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           TAB 5: GIGI'S WARDROBE & ACHIEVEMENT BADGES
+           ================================================================ -->
+      <section id="tab-giraffe-wardrobe" class="tab-panel">
+        <div class="wardrobe-grid">
+          <div class="tactile-card rim-amber wardrobe-preview-card">
+            <div id="wardrobe-giraffe-svg" class="giraffe-svg-large"></div>
+            <h2 id="wardrobe-giraffe-title">Gigi the Year 8 Study Giraffe</h2>
+            <p class="card-subtitle">
+              Earn XP by practicing quizzes, answering without peeking (+15 XP), and ticking off memorized Cheat Sheet key points (+5 XP)!
+            </p>
+          </div>
+
+          <div class="wardrobe-right-col">
+            <div class="tactile-card rim-blue">
+              <h3>🎀 Unlockable Giraffe Accessories</h3>
+              <p class="card-subtitle">Click any unlocked accessory to equip it on Gigi!</p>
+              <div id="accessories-grid" class="accessories-grid"></div>
+            </div>
+
+            <div class="tactile-card rim-emerald mt-md">
+              <h3>🏆 Malak's Year 8 Achievement Badges</h3>
+              <p class="card-subtitle">Special milestones for mastering Coombe Girls' School topics.</p>
+              <div id="badges-grid" class="badges-grid"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="hub-footer">
+      <div class="hub-footer-inner">
+        <div class="footer-left">
+          <span>🦒</span>
+          <strong>Malak's Year 8 Revision Hub • Coombe Girls' School Academic Edition</strong>
+        </div>
+        <div class="footer-links">
+          <button type="button" class="link-btn" data-goto-tab="dashboard">Dashboard</button>
+          <span>•</span>
+          <button type="button" class="link-btn" data-goto-tab="cheatsheets">55 Cheat Sheets</button>
+          <span>•</span>
+          <button type="button" class="link-btn" data-goto-tab="quiz-builder">Custom Quiz Builder</button>
+          <span>•</span>
+          <button type="button" class="link-btn" data-goto-tab="giraffe-wardrobe">Gigi's Wardrobe</button>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ====================================================================
+       INTERACTIVE QUIZ PLAYER OVERLAY / VIEW
+       ==================================================================== -->
+  <div id="quiz-player-modal" class="quiz-overlay hidden" role="dialog" aria-modal="true">
+    <div class="quiz-container">
+      <!-- Quiz Header -->
+      <div class="quiz-topbar">
+        <div class="quiz-topbar-left">
+          <span id="qp-mode-badge" class="mode-pill">🌱 Practice Mode</span>
+          <h2 id="qp-title">Custom Revision Quiz</h2>
+        </div>
+        <div class="quiz-topbar-right">
+          <div id="qp-timer-pill" class="timer-pill hidden">⏱️ <span id="qp-timer-display">15:00</span></div>
+          <div class="qp-progress-text" id="qp-counter">Question 1 of 10</div>
+          <button type="button" id="qp-exit-btn" class="tactile-btn btn btn-outline btn-sm">✖ Exit Quiz</button>
+        </div>
+      </div>
+
+      <div class="candy-bar-track quiz-progress-bar">
+        <div id="qp-progress-fill" class="candy-bar-fill xp-gradient" style="width: 10%">
+          <div class="candy-bar-shine"></div>
+        </div>
+      </div>
+
+      <!-- Active Question Body -->
+      <div id="qp-active-body" class="quiz-body-grid">
+        <div class="tactile-card rim-blue quiz-question-card">
+          <div class="qp-meta-row">
+            <div class="qp-badges">
+              <span id="qp-subject-pill" class="subject-tag">📐 Mathematics</span>
+              <span id="qp-topic-pill" class="topic-tag">Topic</span>
+              <span id="qp-difficulty-pill" class="diff-tag">Core</span>
+              <span id="qp-type-pill" class="type-tag">MCQ</span>
+            </div>
+
+            <!-- Linked Cheat Sheet Button with No-Peek XP Indicator -->
+            <div class="qp-cheatsheet-trigger">
+              <button type="button" id="qp-peek-cs-btn" class="tactile-btn btn btn-cs-peek">
+                📖 Peek at Topic Cheat Sheet
+              </button>
+              <span id="qp-nopeek-badge" class="nopeek-bonus-tag">
+                ⚡ No-Peek Bonus active (+15 XP)
+              </span>
+            </div>
+          </div>
+
+          <h3 id="qp-prompt" class="qp-prompt-text">Question prompt goes here?</h3>
+
+          <!-- MCQ Options Container -->
+          <div id="qp-mcq-container" class="qp-mcq-options"></div>
+
+          <!-- Non-MCQ Written Answer Container -->
+          <div id="qp-nonmcq-container" class="qp-nonmcq-box hidden">
+            <div class="char-helper-bar" aria-label="Special Characters and Symbols">
+              <span class="char-label">Quick Insert:</span>
+              <button type="button" class="tactile-btn char-btn" data-char="é">é</button>
+              <button type="button" class="tactile-btn char-btn" data-char="è">è</button>
+              <button type="button" class="tactile-btn char-btn" data-char="ê">ê</button>
+              <button type="button" class="tactile-btn char-btn" data-char="à">à</button>
+              <button type="button" class="tactile-btn char-btn" data-char="ù">ù</button>
+              <button type="button" class="tactile-btn char-btn" data-char="ç">ç</button>
+              <button type="button" class="tactile-btn char-btn" data-char="œ">œ</button>
+              <button type="button" class="tactile-btn char-btn" data-char="²">²</button>
+              <button type="button" class="tactile-btn char-btn" data-char="³">³</button>
+              <button type="button" class="tactile-btn char-btn" data-char="×">×</button>
+              <button type="button" class="tactile-btn char-btn" data-char="÷">÷</button>
+              <button type="button" class="tactile-btn char-btn" data-char="°">°</button>
+            </div>
+            <input
+              type="text"
+              id="qp-written-input"
+              class="qp-written-input"
+              placeholder="Type your answer here (press Enter to check)..."
+              autocomplete="off"
+            />
+          </div>
+
+          <!-- Instant Feedback Banner (Practice Mode) -->
+          <div id="qp-feedback-box" class="qp-feedback-box hidden">
+            <div class="qp-feedback-header">
+              <strong id="qp-feedback-title">✅ Spot on, Malak!</strong>
+              <span id="qp-feedback-xp" class="xp-earned-tag">+15 XP (No-Peek Bonus!)</span>
+            </div>
+            <p id="qp-feedback-note" class="qp-feedback-note"></p>
+            <div class="qp-keypoint-callout">
+              <strong>💡 Linked Key Point to Memorize:</strong>
+              <p id="qp-feedback-keypoint"></p>
+            </div>
+            <div class="qp-explanation-callout">
+              <strong>📝 Explanation:</strong>
+              <p id="qp-feedback-explanation"></p>
+            </div>
+            <div class="qp-feedback-actions">
+              <button type="button" id="qp-open-full-cs-after-btn" class="tactile-btn btn btn-outline btn-sm">
+                📖 Open Full Topic Cheat Sheet
+              </button>
+              <button type="button" id="qp-self-override-btn" class="tactile-btn btn btn-amber btn-sm hidden">
+                ✅ My Written Answer Means the Same — Mark Correct
+              </button>
+            </div>
+          </div>
+
+          <!-- Quiz Navigation Footer -->
+          <div class="qp-footer-actions">
+            <button type="button" id="qp-prev-btn" class="tactile-btn btn btn-outline">← Previous</button>
+            <div class="qp-footer-right">
+              <button type="button" id="qp-check-btn" class="tactile-btn btn btn-emerald btn-lg">
+                ✔️ Check Answer
+              </button>
+              <button type="button" id="qp-next-btn" class="tactile-btn btn btn-primary btn-lg hidden">
+                Next Question →
+              </button>
+              <button type="button" id="qp-finish-btn" class="tactile-btn btn btn-amber btn-lg hidden">
+                🏁 Finish &amp; Submit Quiz
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mini Gigi Companion Side Card inside Quiz -->
+        <div class="tactile-card rim-amber quiz-giraffe-side">
+          <div id="quiz-giraffe-svg" class="giraffe-svg-quiz"></div>
+          <div id="quiz-giraffe-speech" class="quiz-giraffe-bubble">
+            You've got this, Malak! Read the question carefully.
+          </div>
+          <div class="quiz-question-dots" id="qp-dots-nav"></div>
+        </div>
+      </div>
+
+      <!-- Quiz Results Summary View -->
+      <div id="qp-results-body" class="tactile-card rim-emerald quiz-results-card hidden">
+        <div class="results-header">
+          <div id="results-giraffe-svg" class="giraffe-svg-results"></div>
+          <div>
+            <span class="school-pill">🏁 Quiz Complete!</span>
+            <h2 id="results-headline">Amazing effort, Malak!</h2>
+            <p id="results-subline"></p>
+            <div class="results-metrics-row">
+              <div class="res-metric">
+                <span class="res-val" id="res-score">0 / 0</span>
+                <span class="res-lbl">Score</span>
+              </div>
+              <div class="res-metric">
+                <span class="res-val" id="res-pct">0%</span>
+                <span class="res-lbl">Accuracy</span>
+              </div>
+              <div class="res-metric">
+                <span class="res-val" id="res-xp">+0 XP</span>
+                <span class="res-lbl">XP Earned</span>
+              </div>
+              <div class="res-metric">
+                <span class="res-val" id="res-nopeek">0</span>
+                <span class="res-lbl">No-Peek Correct</span>
+              </div>
+            </div>
+            <div class="results-actions">
+              <button type="button" id="res-retry-mistakes-btn" class="tactile-btn btn btn-coral hidden">
+                🎯 Retry Missed Questions
+              </button>
+              <button type="button" id="res-done-btn" class="tactile-btn btn btn-primary">
+                🏠 Back to Dashboard
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <h3>📋 Question-by-Question Review &amp; Linked Cheat Sheets</h3>
+        <div id="results-breakdown-list" class="results-breakdown-list"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====================================================================
+       TOPIC CHEAT SHEET MODAL (OPENS FROM QUIZ OR LIBRARY)
+       ==================================================================== -->
+  <dialog id="cheatsheet-dialog" class="cs-dialog">
+    <div class="cs-dialog-content">
+      <div class="cs-dialog-header">
+        <div>
+          <span id="csd-subject-badge" class="subject-tag">Subject</span>
+          <h2 id="csd-title">Topic Cheat Sheet</h2>
+        </div>
+        <div class="cs-dialog-actions">
+          <button type="button" id="csd-print-btn" class="tactile-btn btn btn-outline btn-sm">🖨️ Print Sheet</button>
+          <button type="button" id="csd-close-btn" class="tactile-btn btn btn-primary btn-sm">✖ Close</button>
+        </div>
+      </div>
+
+      <p id="csd-summary" class="csd-summary"></p>
+
+      <div id="csd-highlighted-keypoint-box" class="csd-highlight-box hidden">
+        <strong>🎯 Key Point Linked to Current Question:</strong>
+        <p id="csd-highlighted-keypoint"></p>
+      </div>
+
+      <div class="csd-section">
+        <h3>📌 Malak's Active Recall Checklist (Tick as you learn for +5 XP!)</h3>
+        <ul id="csd-keypoints-list" class="cs-points-list"></ul>
+      </div>
+
+      <div id="csd-table-section" class="csd-section">
+        <h3>📊 Quick Reference &amp; Formula Table</h3>
+        <div class="table-wrap">
+          <table class="cs-ref-table">
+            <thead>
+              <tr>
+                <th>Term / Concept</th>
+                <th>Rule / Formula / Definition</th>
+              </tr>
+            </thead>
+            <tbody id="csd-table-body"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="csd-exam-tip">
+        <div class="exam-tip-header">
+          <span>🦒</span>
+          <strong>Gigi's Coombe Girls' Exam Tip:</strong>
+          <span class="crucial-mark-pill">Crucial Mark</span>
+        </div>
+        <p id="csd-exam-tip-text"></p>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ====================================================================
+       SETTINGS, PASSWORD & BACKUP DIALOG
+       ==================================================================== -->
+  <dialog id="settings-dialog" class="cs-dialog">
+    <div class="cs-dialog-content">
+      <div class="cs-dialog-header">
+        <h2>⚙️ Hub Settings, Security &amp; Backup</h2>
+        <button type="button" id="settings-close-btn" class="tactile-btn btn btn-outline btn-sm">✖ Close</button>
+      </div>
+
+      <div class="settings-grid">
+        <div class="settings-box">
+          <h3>🔑 Change Secret Password</h3>
+          <form id="change-pwd-form">
+            <div class="form-group">
+              <label for="cp-current">Current Password</label>
+              <input type="password" id="cp-current" required />
+            </div>
+            <div class="form-group">
+              <label for="cp-new">New Password</label>
+              <input type="password" id="cp-new" minlength="4" required />
+            </div>
+            <div id="cp-msg" class="settings-msg"></div>
+            <button type="submit" class="tactile-btn btn btn-primary btn-sm">Update Password</button>
+          </form>
+        </div>
+
+        <div class="settings-box">
+          <h3>💾 Backup &amp; Restore Progress</h3>
+          <p class="card-subtitle">
+            Download a JSON backup of Malak's XP, streaks, memorized key points, and custom questions, or restore from a file.
+          </p>
+          <div class="settings-btn-stack">
+            <button type="button" id="export-backup-btn" class="tactile-btn btn btn-outline">
+              ⬇️ Export Progress Backup (.json)
+            </button>
+            <label class="tactile-btn btn btn-outline file-upload-btn">
+              ⬆️ Import Progress Backup (.json)
+              <input type="file" id="import-backup-input" accept=".json" class="hidden" />
+            </label>
+          </div>
+        </div>
+      </div>
+
+      <!-- SECURITY, TRUSTED DEVICES & LOGIN IP AUDIT LOG -->
+      <div class="settings-box security-settings-panel">
+        <div class="security-panel-header">
+          <div>
+            <h3>🛡️ Device &amp; IP Login Security Monitor</h3>
+            <p class="card-subtitle">
+              Tracks every login and failed attempt across home Wi-Fi and outside networks. You'll get an automatic top-banner alert whenever a new device, a new external IP, or a wrong password attempt occurs.
+            </p>
+          </div>
+          <div class="security-header-actions">
+            <span id="security-active-sessions-pill" class="mode-pill">1 Active Session</span>
+            <button type="button" id="revoke-other-sessions-btn" class="tactile-btn btn btn-coral btn-sm">
+              🚫 Log Out All Other Devices
+            </button>
+          </div>
+        </div>
+
+        <div class="security-subgrid">
+          <div>
+            <h4 class="security-subtitle">📱 Recognised &amp; Seen Devices</h4>
+            <div id="security-devices-list" class="security-list"></div>
+          </div>
+          <div>
+            <h4 class="security-subtitle">🕒 Recent Login &amp; IP Activity Log</h4>
+            <div id="security-events-list" class="security-list"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

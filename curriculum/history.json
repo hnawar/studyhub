@@ -1,0 +1,532 @@
+{
+  "subject": {
+    "id": "history",
+    "name": "History",
+    "icon": "🏰",
+    "color": "#b45309",
+    "description": "Coombe Girls' Year 8 History: Life in Tudor England & Black Tudors, The English Reformation, The English Civil War & Oliver Cromwell, The Industrial Revolution, and The British Empire",
+    "display_order": 4
+  },
+  "topics": [
+    {
+      "id": "hist-tudor-england-black-tudors",
+      "name": "Autumn 1: Life in Tudor England & Black Tudors",
+      "summary": "Tudor society and hierarchy, Henry VII and Henry VIII, Black Tudors (John Blanke, Jacques Francis, Mary Fillis), and Elizabethan culture.",
+      "key_points": [
+        "The Tudor dynasty began in 1485 when Henry VII defeated Richard III at the Battle of Bosworth, uniting the Houses of Lancaster and York.",
+        "Historian Miranda Kaufmann's research into 'Black Tudors' shows that Africans in Tudor England were NOT enslaved; they lived as free people paid wages, baptised in parish churches, and able to testify in court.",
+        "John Blanke was a royal trumpeter at the courts of Henry VII and Henry VIII (depicted on the 1511 Westminster Tournament Roll) who successfully petitioned Henry VIII to double his wages from 8d to 16d a day.",
+        "Jacques Francis was an expert African salvage diver employed in 1547 to recover guns from Henry VIII's sunken warship, the Mary Rose, and became the first known African to give testimony in an English law court.",
+        "Tudor society had a strict hierarchy ('The Great Chain of Being'): Monarch → Nobility → Gentry → Yeomen & Merchants → Tenant Farmers → Labourers & Vagrants."
+      ],
+      "reference_table": [
+        { "term": "John Blanke (1507–1512)", "detail": "Royal trumpeter to Henry VII & Henry VIII; petitioned successfully to double his daily wage" },
+        { "term": "Jacques Francis (1547)", "detail": "Expert salvage diver on the Mary Rose wreck; testified in the High Court of Admiralty" },
+        { "term": "Mary Fillis (b. c.1577)", "detail": "Moroccan-born seamstress in Elizabethan London whose 1597 baptism is recorded in St Botolph's parish" },
+        { "term": "Tudor Monarchs (1485–1603)", "detail": "Henry VII → Henry VIII → Edward VI → Mary I → Elizabeth I" }
+      ],
+      "exam_tip": "Gigi's Tip: For Coombe History Assessment 2 on Black Tudors, always cite specific individuals (John Blanke's wage petition, Jacques Francis's court testimony) as evidence that Black people had legal status and agency in Tudor England!",
+      "display_order": 1
+    },
+    {
+      "id": "hist-english-reformation",
+      "name": "Autumn 2: The English Reformation",
+      "summary": "Catholics vs Protestants, Henry VIII's Break with Rome, the Dissolution of the Monasteries, the 'Tudor Religious Rollercoaster', and Elizabeth I's Middle Way.",
+      "key_points": [
+        "In 1517, Martin Luther sparked the European Protestant Reformation by criticising Catholic Church corruption (such as the sale of indulgences) and arguing the Bible should be in the vernacular (local language, not Latin).",
+        "Henry VIII broke with Rome in 1533–1534 for three main reasons: Power (wanting authority over the Church), Money (wealth of the monasteries), and an Heir/Divorce (Pope Clement VII refused to annul his marriage to Catherine of Aragon so he could marry Anne Boleyn).",
+        "The Act of Supremacy (1534) made Henry VIII Supreme Head of the Church of England. Between 1536 and 1540, Thomas Cromwell oversaw the Dissolution of the Monasteries, closing over 800 monasteries and seizing their land and wealth.",
+        "The Tudor Religious Rollercoaster: Edward VI (1547–53) made England strictly Protestant (Book of Common Prayer in English); Mary I (1553–58) restored Catholicism and burned ~280 Protestants as heretics; Elizabeth I (1558–1603) created the 1559 Religious Settlement ('Middle Way')."
+      ],
+      "reference_table": [
+        { "term": "Act of Supremacy (1534)", "detail": "Declared Henry VIII Supreme Head of the Church of England (Break with Rome)" },
+        { "term": "Dissolution of the Monasteries (1536–40)", "detail": "Closure of 800+ monasteries; sparked the 1536 Pilgrimage of Grace rebellion" },
+        { "term": "Edward VI vs Mary I", "detail": "Edward VI = strict Protestant reform | Mary I = Counter-Reformation (Catholic restoration)" },
+        { "term": "Elizabeth I's 'Middle Way' (1559)", "detail": "Protestant Church with English Bible, but kept bishops, vestments & decorations to appease moderates" }
+      ],
+      "exam_tip": "Gigi's Tip: For Assessment 1 ('Impact of the English Reformation'), explain BOTH religious impacts (English Bible, end of monasteries) AND social/political impacts (loss of monastic charity for the poor, royal supremacy).",
+      "display_order": 2
+    },
+    {
+      "id": "hist-civil-war-cromwell",
+      "name": "Spring 1: The English Civil War & Oliver Cromwell",
+      "summary": "Causes of the English Civil War (1642–1649), Cavaliers vs Roundheads, New Model Army, execution of Charles I, and interpretations of Oliver Cromwell.",
+      "key_points": [
+        "Long-term & short-term causes of the Civil War (1642): Charles I's belief in the Divine Right of Kings, his 11 Years' Tyranny (ruling without Parliament 1629–40), Ship Money tax, Archbishop Laud's religious reforms, the Grand Remonstrance, and Charles attempting to arrest 5 MPs in January 1642.",
+        "Royalists (Cavaliers) supported King Charles I; Parliamentarians (Roundheads) supported Parliament. In 1645, Parliament created the professional, merit-based New Model Army led by Sir Thomas Fairfax and Oliver Cromwell, winning a decisive victory at the Battle of Naseby (1645).",
+        "In January 1649, Charles I was put on trial for high treason as a 'tyrant, traitor, and murderer' and executed, turning England into a republic (the Commonwealth).",
+        "Interpretations of Oliver Cromwell (Lord Protector 1653–58): Seen as a 'Hero of Parliamentary Democracy' (modernised the army, promoted religious tolerance for Jews and Protestants, refused the crown) vs a 'Cruel Military Dictator' (dismissed Parliament by force, ruled through Major-Generals, and committed brutal massacres at Drogheda and Wexford in Ireland in 1649)."
+      ],
+      "reference_table": [
+        { "term": "Divine Right of Kings", "detail": "Belief that a monarch is appointed by God and cannot be questioned by Parliament" },
+        { "term": "New Model Army (1645)", "detail": "Disciplined, full-time Parliamentarian army promoted on merit; won the Battle of Naseby" },
+        { "term": "Execution of Charles I", "detail": "30 January 1649 — England became a republic (the Commonwealth)" },
+        { "term": "Cromwell: Hero vs Villain", "detail": "Hero: defeated tyranny, readmitted Jews (1656) | Villain: Drogheda (1649), military rule of Major-Generals" }
+      ],
+      "exam_tip": "Gigi's Tip: When analysing historian interpretations of Oliver Cromwell in Assessment 2, always look at the author's focus (e.g. English parliamentary history vs Irish history at Drogheda) and test the interpretation against your own historical knowledge!",
+      "display_order": 3
+    },
+    {
+      "id": "hist-industrial-revolution",
+      "name": "Spring 2: The Industrial Revolution (c.1750–1900)",
+      "summary": "From domestic system to factories, steam power, child labour, urbanisation, and public health reforms.",
+      "key_points": [
+        "Between 1750 and 1900, Britain transformed from an agricultural rural society (the domestic system) into an urban industrial powerhouse powered by coal, iron, canals, railways, and James Watt's steam engine.",
+        "Textile inventions (such as Richard Arkwright's Water Frame and Crompton's Spinning Mule) moved production into large factories, especially in northern mill towns like Manchester.",
+        "Working conditions in early factories and coal mines were harsh and dangerous, with 12–14 hour days and child labourers working as 'scavengers' and 'piecers'; the 1833 Factory Act banned children under 9 from working in textile mills.",
+        "Rapid urbanisation led to overcrowded back-to-back housing, open sewers, and deadly cholera outbreaks. In 1854, Dr John Snow proved cholera was spread by contaminated water at the Broad Street pump, and Joseph Bazalgette built London's sewer network."
+      ],
+      "reference_table": [
+        { "term": "Domestic System vs Factory System", "detail": "Hand-making goods in rural cottages vs mechanised mass production in urban mills" },
+        { "term": "1833 Factory Act", "detail": "Banned children under 9 from textile factories; limited hours for ages 9–13" },
+        { "term": "Dr John Snow (1854)", "detail": "Mapped Soho cholera deaths to prove cholera was waterborne (Broad Street pump), not 'miasma'" },
+        { "term": "1875 Public Health Act", "detail": "Forced local councils to provide clean water, proper sewers, and street lighting" }
+      ],
+      "exam_tip": "Gigi's Tip: For source utility questions on factory conditions, always check the provenance (Who wrote it? When? Why? Was it a factory owner defending their mill or a reformer campaigning for the 1833 Factory Act?).",
+      "display_order": 4
+    },
+    {
+      "id": "hist-british-empire",
+      "name": "Summer 1 & 2: The British Empire & Transatlantic Slave Trade",
+      "summary": "Expansion of the British Empire, the Transatlantic Slave Trade and abolition, British rule in India, and historical interpretations of Empire.",
+      "key_points": [
+        "By 1900, the British Empire ruled roughly a quarter of the world's land and population, driven by trade, raw materials (cotton, sugar, tea, gold), naval power, and imperial competition.",
+        "The Triangular Slave Trade: British ships carried manufactured goods (guns, cloth) to West Africa → enslaved Africans were transported across the brutal Middle Passage to the Americas/Caribbean → sugar, cotton, and tobacco were shipped back to Britain.",
+        "Abolition of Slavery (1807 Slave Trade Act / 1833 Slavery Abolition Act) resulted from enslaved people's resistance (e.g. the Haitian Revolution, Nanny of the Maroons, Sam Sharpe's 1831 Baptist War in Jamaica), Black abolitionists (Olaudah Equiano), and parliamentary campaigners (William Wilberforce, Thomas Clarkson).",
+        "In India, the East India Company gained control through trade and military victories (Battle of Plassey, 1757); after the 1857 Indian Rebellion (Sepoy Mutiny), the British Crown took direct control (the British Raj, 1858–1947)."
+      ],
+      "reference_table": [
+        { "term": "Triangular Trade & Middle Passage", "detail": "Britain (goods) → West Africa (enslaved people) → Americas (plantations) → Britain (sugar/cotton)" },
+        { "term": "Olaudah Equiano", "detail": "Formerly enslaved writer whose 1789 autobiography exposed the horrors of the Middle Passage" },
+        { "term": "1807 vs 1833 Abolition Acts", "detail": "1807 abolished the slave trade in the British Empire; 1833 abolished slavery itself" },
+        { "term": "1857 Indian Rebellion & The Raj", "detail": "Uprising against the East India Company led to direct British Crown rule (the Raj) in 1858" }
+      ],
+      "exam_tip": "Gigi's Tip: Never credit abolition solely to William Wilberforce! High-level Year 8 answers explain how enslaved people's resistance (like Sam Sharpe's rebellion) and Black abolitionists (like Olaudah Equiano) worked alongside mass public petitions.",
+      "display_order": 5
+    }
+  ],
+  "questions": [
+    {
+      "id": "hist-tud-q1",
+      "topic_id": "hist-tudor-england-black-tudors",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "Who was John Blanke in the courts of King Henry VII and King Henry VIII?",
+      "options": [
+        "A royal trumpeter of African descent who successfully petitioned Henry VIII to double his wages",
+        "The chief architect who designed the timber-framed banqueting halls at Hampton Court Palace",
+        "The Archbishop of Canterbury who granted Henry VIII's legal divorce from Catherine of Aragon",
+        "A wealthy merchant adventurer who financed the early privateering voyages to the Americas and West Africa"
+      ],
+      "answer": "A royal trumpeter of African descent who successfully petitioned Henry VIII to double his wages",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "John Blanke was a royal trumpeter under Henry VII and Henry VIII who successfully petitioned the King to double his daily wage from 8d to 16d.",
+      "explanation": "Depicted on the 1511 Westminster Tournament Roll, John Blanke was a free, waged royal musician."
+    },
+    {
+      "id": "hist-tud-q2",
+      "topic_id": "hist-tudor-england-black-tudors",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Why is Jacques Francis (1547) significant for historians studying Black Tudors?",
+      "options": [
+        "He was a skilled salvage diver on the Mary Rose wreck and the first known African to give testimony in an English court of law",
+        "He led the northern Catholic Pilgrimage of Grace rebellion demanding the restoration of the dissolved English monasteries",
+        "He translated William Tyndale's forbidden English New Testament and smuggled printed copies into London from Antwerp",
+        "He commanded the coastal naval batteries at Portsmouth during the French naval invasion attempt in the Solent"
+      ],
+      "answer": "He was a skilled salvage diver on the Mary Rose wreck and the first known African to give testimony in an English court of law",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Jacques Francis was an expert salvage diver hired to recover cannons from the Mary Rose and testified in the High Court of Admiralty — proving Africans were not enslaved in Tudor law.",
+      "explanation": "Because enslaved people were barred from testifying in court, Jacques Francis's testimony proves his free status."
+    },
+    {
+      "id": "hist-tud-q3",
+      "topic_id": "hist-tudor-england-black-tudors",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "Which Tudor monarch defeated Richard III at the Battle of Bosworth in 1485 to become the first Tudor king?",
+      "options": [],
+      "answer": "Henry VII",
+      "accepted_answers": ["henry vii", "king henry vii", "henry 7", "king henry 7", "henry 7th", "henry tudor"],
+      "required_keywords": [],
+      "key_point": "Henry VII (Henry Tudor) won the Battle of Bosworth in 1485, founding the Tudor dynasty.",
+      "explanation": "Henry VII ended the Wars of the Roses at Bosworth in 1485 and was the father of Henry VIII."
+    },
+    {
+      "id": "hist-tud-q4",
+      "topic_id": "hist-tudor-england-black-tudors",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "What does historian Miranda Kaufmann's research into 'Black Tudors' (such as John Blanke, Jacques Francis, and Mary Fillis) reveal about the lives of Africans in Tudor England?",
+      "options": [
+        "They lived as free people paid wages for skilled work, baptised in parish churches, married locally, and able to testify in English courts",
+        "They were legally classified as chattel slaves on rural agricultural plantations under strict colonial slave codes passed by Henry VII in 1485",
+        "They were barred by royal decree from entering London, learning a skilled craft, being baptised, or receiving wages from the Tudor monarchy",
+        "They lived exclusively inside foreign diplomatic embassies and were deported immediately whenever diplomatic treaties with Spain expired"
+      ],
+      "answer": "They lived as free people paid wages for skilled work, baptised in parish churches, married locally, and able to testify in English courts",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Miranda Kaufmann's 'Black Tudors' shows that Africans in Tudor England were free, waged members of society integrated into parish and court records.",
+      "explanation": "English common law in the Tudor period did not recognise slavery on English soil, and parish/court archives record Black Tudors earning wages and testifying in court."
+    },
+    {
+      "id": "hist-tud-q5",
+      "topic_id": "hist-tudor-england-black-tudors",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "What was the name of Henry VIII's famous flagship that sank in the Solent in 1545, from which African salvage diver Jacques Francis helped recover cannons in 1547?",
+      "options": [],
+      "answer": "Mary Rose",
+      "accepted_answers": ["mary rose", "the mary rose"],
+      "required_keywords": ["mary", "rose"],
+      "key_point": "Jacques Francis led the diving team salvaging bronze cannons from Henry VIII's warship the Mary Rose in 1547.",
+      "explanation": "When Venetian salvager Piero Paolo Corsi was accused of theft during the Mary Rose salvage, Jacques Francis testified in the High Court of Admiralty."
+    },
+    {
+      "id": "hist-tud-q6",
+      "topic_id": "hist-tudor-england-black-tudors",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "In Tudor society's strict social hierarchy ('The Great Chain of Being'), which group sat just below the Nobility (lords and dukes) and above Yeomen farmers and Labourers?",
+      "options": [
+        "The Gentry (wealthy knights, squires, and landowners who served as JPs and MPs)",
+        "The Vagrants and Sturdy Beggars (wandering poor people without fixed parish jobs)",
+        "TheIndentured Apprentices (teenagers learning a craft for seven unpaid years)",
+        "The Monastic Friars (mendicant monks who took vows of poverty in rural abbeys)"
+      ],
+      "answer": "The Gentry (wealthy knights, squires, and landowners who served as JPs and MPs)",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Tudor hierarchy from top to bottom: Monarch → Nobility → Gentry → Yeomen & Merchants → Tenant Farmers → Labourers & Vagrants.",
+      "explanation": "The Gentry grew even wealthier in the 1530s–40s by buying up former monastic lands after the Dissolution of the Monasteries."
+    },
+    {
+      "id": "hist-tud-q7",
+      "topic_id": "hist-tudor-england-black-tudors",
+      "type": "non_mcq",
+      "difficulty": "challenge",
+      "prompt": "Name the Moroccan-born seamstress in Elizabethan London whose detailed 1597 adult baptism at St Botolph's Church in Aldgate is a key primary source for Black Tudors.",
+      "options": [],
+      "answer": "Mary Fillis",
+      "accepted_answers": ["mary fillis", "fillis"],
+      "required_keywords": ["fillis"],
+      "key_point": "Mary Fillis (born in Morocco c.1577) worked as a seamstress in London and was baptised at St Botolph's Aldgate in 1597.",
+      "explanation": "Parish clerks recorded Mary Fillis's life story and baptism in detail, showing how Black women were welcomed into Elizabethan London parishes."
+    },
+    {
+      "id": "hist-ref-q1",
+      "topic_id": "hist-english-reformation",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "Which 1534 law declared King Henry VIII to be the 'Supreme Head of the Church of England', officially breaking with the Pope in Rome?",
+      "options": [
+        "The Act of Supremacy",
+        "The Grand Remonstrance",
+        "The 1833 Factory Act",
+        "Magna Carta"
+      ],
+      "answer": "The Act of Supremacy",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "The 1534 Act of Supremacy made Henry VIII Supreme Head of the Church of England.",
+      "explanation": "Passed by Parliament in 1534, the Act of Supremacy transferred religious authority in England from the Pope to the King."
+    },
+    {
+      "id": "hist-ref-q2",
+      "topic_id": "hist-english-reformation",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "What was Queen Elizabeth I's 1559 religious policy (the 'Middle Way') designed to achieve?",
+      "options": [
+        "A compromise Protestant Church with an English Bible that retained some traditional features (like bishops and vestments) to keep peace between Protestants and Catholics",
+        "A radical Calvinist Puritan reform that stripped all painted church interiors, banned organ music, and removed bishops in favour of local parish councils",
+        "A complete restoration of papal supremacy under the Vatican, forcing all English clergy to take oaths to Rome and reviving the heresy burnings of Mary I",
+        "An immediate secularisation of England that closed down all remaining religious institutions, replaced Sunday services with state rallies, and banned all public prayer"
+      ],
+      "answer": "A compromise Protestant Church with an English Bible that retained some traditional features (like bishops and vestments) to keep peace between Protestants and Catholics",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Elizabeth I's 1559 Religious Settlement ('Middle Way') established a Protestant Church while keeping traditional ornaments and bishops to satisfy moderates.",
+      "explanation": "After the extremes of Edward VI and Mary I, Elizabeth sought religious stability through a middle path."
+    },
+    {
+      "id": "hist-ref-q3",
+      "topic_id": "hist-english-reformation",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "What was the name of the major 1536 northern rebellion led by Robert Aske against Henry VIII's Dissolution of the Monasteries?",
+      "options": [],
+      "answer": "Pilgrimage of Grace",
+      "accepted_answers": ["pilgrimage of grace", "the pilgrimage of grace"],
+      "required_keywords": ["pilgrimage", "grace"],
+      "key_point": "The Pilgrimage of Grace (1536) was a mass uprising in Yorkshire and the North protesting against the Dissolution of the Monasteries.",
+      "explanation": "Around 30,000 people marched in the Pilgrimage of Grace because monasteries provided charity, healthcare, and spiritual life."
+    },
+    {
+      "id": "hist-ref-q4",
+      "topic_id": "hist-english-reformation",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "How did 16th-century Protestant churches and beliefs differ from traditional Roman Catholic churches?",
+      "options": [
+        "Protestants wanted plain churches, services and Bibles in English (the vernacular), and the Monarch as head of the Church rather than the Pope",
+        "Protestants wanted Latin-only Bibles, elaborate gold statues of saints, stained-glass windows, and the Pope in Rome as supreme religious leader",
+        "Protestants believed ordinary people should never read the Bible themselves and that salvation could be bought using papal indulgences",
+        "Protestants demanded the immediate building of hundreds of new monasteries across England and the compulsory celibacy of all parish clergy"
+      ],
+      "answer": "Protestants wanted plain churches, services and Bibles in English (the vernacular), and the Monarch as head of the Church rather than the Pope",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Catholics had the Pope as head, Latin services/Bible, and ornate decorated churches; Protestants had the Monarch/local leaders, vernacular (English) Bibles, and plain churches focused on preaching.",
+      "explanation": "Protestants believed decorations distracted worshippers from God's word and that everyone should be able to read and hear the Bible in their own language."
+    },
+    {
+      "id": "hist-ref-q5",
+      "topic_id": "hist-english-reformation",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "What were the THREE main motives behind Henry VIII's Break with Rome in 1533–1534?",
+      "options": [
+        "An Heir/Divorce (annulling his marriage to Catherine of Aragon for Anne Boleyn), Power (royal supremacy), and Money (seizing monastic wealth)",
+        "Personal devotion to Martin Luther's radical German theology, a desire to abolish all royal taxation, and an alliance with the Catholic King of Spain",
+        "Pressure from northern rebels in the Pilgrimage of Grace, a plan to hand royal palaces over to the Pope, and a shortage of Latin-speaking bishops",
+        "A military defeat by the Scottish army at Flodden, the bankruptcy of the East India Company, and the invention of the steam printing press in Manchester"
+      ],
+      "answer": "An Heir/Divorce (annulling his marriage to Catherine of Aragon for Anne Boleyn), Power (royal supremacy), and Money (seizing monastic wealth)",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Henry VIII broke with Rome for Love/Heir (wanting a legitimate son with Anne Boleyn after Pope Clement VII refused an annulment), Power, and Money.",
+      "explanation": "Historians group Henry VIII's motives into the 'Great Matter' (securing a male Tudor heir), increasing royal power, and gaining the vast wealth of the Church."
+    },
+    {
+      "id": "hist-ref-q6",
+      "topic_id": "hist-english-reformation",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "Who was the German monk who sparked the European Protestant Reformation in 1517 by nailing his '95 Theses' (criticising the sale of indulgences) to the church door in Wittenberg?",
+      "options": [],
+      "answer": "Martin Luther",
+      "accepted_answers": ["martin luther", "luther"],
+      "required_keywords": ["luther"],
+      "key_point": "In 1517, Martin Luther challenged Catholic Church corruption and indulgences with his 95 Theses, beginning the Protestant Reformation.",
+      "explanation": "Martin Luther translated the Bible into German and argued that salvation comes through faith alone, not buying indulgences."
+    },
+    {
+      "id": "hist-ref-q7",
+      "topic_id": "hist-english-reformation",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "Which chief minister of Henry VIII organised the survey (Valor Ecclesiasticus) and the Dissolution of the Monasteries between 1536 and 1540?",
+      "options": [],
+      "answer": "Thomas Cromwell",
+      "accepted_answers": ["thomas cromwell", "cromwell"],
+      "required_keywords": ["cromwell"],
+      "key_point": "Thomas Cromwell (Henry VIII's chief minister, not to be confused with his later relative Oliver Cromwell!) masterminded the Dissolution of the Monasteries (1536–1540).",
+      "explanation": "Thomas Cromwell sent royal commissioners to inspect and close over 800 monasteries, abbeys, and convents across England and Wales."
+    },
+    {
+      "id": "hist-ref-q8",
+      "topic_id": "hist-english-reformation",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Why did the Dissolution of the Monasteries (1536–1540) have such a dramatic social impact on ordinary people in Tudor England?",
+      "options": [
+        "Monasteries had provided vital charity, food (alms) for the poor, hospitals for the sick, shelter for travellers, and local schools, which all vanished",
+        "Monasteries had employed all the factory children in northern textile mills and operated the steam railways connecting rural villages to London markets",
+        "Closing the monasteries forced every parish church in England to switch immediately from English services back to traditional Latin Mass under the Pope",
+        "All monastic land was handed over free of charge to landless peasant labourers, abolishing the Tudor gentry and nobility overnight across the countryside"
+      ],
+      "answer": "Monasteries had provided vital charity, food (alms) for the poor, hospitals for the sick, shelter for travellers, and local schools, which all vanished",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "For Assessment 1 ('Impact of the Reformation'): closing over 800 monasteries enriched the Crown and gentry, but devastated poor relief, healthcare, and education, increasing vagrancy.",
+      "explanation": "Thousands of monks and nuns lost their homes, libraries were destroyed, and the poor lost their main source of charity and medical care."
+    },
+    {
+      "id": "hist-ref-q9",
+      "topic_id": "hist-english-reformation",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Why do historians describe the reigns of Henry VIII, Edward VI, Mary I, and Elizabeth I as a 'Tudor Religious Rollercoaster'?",
+      "options": [
+        "Official religion swung repeatedly: Henry broke with Rome, Edward VI enforced strict Protestantism, Mary I restored Catholicism, and Elizabeth I chose a 'Middle Way'",
+        "Every Tudor monarch from Henry VII to Elizabeth I remained fanatically loyal to the Pope in Rome while fighting continuous crusades against Protestant German princes",
+        "Parliament voted to change England's official national religion every single year by holding democratic public referendums across all the English and Welsh counties",
+        "Edward VI restored strict Roman Catholicism and burned heretics at the stake, whereas Mary I introduced the first English Book of Common Prayer and whitewashed churches"
+      ],
+      "answer": "Official religion swung repeatedly: Henry broke with Rome, Edward VI enforced strict Protestantism, Mary I restored Catholicism, and Elizabeth I chose a 'Middle Way'",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Between 1534 and 1559, ordinary English parishioners had to change their church interiors, prayer books, and beliefs four times under four monarchs.",
+      "explanation": "Churchwardens' accounts show parishes painting over wall paintings under Edward VI, buying Catholic altars back under Mary I, and removing them again under Elizabeth I!"
+    },
+    {
+      "id": "hist-ref-q10",
+      "topic_id": "hist-english-reformation",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "Under young King Edward VI (1549 and 1552), Archbishop Thomas Cranmer introduced a new Protestant church service book written in English instead of Latin. What was this book called?",
+      "options": [],
+      "answer": "Book of Common Prayer",
+      "accepted_answers": [
+        "book of common prayer",
+        "the book of common prayer",
+        "common prayer book"
+      ],
+      "required_keywords": ["prayer"],
+      "key_point": "Archbishop Thomas Cranmer's 'Book of Common Prayer' (1549/1552) replaced the Latin Mass with a single English prayer book for every church in England.",
+      "explanation": "The Book of Common Prayer transformed everyday worship so ordinary people could understand every word of the church service in English."
+    },
+    {
+      "id": "hist-ref-q11",
+      "topic_id": "hist-english-reformation",
+      "type": "mcq",
+      "difficulty": "challenge",
+      "prompt": "When writing your Coombe Year 8 Assessment 1 essay on 'The Impact of the English Reformation', why is it important to consider long-term political and foreign-policy consequences as well as religious change?",
+      "options": [
+        "Breaking with Rome made Catholic powers like Spain enemies of Protestant England (leading to the 1588 Armada) while increasing the power of Crown and Parliament",
+        "The English Reformation immediately united England, France, and Spain into a single peaceful Catholic Empire that lasted throughout the entire seventeenth century",
+        "The Reformation abolished the English monarchy in 1534 and handed permanent executive control of the Royal Navy and parliamentary taxation to the Pope in the Vatican",
+        "Religious changes in the 1530s affected only small rural chapels in northern Wales and had zero impact on royal authority, land ownership, or international relations"
+      ],
+      "answer": "Breaking with Rome made Catholic powers like Spain enemies of Protestant England (leading to the 1588 Armada) while increasing the power of Crown and Parliament",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "A top-level Assessment 1 essay links religious change (English Bible, Protestant worship) to social impact (loss of monastic charity), economic change (gentry buying monastic land), and political/foreign impact (Pope excommunicating Elizabeth in 1570, 1588 Spanish Armada).",
+      "explanation": "Evaluating multiple dimensions (religious, social, economic, and political/international) shows strong historical analysis in Assessment 1."
+    },
+    {
+      "id": "hist-cw-q1",
+      "topic_id": "hist-civil-war-cromwell",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "What was the 'Divine Right of Kings' strongly believed in by King Charles I?",
+      "options": [
+        "The belief that a monarch is chosen directly by God and is answerable only to God, not Parliament",
+        "The constitutional principle that the monarch must govern strictly through annual elected parliamentary councils",
+        "The legal theory that common law courts have absolute supremacy over both the royal prerogative and the church",
+        "The feudal right of English noble lords to refuse crown taxation whenever the kingdom was at peace in Europe"
+      ],
+      "answer": "The belief that a monarch is chosen directly by God and is answerable only to God, not Parliament",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Divine Right of Kings was the belief that the King's authority came straight from God and could not be limited by Parliament.",
+      "explanation": "Charles I's belief in Divine Right led him to rule for 11 years without Parliament (1629–1640) and clash over taxes and religion."
+    },
+    {
+      "id": "hist-cw-q2",
+      "topic_id": "hist-civil-war-cromwell",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Why do many historians of Ireland view Oliver Cromwell's actions in 1649 so negatively?",
+      "options": [
+        "His Parliamentary troops carried out brutal massacres of soldiers and civilians at the sieges of Drogheda and Wexford",
+        "He abolished all English common law courts in Dublin and replaced them with arbitrary military tribunals under Major-Generals",
+        "He signed an unconditional surrender to the Irish Catholic Confederation after running out of supplies in County Dublin",
+        "He ordered the total disbandment of the New Model Army on the eve of the decisive campaign against Irish Royalist garrisons"
+      ],
+      "answer": "His Parliamentary troops carried out brutal massacres of soldiers and civilians at the sieges of Drogheda and Wexford",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "In 1649, Cromwell's forces killed thousands of defenders, priests, and civilians at Drogheda and Wexford in Ireland.",
+      "explanation": "The sieges of Drogheda and Wexford (1649) are central evidence for interpretations of Cromwell as a ruthless military ruler."
+    },
+    {
+      "id": "hist-cw-q3",
+      "topic_id": "hist-civil-war-cromwell",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "What was the name of the professional, disciplined, full-time army created by Parliament in 1645 (led by Fairfax and Cromwell) where soldiers were promoted on merit rather than social class?",
+      "options": [],
+      "answer": "New Model Army",
+      "accepted_answers": ["new model army", "the new model army"],
+      "required_keywords": ["new", "model", "army"],
+      "key_point": "The New Model Army (1645) was Parliament's professional national army that defeated Charles I at the Battle of Naseby.",
+      "explanation": "Unlike earlier local militias, the New Model Army was trained rigorously and promoted officers on ability rather than noble birth."
+    },
+    {
+      "id": "hist-ir-q1",
+      "topic_id": "hist-industrial-revolution",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "How did Dr John Snow advance public health during the 1854 Soho cholera outbreak in London?",
+      "options": [
+        "He mapped the deaths and proved cholera was spread by contaminated water from the Broad Street pump, not 'bad air' (miasma)",
+        "He designed London's vast underground brick intercepting sewer network to divert industrial waste and sewage away from the River Thames",
+        "He campaigned in Parliament to pass the 1833 Factory Act, limiting working hours for children in northern cotton textile mills",
+        "He developed the smallpox vaccination technique and conducted clinical trials in voluntary charitable infirmaries across London"
+      ],
+      "answer": "He mapped the deaths and proved cholera was spread by contaminated water from the Broad Street pump, not 'bad air' (miasma)",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "In 1854, Dr John Snow mapped cholera cases in Soho and removed the handle of the Broad Street water pump, proving cholera was waterborne.",
+      "explanation": "Most doctors at the time believed in 'miasma' (bad air), so Snow's investigation was a major breakthrough for clean water and sanitation."
+    },
+    {
+      "id": "hist-ir-q2",
+      "topic_id": "hist-industrial-revolution",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "Before the Industrial Revolution and the factory system, what was the system called where families spun and wove cloth by hand in their own rural cottages?",
+      "options": [],
+      "answer": "Domestic system",
+      "accepted_answers": ["domestic system", "the domestic system", "cottage industry"],
+      "required_keywords": ["domestic"],
+      "key_point": "The Domestic System (or cottage industry) was small-scale hand production in workers' homes before mechanised factories.",
+      "explanation": "The Industrial Revolution replaced the slow domestic system with the mechanised factory system."
+    },
+    {
+      "id": "hist-emp-q1",
+      "topic_id": "hist-british-empire",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "What was the 'Middle Passage' in the Transatlantic Triangular Trade?",
+      "options": [
+        "The horrific sea voyage across the Atlantic Ocean taking enslaved Africans from West Africa to the Americas and Caribbean",
+        "The outbound maritime voyage carrying British manufactured textiles, muskets, and brassware from Liverpool down to coastal West Africa",
+        "The return journey carrying raw commodities like slave-grown cane sugar, tobacco, and sea-island cotton from Caribbean ports back to Britain",
+        "The overland caravan route transporting silk, porcelain, and spices from China across Central Asian deserts to Mediterranean ports"
+      ],
+      "answer": "The horrific sea voyage across the Atlantic Ocean taking enslaved Africans from West Africa to the Americas and Caribbean",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "The Middle Passage was the second leg of the Triangular Trade, transporting enslaved Africans across the Atlantic in inhumane conditions.",
+      "explanation": "Millions of Africans were forcibly transported on the Middle Passage to work on plantations in the Americas and Caribbean."
+    },
+    {
+      "id": "hist-emp-q2",
+      "topic_id": "hist-british-empire",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "What happened to the governance of India after the 1857 Indian Rebellion (Sepoy Mutiny)?",
+      "options": [
+        "Rule was transferred from the East India Company directly to the British Crown (beginning the British Raj in 1858)",
+        "The Mughal Emperor was restored to absolute administrative and executive sovereignty over the entire Indian subcontinent in 1858",
+        "The French East India Company seized control of all naval dockyards and inland tax collection districts across Bengal and Madras",
+        "A joint Anglo-French protectorate was declared, dividing northern princely states into separate trading zones until the First World War"
+      ],
+      "answer": "Rule was transferred from the East India Company directly to the British Crown (beginning the British Raj in 1858)",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "After the 1857 Rebellion, the British government dissolved the East India Company's rule and established direct Crown rule (the British Raj) in 1858.",
+      "explanation": "The Government of India Act 1858 ended East India Company rule and placed India under Queen Victoria's direct rule."
+    },
+    {
+      "id": "hist-emp-q3",
+      "topic_id": "hist-british-empire",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "Name the formerly enslaved African writer and abolitionist living in Britain whose 1789 autobiography ('The Interesting Narrative...') helped persuade the British public to abolish the slave trade.",
+      "options": [],
+      "answer": "Olaudah Equiano",
+      "accepted_answers": ["olaudah equiano", "equiano"],
+      "required_keywords": ["equiano"],
+      "key_point": "Olaudah Equiano was a prominent Black abolitionist in Britain whose 1789 autobiography gave first-hand testimony of the horrors of enslavement.",
+      "explanation": "Equiano toured Britain promoting his book and campaigning alongside the Sons of Africa for the abolition of the slave trade."
+    }
+  ]
+}

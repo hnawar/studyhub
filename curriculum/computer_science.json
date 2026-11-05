@@ -1,0 +1,960 @@
+{
+  "subject": {
+    "id": "computer_science",
+    "name": "Computer Science",
+    "icon": "💻",
+    "color": "#0284c7",
+    "description": "Coombe Girls' Year 8 Computer Science: Inside a Computer, Input & Output Devices, Vibe Coding & UX Prototyping, Data Representation & Logic Gates, Introduction to Python, Artificial Intelligence & Machine Learning, and Media Vector Graphics",
+    "display_order": 8
+  },
+  "topics": [
+    {
+      "id": "cs-inside-a-computer",
+      "name": "Autumn 1: Inside a Computer (CPU, RAM/ROM & Secondary Storage)",
+      "summary": "The CPU (ALU, Control Unit, Registers, Clock Speed & Cores) and Fetch-Decode-Execute cycle, RAM vs ROM, and Magnetic, Optical, and Solid-State secondary storage.",
+      "key_points": [
+        "A computer system takes Input → Processes it in the CPU → produces Output and stores data in Memory/Secondary Storage.",
+        "The CPU (Central Processing Unit) is the 'brain' of the computer and processes instructions continuously using the Fetch-Decode-Execute (FDE) cycle.",
+        "Inside the CPU: the Control Unit (CU) decodes instructions and coordinates data flow; the Arithmetic Logic Unit (ALU) performs maths calculations (+, -) and logical comparisons (<, >, ==); Registers are tiny super-fast memory locations inside the CPU.",
+        "CPU Performance depends on Clock Speed (measured in GHz — 1 GHz = 1 billion FDE cycles per second) and Number of Cores (each core can process instructions independently, e.g. Quad-Core = 4 cores).",
+        "Primary Memory — RAM vs ROM: RAM (Random Access Memory) is VOLATILE (loses data when power is turned off) and read/write, storing currently running programs/data; ROM (Read-Only Memory) is NON-VOLATILE and read-only, storing permanent start-up instructions (BIOS/bootstrap).",
+        "Secondary Storage is non-volatile long-term storage and comes in 3 types: Magnetic (Hard Disk Drive / HDD — spinning platters, very high capacity, lowest cost per GB, moving parts), Optical (CD/DVD/Blu-ray — uses lasers to read microscopic pits and lands), and Solid-State (SSD / USB flash drive / SD card — very fast, no moving parts, silent, durable/shock-resistant, higher cost per GB)."
+      ],
+      "reference_table": [
+        { "term": "Fetch-Decode-Execute (FDE)", "detail": "Fetch instruction from RAM → Decode in Control Unit (CU) → Execute in ALU" },
+        { "term": "CPU Performance Factors", "detail": "Clock Speed (GHz = billions of cycles/sec) & Number of Cores (Dual = 2, Quad = 4)" },
+        { "term": "RAM vs ROM", "detail": "RAM = Volatile, read/write (running programs) | ROM = Non-volatile, read-only (boot-up BIOS)" },
+        { "term": "Solid-State Storage (SSD)", "detail": "Uses flash memory/transistors; no moving parts, fast, portable, shock-resistant" },
+        { "term": "Magnetic vs Optical Storage", "detail": "Magnetic = spinning platters (HDD, cheap per GB) | Optical = laser pits/lands (CD/DVD/Blu-ray)" }
+      ],
+      "exam_tip": "Gigi's Tip: Examiners love the word VOLATILE! Remember: RAM is volatile (data vanishes when power is switched off), whereas ROM and Secondary Storage are non-volatile.",
+      "display_order": 1
+    },
+    {
+      "id": "cs-input-output-devices",
+      "name": "Autumn 1: Input and Output Devices, Sensors & Actuators",
+      "summary": "Manual and automatic input devices, sensors, output devices, actuators, dual input/output devices (touchscreens), accessibility adaptations, and choosing the right peripheral for automated systems.",
+      "key_points": [
+        "An INPUT device captures raw data or physical signals from the external world and converts them into digital electrical signals for the CPU to process (e.g. keyboard, mouse, microphone, webcam, barcode scanner, RFID reader, biometric fingerprint/facial scanner, and touchscreens).",
+        "Manual vs Automatic Input: Manual input requires human intervention to enter data (e.g. typing on a keyboard, clicking a mouse, tapping a touchscreen). Automatic input captures data directly from the environment without human effort (e.g. barcode/QR code scanners at supermarket checkouts, RFID tags on school security gates, OMR for multiple-choice exam sheets, and sensors).",
+        "SENSORS are automatic input hardware that measure physical analogue properties from their surroundings and convert them to digital data: Temperature (thermostats/greenhouses), Light (street lights), Moisture (irrigation), Pressure (burglar alarm floor pads), Sound (acoustic monitors), and Infrared/PIR (automatic sliding doors & motion detectors).",
+        "An OUTPUT device presents processed information from the CPU in a form humans (or physical mechanisms) can understand: Visual outputs (monitors, LCD/OLED screens, projectors, LEDs), Audio outputs (speakers, headphones), Physical printouts (inkjet, laser, and 3D printers), and ACTUATORS.",
+        "ACTUATORS are mechanical output devices that produce physical movement controlled by a computer system (e.g. electric motors opening automatic greenhouse windows, solenoids turning water sprinkler valves, robotic arms in car assembly, or vibrating motors inside a game controller/phone). DUAL DEVICES: Some hardware acts as BOTH input and output (e.g. an interactive smartphone touchscreen receives finger taps [input] while displaying visuals [output]; a VR headset displays graphics [output] while tracking head motion [input])."
+      ],
+      "reference_table": [
+        { "term": "Input Devices (Manual)", "detail": "Keyboard, mouse, microphone, digital camera, graphics tablet (human enters data)" },
+        { "term": "Input Devices (Automatic)", "detail": "Barcode/QR scanner, RFID reader, biometric fingerprint/face scanner, OMR/OCR" },
+        { "term": "Sensors (Analogue → Digital)", "detail": "Temperature, light (LDR), moisture, infrared (PIR motion), pressure, ultrasonic" },
+        { "term": "Output Devices (Display/Sound)", "detail": "Monitors (LCD/OLED), laser/inkjet/3D printers, speakers, headphones, projectors" },
+        { "term": "Actuators (Physical Motion)", "detail": "Motors, solenoids & valves that create physical movement from computer signals" },
+        { "term": "Dual Input/Output Devices", "detail": "Touchscreen (detects touch input + displays output), VR headset with motion tracking" }
+      ],
+      "exam_tip": "Gigi's Tip: To tell if a device is Input or Output, follow the DATA FLOW! If data travels INTO the computer (like sound entering a microphone or heat entering a sensor), it is INPUT. If information flows OUT from the computer into the real world (like a screen displaying pixels or a motor opening a door), it is OUTPUT!",
+      "display_order": 2
+    },
+    {
+      "id": "cs-vibe-coding-ux",
+      "name": "Autumn 2: Vibe Coding, UX & Web Prototyping",
+      "summary": "What is vibe coding, writing effective design briefs and prompts, wireframing prototypes, improving User Experience (UX) & accessibility, HTML/CSS structure, and testing/debugging.",
+      "key_points": [
+        "Vibe Coding is an iterative software development approach where a developer directs an AI coding assistant using clear natural-language prompts, design briefs, and rapid testing to build and refine working prototypes.",
+        "A Design Brief defines the target audience, purpose, key functional requirements, and measurable success criteria BEFORE building.",
+        "A Wireframe is a simple skeletal layout plan (showing where navigation, text, and buttons go), whereas a Prototype is an early working model built with HTML (structure), CSS (styling), and JavaScript (interactivity) to test with users.",
+        "UI (User Interface) is how a product looks visually (colours, typography, button styles); UX (User Experience) is how easy, accessible, intuitive, and enjoyable the product is to use (including high colour contrast, clear navigation, and alt-text for screen readers).",
+        "Debugging & Error Types: A Syntax Error breaks the grammar rules of the coding language (stopping code from running); a Logic Error runs without crashing but produces the wrong output/behaviour.",
+        "Test Data Categories: Normal data (typical sensible inputs, e.g. 55), Boundary/Extreme data (at the exact limits of allowed values, e.g. 0 or 100), and Erroneous/Invalid data (inputs that should be rejected, e.g. -10 or 'abc')."
+      ],
+      "reference_table": [
+        { "term": "Vibe Coding", "detail": "Prompt-driven, iterative prototyping where the human directs design, UX & testing" },
+        { "term": "UI vs UX", "detail": "UI = visual look & layout | UX = usability, accessibility & user journey" },
+        { "term": "Wireframe vs Prototype", "detail": "Wireframe = skeletal layout blueprint | Prototype = early working interactive model" },
+        { "term": "Syntax Error vs Logic Error", "detail": "Syntax = breaks language grammar rules | Logic = runs without crashing but gives wrong result" },
+        { "term": "Normal / Boundary / Erroneous", "detail": "Normal = typical input | Boundary = edge limits (0, 100) | Erroneous = invalid input (-5, text)" }
+      ],
+      "exam_tip": "Gigi's Tip: In Vibe Coding, the human developer is still the architect! Always test your prototype against the original Design Brief using Normal, Boundary, and Erroneous data, and check accessibility (like colour contrast and clear navigation).",
+      "display_order": 3
+    },
+    {
+      "id": "cs-data-rep-logic-gates",
+      "name": "Spring 1: Data Representation, Binary Images & Logic Gates",
+      "summary": "Binary and denary conversions, storage units, binary addition, bitmap images (pixels, resolution, colour depth), and AND/OR/NOT logic gates.",
+      "key_points": [
+        "Computers use Binary (base-2: 0 and 1) because CPUs are made of millions of microscopic transistors (switches) that can only be OFF (0) or ON (1).",
+        "8-bit Binary Place Values (right to left): 128 | 64 | 32 | 16 | 8 | 4 | 2 | 1. Maximum value in 8 bits (11111111) = 255.",
+        "Storage Units (smallest to largest): Bit (b) → Nibble (4 bits) → Byte (8 bits) → Kilobyte (KB, 1,000 B) → Megabyte (MB) → Gigabyte (GB) → Terabyte (TB) → Petabyte (PB).",
+        "Binary Addition Rules: 0+0 = 0; 1+0 = 1; 1+1 = 10 (write 0, carry 1); 1+1+1 = 11 (write 1, carry 1). If an 8-bit addition produces a 9th carry bit, an OVERFLOW ERROR occurs.",
+        "Bitmap Images: Made of a grid of pixels. Colour depth = number of bits per pixel (1-bit = 2^1 = 2 colours; 2-bit = 2^2 = 4 colours; 8-bit = 2^8 = 256 colours).",
+        "Logic Gates: AND outputs 1 ONLY if BOTH inputs are 1; OR outputs 1 if AT LEAST ONE input is 1; NOT inverts the input (0 → 1, 1 → 0)."
+      ],
+      "reference_table": [
+        { "term": "8-Bit Place Values", "detail": "128 | 64 | 32 | 16 | 8 | 4 | 2 | 1" },
+        { "term": "Storage Units", "detail": "1 Nibble = 4 bits | 1 Byte = 8 bits | KB → MB → GB → TB" },
+        { "term": "Colour Depth (n bits)", "detail": "Maximum colours = 2^n (e.g. 3 bits per pixel = 2^3 = 8 colours)" },
+        { "term": "AND / OR / NOT Gates", "detail": "AND: both 1 → 1 | OR: either 1 → 1 | NOT: flips 0↔1" }
+      ],
+      "exam_tip": "Gigi's Tip: Quick check for binary conversions: if a binary number ends in 1 (the 1s column), the denary number MUST be odd; if it ends in 0, the denary number MUST be even!",
+      "display_order": 4
+    },
+    {
+      "id": "cs-intro-python",
+      "name": "Spring 2: Introduction to Python & Flowcharts",
+      "summary": "Computational thinking (decomposition, abstraction, algorithms), flowchart symbols, Python variables, data types, selection (if/elif/else), and iteration (for/while).",
+      "key_points": [
+        "Computational Thinking: Decomposition (breaking a complex problem into smaller manageable parts), Abstraction (removing unnecessary detail to focus on what matters), Algorithmic Thinking (step-by-step instructions).",
+        "Flowchart Symbols: Oval/Terminator = Start/Stop; Parallelogram = Input/Output; Rectangle = Process/Calculation; Diamond = Decision (Yes/No selection).",
+        "Python Data Types: int (whole number, e.g. 12), float (decimal number, e.g. 3.14), str (text in quotes, e.g. 'Malak'), bool (True or False). Note: input() always returns a string unless cast with int() or float()!",
+        "Selection uses if, elif, and else with comparison operators: == (equal to), != (not equal to), <, >, <=, >=.",
+        "Iteration (loops): a FOR loop is count-controlled (repeats a set number of times, e.g. for i in range(5):); a WHILE loop is condition-controlled (repeats while a condition is True)."
+      ],
+      "reference_table": [
+        { "term": "Flowchart Shapes", "detail": "Oval = Start/End | Parallelogram = Input/Output | Rectangle = Process | Diamond = Decision" },
+        { "term": "Python Data Types", "detail": "int (whole), float (decimal), str (text string), bool (True/False)" },
+        { "term": "= vs == in Python", "detail": "= assigns a value to a variable (x = 5) | == compares two values (if x == 5:)" },
+        { "term": "for loop vs while loop", "detail": "for = count-controlled | while = condition-controlled" }
+      ],
+      "exam_tip": "Gigi's Tip: Never mix up '=' and '==' in Python! A single '=' puts a value into a variable (score = 10), while a double '==' checks if two things are equal inside an if statement (if score == 10:).",
+      "display_order": 5
+    },
+    {
+      "id": "cs-ai-machine-learning",
+      "name": "Summer 1: Artificial Intelligence & Machine Learning",
+      "summary": "What is AI vs traditional programming, how Machine Learning learns from training data, image recognition, sentiment analysis, the Turing Test, and AI ethics.",
+      "key_points": [
+        "Traditional programming follows fixed rules written by a human programmer; Machine Learning (ML) is a branch of AI where computers learn patterns from large amounts of TRAINING DATA to make predictions or decisions without being explicitly programmed for every rule.",
+        "Image Recognition & Sentiment Analysis ('Rate my Review'): ML models classify images (by learning pixel features from thousands of labelled examples) or classify text reviews as positive, neutral, or negative.",
+        "The Turing Test (proposed by Alan Turing in 1950) tests whether a machine can exhibit intelligent behaviour indistinguishable from a human during a text conversation.",
+        "AI Ethics & Bias: If an AI's training data is biased, incomplete, or unrepresentative, the AI will produce biased/unfair results ('algorithmic bias'). Other ethical concerns include privacy, misinformation/deepfakes, and copyright."
+      ],
+      "reference_table": [
+        { "term": "Machine Learning (ML)", "detail": "Algorithms that learn patterns from training data to make predictions on new data" },
+        { "term": "Training Data vs Test Data", "detail": "Training data teaches the model; Test data checks how accurate the model is on unseen examples" },
+        { "term": "Algorithmic Bias", "detail": "Unfair AI outcomes caused by biased or unrepresentative training data" },
+        { "term": "The Turing Test (1950)", "detail": "Alan Turing's test of whether a human judge can tell a chatbot apart from a real person" }
+      ],
+      "exam_tip": "Gigi's Tip: When answering AI Ethics questions, remember the golden rule: 'Garbage in, garbage out' — if the training data is biased or lacks diversity, the AI's predictions will be biased too!",
+      "display_order": 6
+    },
+    {
+      "id": "cs-media-vector-graphics",
+      "name": "Summer 2: Media Vector Graphics",
+      "summary": "Vector graphics vs bitmap images, shapes, paths, nodes, fill and stroke, grouping, layering (z-order), and scalability.",
+      "key_points": [
+        "Vector Graphics are stored as mathematical formulas and coordinates describing shapes, lines, paths, nodes, fill colours, and stroke (outline) widths — NOT a grid of pixels.",
+        "Because vector graphics are recalculated mathematically when resized, they can be scaled up to any size WITHOUT losing quality or becoming pixelated (ideal for logos, icons, cartoons, and fonts).",
+        "Bitmap (raster) images are made of individual pixels and become blurry/pixelated when enlarged, with much larger file sizes for simple graphics, but are best for complex photographs.",
+        "Vector editing tools: Nodes/control handles (adjust the curve of a path), Grouping (combining multiple shapes so they move/resize together), Z-order / Layering (Bring to Front / Send to Back), and Boolean path operations (Union, Difference, Intersection)."
+      ],
+      "reference_table": [
+        { "term": "Vector Graphics (e.g. .svg)", "detail": "Stored as mathematical shapes, paths & coordinates; scales infinitely without pixelation" },
+        { "term": "Bitmap Graphics (e.g. .png, .jpg)", "detail": "Stored as a grid of coloured pixels; pixelates when enlarged; best for photographs" },
+        { "term": "Fill vs Stroke", "detail": "Fill = inside colour of a shape | Stroke = outline colour and thickness" },
+        { "term": "Paths, Nodes & Grouping", "detail": "Nodes anchor lines/curves on a path; Grouping locks multiple objects into one unit" }
+      ],
+      "exam_tip": "Gigi's Tip: Gigi the Giraffe right here in your Revision Hub is drawn as an SVG Vector Graphic — that's why she stays super crisp no matter how much you zoom in!",
+      "display_order": 7
+    }
+  ],
+  "questions": [
+    {
+      "id": "cs-ic-q1",
+      "topic_id": "cs-inside-a-computer",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "What is the key difference between RAM (Random Access Memory) and ROM (Read-Only Memory)?",
+      "options": [
+        "RAM is volatile (loses its contents when power is turned off) and read/write; ROM is non-volatile and stores permanent start-up instructions",
+        "ROM is volatile temporary memory for running applications; RAM is non-volatile permanent storage holding operating system installation files",
+        "RAM is an optical storage medium that requires lasers to read sectors; ROM is magnetic storage consisting of spinning metallic platters",
+        "RAM is permanently built into the CPU's Arithmetic Logic Unit; ROM is external secondary storage connected through an external USB port"
+      ],
+      "answer": "RAM is volatile (loses its contents when power is turned off) and read/write; ROM is non-volatile and stores permanent start-up instructions",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "RAM is volatile primary memory for running programs; ROM is non-volatile read-only memory storing the boot-up BIOS.",
+      "explanation": "When you switch off a computer, everything in RAM is wiped (volatile), whereas ROM keeps the start-up instructions permanently."
+    },
+    {
+      "id": "cs-ic-q2",
+      "topic_id": "cs-inside-a-computer",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Why is a Solid-State Drive (SSD) preferred over a Magnetic Hard Disk Drive (HDD) inside portable laptops and tablets?",
+      "options": [
+        "SSDs have no moving parts, making them faster, silent, and resistant to damage if dropped",
+        "SSDs use spinning metal platters and read/write heads that draw significantly less battery power",
+        "SSDs store data permanently on reflective optical tracks that cannot be scratched or damaged",
+        "SSDs are completely volatile and wipe all temporary cached files automatically when shutting down"
+      ],
+      "answer": "SSDs have no moving parts, making them faster, silent, and resistant to damage if dropped",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Solid-State Storage uses flash memory with no moving parts, so it is fast, durable, and energy-efficient.",
+      "explanation": "Magnetic HDDs have spinning platters that can be scratched if knocked, whereas SSDs have no moving mechanical parts."
+    },
+    {
+      "id": "cs-ic-q3",
+      "topic_id": "cs-inside-a-computer",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "What do the three stages of the CPU's 'F-D-E' cycle stand for?",
+      "options": [],
+      "answer": "Fetch, Decode, Execute",
+      "accepted_answers": [
+        "fetch, decode, execute",
+        "fetch decode execute",
+        "fetch-decode-execute"
+      ],
+      "required_keywords": ["fetch", "decode", "execute"],
+      "key_point": "The CPU processes instructions using the Fetch-Decode-Execute (FDE) cycle.",
+      "explanation": "The CPU fetches the instruction from RAM, decodes what it means, and executes it."
+    },
+    {
+      "id": "cs-ic-q4",
+      "topic_id": "cs-inside-a-computer",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "Which of the following pairs contains ONLY Input devices (devices that send data into a computer system)?",
+      "options": [
+        "Microphone and barcode scanner",
+        "Computer monitor and laser printer",
+        "External speakers and headphones",
+        "Overhead digital projector and screen"
+      ],
+      "answer": "Microphone and barcode scanner",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Input devices (e.g. keyboard, mouse, microphone, barcode scanner, sensors) send data into the computer; Output devices (e.g. monitor, printer, speakers, projector) send information out.",
+      "explanation": "A microphone captures sound into the computer and a barcode scanner reads product codes into the computer, whereas monitors, printers, speakers, and projectors are output devices."
+    },
+    {
+      "id": "cs-ic-q5",
+      "topic_id": "cs-inside-a-computer",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Which internal component of the CPU carries out all mathematical calculations (such as addition and subtraction) and logical comparisons (such as <, >, ==)?",
+      "options": [
+        "Arithmetic Logic Unit (ALU)",
+        "Control Unit (CU) instruction decoder",
+        "Solid-State Flash Memory Controller",
+        "Bootstrap Read-Only Memory (ROM)"
+      ],
+      "answer": "Arithmetic Logic Unit (ALU)",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Inside the CPU, the Arithmetic Logic Unit (ALU) performs arithmetic calculations (+, -) and logical comparisons (<, >, ==), while the Control Unit (CU) decodes instructions.",
+      "explanation": "During the Execute stage of the FDE cycle, the ALU handles all maths and logic operations."
+    },
+    {
+      "id": "cs-ic-q6",
+      "topic_id": "cs-inside-a-computer",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "What single key word describes memory (such as RAM) that loses all of its stored data as soon as the electrical power is switched off?",
+      "options": [],
+      "answer": "Volatile",
+      "accepted_answers": [
+        "volatile",
+        "volatile memory",
+        "volatility"
+      ],
+      "required_keywords": ["volatile"],
+      "key_point": "RAM is volatile memory (loses data when power is turned off); ROM and secondary storage are non-volatile (keep data without power).",
+      "explanation": "Volatile memory requires continuous electrical power to hold data, which is why unsaved work in RAM disappears during a power cut."
+    },
+    {
+      "id": "cs-ic-q7",
+      "topic_id": "cs-inside-a-computer",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "A desktop computer has a Quad-Core 3.5 GHz CPU. What does the clock speed '3.5 GHz' (Gigahertz) mean?",
+      "options": [
+        "Each CPU core can carry out 3.5 billion Fetch-Decode-Execute cycles per second",
+        "The computer motherboard contains 3.5 Gigabytes of high-speed primary RAM cache",
+        "The CPU instruction pipeline takes 3.5 milliseconds to decode a single machine command",
+        "The CPU internal cooling fan spins at a rotational speed of 3,500 revolutions per second"
+      ],
+      "answer": "Each CPU core can carry out 3.5 billion Fetch-Decode-Execute cycles per second",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "CPU clock speed is measured in Gigahertz (GHz), where 1 GHz equals 1 billion Fetch-Decode-Execute cycles per second.",
+      "explanation": "A higher clock speed (3.5 GHz = 3.5 billion cycles per second) and multiple cores (Quad-Core = 4 cores) allow the CPU to process more instructions per second."
+    },
+    {
+      "id": "cs-ic-q8",
+      "topic_id": "cs-inside-a-computer",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "Which category of secondary storage (magnetic, optical, or solid-state) uses a laser beam to read and write microscopic pits and lands on a spinning disc such as a CD, DVD, or Blu-ray?",
+      "options": [],
+      "answer": "Optical storage",
+      "accepted_answers": [
+        "optical storage",
+        "optical",
+        "optical media",
+        "optical disc"
+      ],
+      "required_keywords": ["optical"],
+      "key_point": "Optical storage (CD, DVD, Blu-ray) uses a laser beam to read light reflections off microscopic pits and lands on a disc.",
+      "explanation": "The word 'optical' relates to light (lasers), distinguishing CD/DVD/Blu-ray media from magnetic HDDs and solid-state SSDs."
+    },
+    {
+      "id": "cs-ic-q9",
+      "topic_id": "cs-inside-a-computer",
+      "type": "mcq",
+      "difficulty": "challenge",
+      "prompt": "A school media department wants to archive 10 Terabytes (TB) of large video files on a stationary desktop server at the lowest possible cost per gigabyte. Which secondary storage device is most suitable?",
+      "options": [
+        "Magnetic Hard Disk Drive (HDD) — offers very high capacity at the lowest cost per GB",
+        "Solid-State Flash Drive (SSD) — fastest data transfer rates but significantly higher cost per GB",
+        "Stack of 15,000 standard Optical CD-ROMs — durable archival life but impractically low storage capacity",
+        "Dynamic Random Access Memory (RAM) chips — ultra-fast access speed but volatile when powered down"
+      ],
+      "answer": "Magnetic Hard Disk Drive (HDD) — offers very high capacity at the lowest cost per GB",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Magnetic Hard Disk Drives (HDDs) provide very large storage capacities (multi-TB) at the lowest cost per gigabyte, ideal for stationary servers and backups.",
+      "explanation": "Since the desktop server does not move around, a high-capacity magnetic HDD is much more cost-effective per gigabyte than an SSD or thousands of CDs."
+    },
+    {
+      "id": "cs-ic-q10",
+      "topic_id": "cs-inside-a-computer",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "Which non-volatile primary memory chip stores the permanent 'bootstrap' / BIOS instructions needed to start up the computer when it is first switched on? (Write the 3-letter acronym).",
+      "options": [],
+      "answer": "ROM",
+      "accepted_answers": [
+        "rom",
+        "read-only memory",
+        "read only memory"
+      ],
+      "required_keywords": [],
+      "key_point": "ROM (Read-Only Memory) is non-volatile primary memory that permanently stores the BIOS / bootstrap start-up instructions.",
+      "explanation": "When you press the power button, the CPU reads the bootstrap instructions from ROM to check hardware and load the operating system into RAM."
+    },
+    {
+      "id": "cs-ic-q11",
+      "topic_id": "cs-inside-a-computer",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Inside the CPU, what is the specific role of 'Registers' compared to primary RAM memory?",
+      "options": [
+        "Registers are tiny, ultra-fast temporary storage locations located inside the CPU itself that hold single data values or instructions currently being processed",
+        "Registers are large optical discs built into the motherboard chassis that permanently archive user files and operating system backups without consuming power",
+        "Registers are magnetic secondary storage drives that store multi-gigabyte video files when the internal solid-state drive runs out of physical sector room",
+        "Registers are peripheral output mechanisms that convert mathematical calculations into mechanical movements using high-voltage electromagnetic actuators"
+      ],
+      "answer": "Registers are tiny, ultra-fast temporary storage locations located inside the CPU itself that hold single data values or instructions currently being processed",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Registers are tiny, super-fast memory locations inside the CPU (e.g. Accumulator, Program Counter) holding immediate data needed during the FDE cycle.",
+      "explanation": "While RAM is fast, it is outside the CPU. Registers are built directly into the processor core for instantaneous nanosecond access."
+    },
+    {
+      "id": "cs-ic-q12",
+      "topic_id": "cs-inside-a-computer",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "Which internal component of the CPU coordinates and controls all CPU activities, manages the Fetch-Decode-Execute cycle, and directs data flow between memory and the ALU? (Accepts 2-word name or 2-letter acronym).",
+      "options": [],
+      "answer": "Control Unit",
+      "accepted_answers": [
+        "control unit",
+        "cu",
+        "the control unit"
+      ],
+      "required_keywords": ["control", "cu"],
+      "key_point": "The Control Unit (CU) coordinates the CPU's operations, decodes instructions, and controls the flow of data across the computer.",
+      "explanation": "The CU directs the timing signals and fetches instructions from RAM, while the ALU performs the arithmetic/logical calculations."
+    },
+    {
+      "id": "cs-ic-q13",
+      "topic_id": "cs-inside-a-computer",
+      "type": "mcq",
+      "difficulty": "challenge",
+      "prompt": "Why do embedded computer systems (such as those inside a domestic washing machine, microwave oven, or car braking system) store their software on ROM rather than on a hard disk drive (HDD)?",
+      "options": [
+        "ROM is non-volatile, cannot be accidentally overwritten, boots up instantly upon powering on, and has no fragile mechanical moving parts that could break",
+        "ROM is volatile temporary memory that wipes its software continuously every hour, allowing the domestic appliance to recalibrate its internal wireless router",
+        "ROM uses spinning reflective optical platters that provide limitless multi-terabyte storage capacity for streaming high-definition video onto door displays",
+        "ROM requires constant mains electrical power to retain its firmware instructions, ensuring the appliance shuts down safely during sudden emergency power cuts"
+      ],
+      "answer": "ROM is non-volatile, cannot be accidentally overwritten, boots up instantly upon powering on, and has no fragile mechanical moving parts that could break",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Embedded systems require reliable, non-volatile, instant-start software stored permanently in ROM (firmware) that cannot be corrupted or damaged by vibration.",
+      "explanation": "A washing machine doesn't need to install new games or apps; its dedicated program must run reliably every time it is switched on, so permanent ROM is ideal."
+    },
+    {
+      "id": "cs-ic-q14",
+      "topic_id": "cs-inside-a-computer",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "What small, extremely fast type of memory is situated directly on or very close to the CPU chip, storing frequently used instructions to prevent the CPU having to wait for slower main RAM?",
+      "options": [],
+      "answer": "Cache memory",
+      "accepted_answers": [
+        "cache",
+        "cache memory",
+        "cpu cache",
+        "the cache"
+      ],
+      "required_keywords": ["cache"],
+      "key_point": "Cache memory is ultra-fast SRAM situated between the CPU and RAM that stores frequently used instructions and data to speed up processing.",
+      "explanation": "Because RAM is slower to access than the CPU, cache memory dramatically speeds up processing by keeping the next anticipated instructions right next to the processor core."
+    },
+    {
+      "id": "cs-io-q1",
+      "topic_id": "cs-input-output-devices",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "Which of the following computer hardware devices is classified as an OUTPUT device rather than an input device?",
+      "options": [
+        "An interactive digital multimedia projector that displays video onto a classroom wall",
+        "An optical flatbed document scanner that converts printed text into digital image files",
+        "An ergonomic mechanical keyboard designed to enter alphanumeric text and data into a PC",
+        "A handheld optical barcode scanner used to register inventory product codes at checkout"
+      ],
+      "answer": "An interactive digital multimedia projector that displays video onto a classroom wall",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Output devices (monitors, printers, speakers, projectors) send processed information OUT to users, whereas input devices (keyboards, scanners) send data IN.",
+      "explanation": "A projector outputs images and video from the computer onto a screen or wall. Scanners and keyboards are input devices that send data into the system."
+    },
+    {
+      "id": "cs-io-q2",
+      "topic_id": "cs-input-output-devices",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "What single word describes hardware components (such as a smartphone screen or interactive ATM display) that can BOTH receive user inputs and display visual outputs?",
+      "options": [],
+      "answer": "Touchscreen",
+      "accepted_answers": [
+        "touchscreen",
+        "touch screen",
+        "touch-screen",
+        "interactive touchscreen",
+        "touch display"
+      ],
+      "required_keywords": ["touch"],
+      "key_point": "A touchscreen acts as a dual device: its touch-sensitive digitizer layer acts as an INPUT device, while its underlying display panel acts as an OUTPUT device.",
+      "explanation": "Touching an icon sends an input coordinate to the CPU, and the screen displays the updated graphic output."
+    },
+    {
+      "id": "cs-io-q3",
+      "topic_id": "cs-input-output-devices",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "In an automated computerized greenhouse, what is the key difference between a temperature SENSOR and an electric window ACTUATOR?",
+      "options": [
+        "The sensor is an input device measuring ambient heat; the actuator is an output mechanism opening windows",
+        "The sensor is an output display showing degrees Celsius; the actuator is an input switch recording sunlight",
+        "The sensor executes automated code decisions; the actuator converts digital data into volatile primary RAM",
+        "The sensor powers the external motherboard; the actuator detects physical moisture levels in the soil beds"
+      ],
+      "answer": "The sensor is an input device measuring ambient heat; the actuator is an output mechanism opening windows",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Sensors are INPUT devices that measure physical environmental conditions; Actuators are OUTPUT devices that produce physical movement.",
+      "explanation": "The sensor inputs analogue temperature data (converted to digital), and when it gets too hot, the CPU signals the actuator (output motor) to physically open the window."
+    },
+    {
+      "id": "cs-io-q4",
+      "topic_id": "cs-input-output-devices",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "What is the general technical term for an output device that converts computer signals into physical mechanical movement (such as an electric motor opening automated gates or a robotic arm in a car factory)?",
+      "options": [],
+      "answer": "Actuator",
+      "accepted_answers": [
+        "actuator",
+        "an actuator",
+        "actuators",
+        "motor actuator",
+        "mechanical actuator"
+      ],
+      "required_keywords": ["actuator"],
+      "key_point": "An actuator is a mechanical output device that converts electrical signals from a computer into physical movement (e.g. motors, valves, pistons).",
+      "explanation": "Actuators allow computers to control real-world physical machines, robotics, smart heating valves, and automated doors."
+    },
+    {
+      "id": "cs-io-q5",
+      "topic_id": "cs-input-output-devices",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Why do modern library book systems and school student identity cards often use RFID (Radio Frequency Identification) rather than traditional optical barcodes?",
+      "options": [
+        "RFID tags can be read wirelessly from several metres away without direct line of sight, and multiple items can be scanned simultaneously",
+        "RFID tags store full operating systems on magnetic platters, enabling pupils to execute coding applications directly through turnstiles",
+        "RFID chips use high-intensity laser diodes to etch permanent alphanumeric identification codes into optical memory disc sectors",
+        "RFID readers function as mechanical output actuators that automatically unlock doors without requiring any CPU digital validation"
+      ],
+      "answer": "RFID tags can be read wirelessly from several metres away without direct line of sight, and multiple items can be scanned simultaneously",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "RFID uses radio waves to automatically identify objects without needing optical line of sight, allowing fast scanning of batches of books or student cards.",
+      "explanation": "Barcodes require a clear direct line of sight for an optical laser scanner to read each code one by one, whereas RFID can read multiple radio tags at once from a distance."
+    },
+    {
+      "id": "cs-io-q6",
+      "topic_id": "cs-input-output-devices",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "Which type of sensor detects body heat and movement to trigger automatic supermarket sliding doors or home security burglar alarms? (Accepts 3-letter acronym or full 2-word name).",
+      "options": [],
+      "answer": "PIR sensor",
+      "accepted_answers": [
+        "pir",
+        "pir sensor",
+        "passive infrared",
+        "passive infrared sensor",
+        "infrared",
+        "infrared sensor",
+        "ir",
+        "ir sensor"
+      ],
+      "required_keywords": ["infra", "pir"],
+      "key_point": "Passive Infrared (PIR) sensors detect changes in infrared thermal radiation emitted by warm moving bodies.",
+      "explanation": "When a person walks near the door or within an alarm's field of view, the change in infrared heat triggers an input signal to the computer controller."
+    },
+    {
+      "id": "cs-io-q7",
+      "topic_id": "cs-input-output-devices",
+      "type": "mcq",
+      "difficulty": "challenge",
+      "prompt": "A student with severe motor mobility impairment cannot use a traditional keyboard or mouse. Which combination of specialised assistive input technologies would best enable them to control a computer and write text independently?",
+      "options": [
+        "Eye-tracking cameras calibrated to follow gaze direction combined with an on-screen virtual keyboard and puff-and-suck sip switches",
+        "Standard optical high-DPI gaming mice connected in parallel with high-speed colour laser printers and external stereophonic surround speakers",
+        "Wireless biometric fingerprint scanners paired with high-capacity external solid-state storage drives and dual-channel graphics tablets",
+        "Revolving mechanical hard disk drive controllers combined with high-resolution overhead video projection units and digital thermal sensors"
+      ],
+      "answer": "Eye-tracking cameras calibrated to follow gaze direction combined with an on-screen virtual keyboard and puff-and-suck sip switches",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Assistive technology includes eye-tracking hardware, sip-and-puff pneumatic switches, voice recognition, and foot mice to provide accessibility for users with physical disabilities.",
+      "explanation": "Eye-tracking tracks eye pupils to position the mouse pointer, while sip-and-puff switches or dwell timers allow clicking without requiring hand or arm movement."
+    },
+    {
+      "id": "cs-io-q8",
+      "topic_id": "cs-input-output-devices",
+      "type": "non_mcq",
+      "difficulty": "challenge",
+      "prompt": "Which type of modern printer is an output device that builds physical three-dimensional objects layer by layer from digital computer-aided design (CAD) models, typically using melted plastic filament or resin?",
+      "options": [],
+      "answer": "3D printer",
+      "accepted_answers": [
+        "3d printer",
+        "3d printing",
+        "three-dimensional printer",
+        "3-d printer",
+        "additive manufacturing"
+      ],
+      "required_keywords": ["3d", "three"],
+      "key_point": "A 3D printer is an output device that converts 3D digital model files into physical objects by extruding layers of plastic, resin, or metal.",
+      "explanation": "Unlike 2D inkjet/laser printers that put ink on paper, 3D printers create tangible physical models, parts, and medical prosthetics."
+    },
+    {
+      "id": "cs-vc-q1",
+      "topic_id": "cs-vibe-coding-ux",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "When designing and prototyping a website, what does 'UX' stand for and focus on?",
+      "options": [
+        "User Experience — how easy, intuitive, accessible, and enjoyable the website is for a person to use",
+        "Unified XML — how data structures and styles are encoded for transmission across cloud servers",
+        "User Extension — how third-party plugins and browser add-ons are installed by administrator accounts",
+        "Universal Execution — how JavaScript functions run concurrently across multi-core server processors"
+      ],
+      "answer": "User Experience — how easy, intuitive, accessible, and enjoyable the website is for a person to use",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "UX stands for User Experience, focusing on usability, accessibility, and how smoothly users can achieve their goals.",
+      "explanation": "Good UX ensures clear navigation, readable contrast, and helpful feedback for users."
+    },
+    {
+      "id": "cs-vc-q2",
+      "topic_id": "cs-vibe-coding-ux",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "What is the term for finding and fixing errors (bugs) in your program code during testing?",
+      "options": [],
+      "answer": "Debugging",
+      "accepted_answers": ["debugging", "to debug", "debug"],
+      "required_keywords": ["debug"],
+      "key_point": "Debugging is the process of identifying, isolating, and fixing syntax or logic errors in code.",
+      "explanation": "Testing reveals that a bug exists; debugging locates and corrects the fault in the code."
+    },
+    {
+      "id": "cs-vc-q3",
+      "topic_id": "cs-vibe-coding-ux",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "What is meant by 'Vibe Coding' when creating a digital prototype?",
+      "options": [
+        "An iterative development approach where a human directs an AI coding assistant using clear natural-language prompts, design briefs, and rapid testing",
+        "A strictly automated software pipeline where generative neural networks deploy uninspected code to live production servers without human supervision",
+        "A manual programming style where developers write pure binary machine instructions directly onto magnetic hard disk platters without high-level languages",
+        "An experimental web design philosophy where websites are published with animated flashing backgrounds, sound effects, and no functional navigation menus"
+      ],
+      "answer": "An iterative development approach where a human directs an AI coding assistant using clear natural-language prompts, design briefs, and rapid testing",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Vibe Coding uses structured natural-language prompts and iterative user testing to guide an AI assistant in building and refining software prototypes.",
+      "explanation": "In Vibe Coding, the human acts as the designer and architect—writing specific prompts, checking UX, and testing/debugging each iteration."
+    },
+    {
+      "id": "cs-vc-q4",
+      "topic_id": "cs-vibe-coding-ux",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "Before building a website prototype, a developer writes a 'Design Brief'. What key information should a Design Brief contain?",
+      "options": [
+        "The target audience, the purpose of the website, key functional requirements, and measurable success criteria",
+        "The complete binary source code, CPU register allocation tables, and machine instruction cycle timing benchmarks",
+        "A detailed log of all syntax error crashes and debugging break-points generated during post-launch testing phases",
+        "The network IP routing addresses, Wi-Fi router passwords, and optical disc drive laser frequencies used by developers"
+      ],
+      "answer": "The target audience, the purpose of the website, key functional requirements, and measurable success criteria",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "A Design Brief defines the target audience, purpose, functional requirements, and success criteria before coding starts.",
+      "explanation": "Defining who the product is for (target audience) and what it must achieve (success criteria) allows you to evaluate whether the final prototype succeeded."
+    },
+    {
+      "id": "cs-vc-q5",
+      "topic_id": "cs-vibe-coding-ux",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "What single word is used for a simple skeletal layout plan or blueprint of a webpage (showing where navigation menus, images, and buttons will go before building the full site)?",
+      "options": [],
+      "answer": "Wireframe",
+      "accepted_answers": [
+        "wireframe",
+        "a wireframe",
+        "wireframes",
+        "wireframing"
+      ],
+      "required_keywords": ["wireframe"],
+      "key_point": "A wireframe is a basic visual blueprint showing the skeletal layout and structure of a webpage before detailed styling or coding.",
+      "explanation": "Drawing a wireframe first helps designers plan clear navigation and page layout before writing code."
+    },
+    {
+      "id": "cs-vc-q6",
+      "topic_id": "cs-vibe-coding-ux",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Which design choice below is the BEST example of improving website Accessibility and User Experience (UX) for all users, including those with visual impairments?",
+      "options": [
+        "Using high colour contrast between text and background, readable font sizes, and descriptive alt-text on images for screen readers",
+        "Rendering all paragraph content in decorative handwriting fonts with low-contrast pastel colour palettes over background textures",
+        "Embedding auto-playing unmuted video animations across headers while removing keyboard navigation focus indicators from interactive forms",
+        "Hiding secondary navigation links behind multi-layered hover menus without providing text labels or ARIA screen-reader attributes"
+      ],
+      "answer": "Using high colour contrast between text and background, readable font sizes, and descriptive alt-text on images for screen readers",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Accessible UX design uses strong colour contrast, legible typography, consistent navigation, and image alt-text for screen readers.",
+      "explanation": "High contrast and alt-text make a website usable for people with low vision or screen readers, improving UX for everyone."
+    },
+    {
+      "id": "cs-vc-q7",
+      "topic_id": "cs-vibe-coding-ux",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "A student builds a revision quiz prototype. The program runs without crashing or showing any error messages, but whenever a player answers correctly, 10 points are subtracted instead of added. What type of error is this?",
+      "options": [
+        "A logic error",
+        "A syntax error",
+        "A hardware overflow error",
+        "A magnetic storage error"
+      ],
+      "answer": "A logic error",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "A logic error occurs when a program runs without crashing (valid syntax) but produces an unintended or incorrect result due to flawed logic (e.g. using '-' instead of '+').",
+      "explanation": "Because the grammar of the code is valid, the computer runs it without complaint, but the logical instruction ('- 10' instead of '+ 10') is wrong."
+    },
+    {
+      "id": "cs-vc-q8",
+      "topic_id": "cs-vibe-coding-ux",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "What type of programming error occurs when you break the grammar rules of the coding language (for example, forgetting a closing bracket or misspelling a command), preventing the program from running?",
+      "options": [],
+      "answer": "Syntax error",
+      "accepted_answers": [
+        "syntax error",
+        "syntax",
+        "a syntax error",
+        "syntax errors"
+      ],
+      "required_keywords": ["syntax"],
+      "key_point": "A syntax error breaks the grammar/spelling rules of the programming language, stopping the code from running.",
+      "explanation": "Just like punctuation in English, programming languages have strict syntax rules; missing a bracket or quote causes a syntax error."
+    },
+    {
+      "id": "cs-vc-q9",
+      "topic_id": "cs-vibe-coding-ux",
+      "type": "mcq",
+      "difficulty": "challenge",
+      "prompt": "A webpage form asks Year 8 students to enter a test score as a whole number from 0 to 100 (inclusive). Which test plan correctly checks Normal, Boundary, and Erroneous (Invalid) test data?",
+      "options": [
+        "Normal: 65 | Boundary: 0 and 100 | Erroneous: -5 and 'hello'",
+        "Normal: -15 | Boundary: 50 and 75 | Erroneous: 25 and 99",
+        "Normal: 100 | Boundary: 'abc' and 50 | Erroneous: 0 and 10",
+        "Normal: 250 | Boundary: 500 and 1000 | Erroneous: 15 and 80"
+      ],
+      "answer": "Normal: 65 | Boundary: 0 and 100 | Erroneous: -5 and 'hello'",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Test plans use Normal data (typical valid value like 65), Boundary data (exact minimum/maximum limits like 0 and 100), and Erroneous data (invalid inputs like -5 or text that should be rejected).",
+      "explanation": "Testing with Normal, Boundary, and Erroneous data ensures the prototype works properly for everyday use AND handles edge cases and mistakes gracefully."
+    },
+    {
+      "id": "cs-vc-q10",
+      "topic_id": "cs-vibe-coding-ux",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "When building a web prototype, which markup language provides the structure and content of a webpage (using tags like <h1>, <p>, and <button>), while CSS controls the styling? (Write the 4-letter acronym).",
+      "options": [],
+      "answer": "HTML",
+      "accepted_answers": [
+        "html",
+        "hypertext markup language"
+      ],
+      "required_keywords": [],
+      "key_point": "HTML (HyperText Markup Language) defines the structure and content of a webpage; CSS styles its appearance; JavaScript adds interactivity.",
+      "explanation": "HTML tags create headings, paragraphs, images, and buttons on a webpage."
+    },
+    {
+      "id": "cs-vc-q11",
+      "topic_id": "cs-vibe-coding-ux",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "When building a web prototype during Vibe Coding, how do HTML, CSS, and JavaScript work together?",
+      "options": [
+        "HTML provides the page structure and content, CSS controls the visual styling and layout, and JavaScript adds interactive behaviour",
+        "HTML controls the database encryption, CSS executes server-side mathematical calculations, and JavaScript cools the CPU hardware",
+        "HTML styles the colours and fonts, CSS creates interactive click events and timers, and JavaScript defines only static heading tags",
+        "HTML, CSS, and JavaScript are three identical names for the same binary machine code stored permanently inside Read-Only Memory"
+      ],
+      "answer": "HTML provides the page structure and content, CSS controls the visual styling and layout, and JavaScript adds interactive behaviour",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "The three core web technologies: HTML = structure/content (skeleton), CSS = presentation/styling (clothing), JavaScript = interactivity/logic (muscles).",
+      "explanation": "Understanding whether a bug is in the structure (HTML), styling (CSS), or click logic (JavaScript) helps you write precise debugging prompts."
+    },
+    {
+      "id": "cs-vc-q12",
+      "topic_id": "cs-vibe-coding-ux",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "In Vibe Coding, why is 'iterative prompting' (giving specific, step-by-step feedback after testing each version) much more effective than typing one vague prompt like 'make me a cool website'?",
+      "options": [
+        "Specific, iterative prompts define clear UI/UX requirements and allow you to test, spot bugs, and refine one feature at a time against your Design Brief",
+        "Vague one-word prompts automatically prevent all syntax and logic errors from ever occurring inside the browser's JavaScript execution engine",
+        "AI coding assistants can only read prompts that contain fewer than three words and crash whenever you mention target audience or colour contrast",
+        "Iterative prompting converts a website prototype directly into a physical solid-state storage drive without needing any user testing or debugging"
+      ],
+      "answer": "Specific, iterative prompts define clear UI/UX requirements and allow you to test, spot bugs, and refine one feature at a time against your Design Brief",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Effective Vibe Coding relies on clear context, specific constraints, and iterative testing (build → test → prompt to refine → repeat).",
+      "explanation": "Breaking a complex prototype into smaller steps (decomposition) and testing each step keeps you in control of the UX and code quality."
+    },
+    {
+      "id": "cs-vc-q13",
+      "topic_id": "cs-vibe-coding-ux",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "In web design, 'UX' stands for User Experience. What does 'UI' (the visual look, colours, typography, and button layout of a screen) stand for?",
+      "options": [],
+      "answer": "User Interface",
+      "accepted_answers": [
+        "user interface",
+        "the user interface"
+      ],
+      "required_keywords": ["user", "interface"],
+      "key_point": "UI stands for User Interface (the visual layout, buttons, colours, and fonts that the user interacts with), while UX stands for User Experience.",
+      "explanation": "UI is what the screen looks like; UX is how easy, intuitive, and accessible the whole experience feels to the user."
+    },
+    {
+      "id": "cs-vc-q14",
+      "topic_id": "cs-vibe-coding-ux",
+      "type": "non_mcq",
+      "difficulty": "challenge",
+      "prompt": "A website input box asks users to enter their age between 11 and 18 (inclusive). What category of test data (normal, boundary, or erroneous) are the numbers 11 and 18?",
+      "options": [],
+      "answer": "Boundary",
+      "accepted_answers": [
+        "boundary",
+        "boundary data",
+        "boundary test data",
+        "extreme",
+        "extreme data"
+      ],
+      "required_keywords": ["boundary", "extreme"],
+      "key_point": "Boundary (or extreme) test data tests the exact minimum and maximum allowed limits of a valid range (here 11 and 18).",
+      "explanation": "Programmers often make off-by-one logic errors (using '< 18' instead of '<= 18'), which is why testing boundary values 11 and 18 is essential."
+    },
+    {
+      "id": "cs-dr-q1",
+      "topic_id": "cs-data-rep-logic-gates",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Which logic gate outputs 1 ONLY when BOTH of its inputs (A and B) are 1?",
+      "options": ["AND gate", "OR gate", "NOT gate", "BUFFER gate"],
+      "answer": "AND gate",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "An AND gate requires Input A AND Input B to be 1 in order to output 1.",
+      "explanation": "For an AND gate, 1 AND 1 = 1; all other input combinations output 0."
+    },
+    {
+      "id": "cs-dr-q2",
+      "topic_id": "cs-data-rep-logic-gates",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "A bitmap icon uses a colour depth of 3 bits per pixel. What is the maximum number of different colours that can be represented in the icon?",
+      "options": ["8 colours", "3 colours", "6 colours", "16 colours"],
+      "answer": "8 colours",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "With n bits per pixel, the maximum number of colours is 2^n (so 3 bits = 2^3 = 8 colours).",
+      "explanation": "3 bits have 2 × 2 × 2 = 2^3 = 8 possible binary combinations (000 to 111), allowing 8 colours."
+    },
+    {
+      "id": "cs-dr-q3",
+      "topic_id": "cs-data-rep-logic-gates",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "Convert the 8-bit binary number 00101101 into denary (base 10) (write the number only).",
+      "options": [],
+      "answer": "45",
+      "accepted_answers": ["45"],
+      "required_keywords": [],
+      "key_point": "Use 8-bit place values (128, 64, 32, 16, 8, 4, 2, 1): add the columns with a 1 → 32 + 8 + 4 + 1 = 45.",
+      "explanation": "00101101 has 1s in the 32, 8, 4, and 1 columns: 32 + 8 + 4 + 1 = 45."
+    },
+    {
+      "id": "cs-dr-q4",
+      "topic_id": "cs-data-rep-logic-gates",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "How many bits are there in 1 Byte? (Write the number only).",
+      "options": [],
+      "answer": "8",
+      "accepted_answers": ["8", "8 bits", "eight"],
+      "required_keywords": [],
+      "key_point": "1 Nibble = 4 bits; 1 Byte = 8 bits.",
+      "explanation": "There are 8 bits in 1 Byte (and 4 bits in a Nibble)."
+    },
+    {
+      "id": "cs-py-q1",
+      "topic_id": "cs-intro-python",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "In a program flowchart, which shape is always used for a Decision (an if/else question with Yes/No branches)?",
+      "options": [
+        "Diamond",
+        "Rectangle",
+        "Parallelogram",
+        "Oval (Terminator)"
+      ],
+      "answer": "Diamond",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Flowchart symbols: Diamond = Decision; Parallelogram = Input/Output; Rectangle = Process; Oval = Start/Stop.",
+      "explanation": "A diamond shape represents a decision/condition with two or more outgoing arrows (e.g. True/False)."
+    },
+    {
+      "id": "cs-py-q2",
+      "topic_id": "cs-intro-python",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "In Python, which operator is used inside an 'if' statement to check whether two values are EQUAL to each other?",
+      "options": ["==", "=", "!=", ">="],
+      "answer": "==",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "'==' compares two values for equality, whereas a single '=' assigns a value to a variable.",
+      "explanation": "Writing 'if score == 100:' tests whether score equals 100."
+    },
+    {
+      "id": "cs-py-q3",
+      "topic_id": "cs-intro-python",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "What will this Python code output when run?\nx = 4\ny = 3\nprint(x * y + 2)\n(Write the number only).",
+      "options": [],
+      "answer": "14",
+      "accepted_answers": ["14"],
+      "required_keywords": [],
+      "key_point": "In Python, '*' means multiply and follows BIDMAS: 4 * 3 = 12, then 12 + 2 = 14.",
+      "explanation": "x * y = 4 * 3 = 12, and 12 + 2 = 14."
+    },
+    {
+      "id": "cs-ai-q1",
+      "topic_id": "cs-ai-machine-learning",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Why might a Machine Learning facial-recognition or review-rating system produce biased or unfair results?",
+      "options": [
+        "Because the training data used to teach the model was biased, incomplete, or lacked diversity",
+        "Because the neural network algorithm automatically develops human emotional preferences and conscious opinions",
+        "Because the computer processor uses 8-bit binary logic switches that can only represent off and on states",
+        "Because the graphics card executes matrix multiplication calculations using floating-point rounding approximations"
+      ],
+      "answer": "Because the training data used to teach the model was biased, incomplete, or lacked diversity",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Machine Learning models learn patterns from their training data; if the training data is unrepresentative or biased, the AI's predictions will also be biased.",
+      "explanation": "This ethical issue is called algorithmic bias and is solved by curating diverse, balanced training datasets."
+    },
+    {
+      "id": "cs-ai-q2",
+      "topic_id": "cs-ai-machine-learning",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "Name the famous 1950 test (named after British computer scientist Alan ______) that evaluates whether a machine can hold a text conversation indistinguishable from a human.",
+      "options": [],
+      "answer": "Turing Test",
+      "accepted_answers": ["turing test", "the turing test", "turing", "alan turing"],
+      "required_keywords": ["turing"],
+      "key_point": "The Turing Test (proposed by Alan Turing in 1950) tests whether a human evaluator can distinguish a machine from a human in conversation.",
+      "explanation": "Alan Turing originally called it the 'Imitation Game' in his 1950 paper; today it is known as the Turing Test."
+    },
+    {
+      "id": "cs-vec-q1",
+      "topic_id": "cs-media-vector-graphics",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Why are Vector Graphics (such as SVG files) ideal for company logos and cartoon illustrations compared to Bitmap images?",
+      "options": [
+        "Vector graphics are stored as mathematical shapes and paths, so they can be scaled up to any size without becoming pixelated",
+        "Vector graphics store each individual pixel's exact hexadecimal colour value in a fixed two-dimensional coordinate array",
+        "Vector graphics apply lossy compression algorithms that permanently discard high-frequency colour channels to reduce storage",
+        "Vector graphics automatically convert digital camera photographs into high-resolution bitmap textures upon opening"
+      ],
+      "answer": "Vector graphics are stored as mathematical shapes and paths, so they can be scaled up to any size without becoming pixelated",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Vectors store mathematical coordinates, paths, fills, and strokes rather than pixels, so they scale infinitely without pixelation.",
+      "explanation": "Whether printed on a tiny pen or a giant billboard, a vector graphic recalculates its mathematical lines cleanly."
+    },
+    {
+      "id": "cs-vec-q2",
+      "topic_id": "cs-media-vector-graphics",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "In vector graphics software, what tool/action combines multiple separate shapes together so that you can move and resize them as a single unit?",
+      "options": [],
+      "answer": "Group",
+      "accepted_answers": ["group", "grouping", "group objects"],
+      "required_keywords": ["group"],
+      "key_point": "Grouping locks multiple vector shapes together so they can be moved, copied, or resized as one object (and Ungroup separates them again).",
+      "explanation": "The Group tool combines selected vector objects into a single movable unit."
+    }
+  ]
+}

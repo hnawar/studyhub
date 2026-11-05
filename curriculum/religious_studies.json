@@ -1,0 +1,732 @@
+{
+  "subject": {
+    "id": "religious_studies",
+    "name": "Religion & Worldviews (RS)",
+    "icon": "🕊️",
+    "color": "#d97706",
+    "description": "Coombe Girls' Year 8 Religion & Worldviews: Sikhi, Human Rights, Buddhism, Life After Death, and Cumulative Year 7 Recall (Abrahamic Faiths, 5 Pillars of Islam & Hindu Dharma)",
+    "display_order": 9
+  },
+  "topics": [
+    {
+      "id": "rs-sikhi",
+      "name": "Autumn 1: Sikhi (Beliefs, Khalsa, 5 Ks & Equality)",
+      "summary": "Guru Nanak, the Mool Mantar & Ik Onkar, the 10 Gurus & Guru Granth Sahib, Vaisakhi 1699 & the Khalsa, the 5 Ks, Three Pillars, Sewa, and the Gurdwara Langar.",
+      "key_points": [
+        "Sikhi was founded in the Punjab region (South Asia) in the late 15th century by Guru Nanak Dev Ji, who composed the Mool Mantar opening with 'Ik Onkar' ('There is only One God' — eternal, Creator, without fear or hatred, beyond birth and death) and taught the radical equality of all human beings.",
+        "There were 10 human Gurus, beginning with Guru Nanak (1st Guru) and ending with Guru Gobind Singh Ji (10th Guru), who declared that the holy scripture — the Guru Granth Sahib — would be the eternal living Guru forevermore.",
+        "At the festival of Vaisakhi in 1699, Guru Gobind Singh founded the Khalsa (community of initiated Sikhs) with the Panj Pyare (Five Beloved Ones) through the Amrit Sanskar ceremony. Initiated men take the name 'Singh' (Lion) and women take 'Kaur' (Princess) to abolish caste labels and show gender equality.",
+        "The 5 Ks worn by initiated Khalsa Sikhs: Kesh (uncut hair — respect for God's creation), Kara (steel bracelet — unbroken circle showing God is eternal), Kanga (wooden comb — cleanliness & order), Kachera (cotton shorts — modesty & self-control), Kirpan (small ceremonial sword — defending justice and the weak).",
+        "Three Pillars of Sikh life taught by Guru Nanak: Naam Japna (remembering God's name through prayer/meditation), Kirat Karni (earning an honest living), and Vand Chakna (sharing wealth and food with others).",
+        "The Sikh place of worship is the Gurdwara ('Doorway to the Guru'), flying the Nishan Sahib flag outside. Inside, Sikhs practise Sewa (selfless service: Tan = physical, Man = mental, Dhan = material/financial) especially in the Langar (free communal vegetarian kitchen where everyone sits on the floor together as equals)."
+      ],
+      "reference_table": [
+        { "term": "Ik Onkar & Mool Mantar", "detail": "Opening statement of Sikh faith: 'There is only One God' (eternal, Creator, without fear or hate)" },
+        { "term": "Guru Nanak, Guru Gobind Singh & Guru Granth Sahib", "detail": "1st Guru (founder) | 10th Guru (founded Khalsa at Vaisakhi 1699) | Eternal living Guru (scripture)" },
+        { "term": "The 5 Ks", "detail": "Kesh (uncut hair), Kara (steel bangle), Kanga (comb), Kachera (cotton shorts), Kirpan (ceremonial blade)" },
+        { "term": "Three Pillars of Sikhi", "detail": "Naam Japna (remember God), Kirat Karni (honest work), Vand Chakna (share with others)" },
+        { "term": "Gurdwara, Sewa & Langar", "detail": "Gurdwara = Doorway to the Guru | Sewa = selfless service (Tan/Man/Dhan) | Langar = free kitchen for all" }
+      ],
+      "exam_tip": "Gigi's Tip: When explaining why the Langar serves vegetarian food and why everyone sits on the floor (Pangat), link both directly to the core Sikh belief in EQUALITY (everyone can eat together regardless of religion, caste, or status)!",
+      "display_order": 1
+    },
+    {
+      "id": "rs-human-rights",
+      "name": "Autumn 2: Human Rights & Social Justice",
+      "summary": "The Universal Declaration of Human Rights (UDHR 1948), Article 18 (freedom of religion & belief), social justice, prejudice vs discrimination, Imago Dei, Agape, and human rights champions.",
+      "key_points": [
+        "Human Rights are the universal basic rights and freedoms that belong to every person in the world from birth until death, regardless of race, sex, nationality, religion, or status.",
+        "The Universal Declaration of Human Rights (UDHR) was adopted by the United Nations in 1948 (after World War II and the Holocaust) and contains 30 articles — including Article 18: the right to freedom of thought, conscience, and religion or belief.",
+        "Social Justice means ensuring a fair distribution of wealth, opportunities, and rights within society and standing up for the vulnerable and oppressed.",
+        "Prejudice is pre-judging someone (an unfair thought, belief, or attitude inside your head); Discrimination is acting on that prejudice (treating someone unfairly, such as racism or sexism).",
+        "Religious teachings supporting human rights: Christianity teaches Imago Dei (Genesis 1:27 — all humans are made in the 'Image of God'), Galatians 3:28 ('all are one in Christ'), and Agape (selfless, unconditional love for one's neighbour). Islam teaches the equality of the Ummah and Prophet Muhammad's Last Sermon condemning racism.",
+        "Religious Champions of Human Rights: Rev. Dr Martin Luther King Jr. (Christian Baptist minister who led non-violent civil rights protests inspired by Agape and Imago Dei), Archbishop Desmond Tutu (campaigned against Apartheid in South Africa), and Malala Yousafzai (Muslim activist who campaigned for girls' right to education)."
+      ],
+      "reference_table": [
+        { "term": "UDHR (1948) & Article 18", "detail": "UN Universal Declaration of Human Rights (30 articles); Article 18 protects freedom of religion & belief" },
+        { "term": "Prejudice vs Discrimination", "detail": "Prejudice = unfair thought/attitude | Discrimination = unfair action/treatment (e.g. racism)" },
+        { "term": "Social Justice", "detail": "Fairness in society across wealth, opportunities, rights, and protection of the vulnerable" },
+        { "term": "Imago Dei & Agape", "detail": "Imago Dei = made in the Image of God (Genesis 1:27) | Agape = unconditional Christian love" },
+        { "term": "Human Rights Champions", "detail": "Martin Luther King Jr. (US Civil Rights), Desmond Tutu (Anti-Apartheid), Malala Yousafzai (Girls' Education)" }
+      ],
+      "exam_tip": "Gigi's Tip: Always distinguish clearly between PREJUDICE (what someone thinks/believes inside their head) and DISCRIMINATION (putting that prejudice into unfair action), and quote 'Imago Dei' or 'Agape' in Christian human rights answers!",
+      "display_order": 2
+    },
+    {
+      "id": "rs-buddhism",
+      "name": "Spring 1 & 2: Buddhism (The Buddha, Four Sights, Four Noble Truths & Eightfold Path)",
+      "summary": "Siddhartha Gautama's life, the Four Sights, the Middle Way, Enlightenment, the Three Marks of Existence, the Four Noble Truths, and the Five Precepts.",
+      "key_points": [
+        "Siddhartha Gautama was a sheltered prince in ancient India who left his palace and saw the Four Sights: 1) Old Age, 2) Illness, 3) Death (a corpse), and 4) A peaceful Holy Man (ascetic).",
+        "After trying extreme luxury and extreme self-starvation (asceticism), Siddhartha discovered the MIDDLE WAY (a balanced path of moderation) and achieved Enlightenment (becoming 'the Buddha' = the Awakened One) meditating under the Bodhi tree.",
+        "Three Marks of Existence (Lakshanas): Dukkha (suffering / unsatisfactoriness), Anicca (impermanence — everything constantly changes), and Anatta (no fixed, permanent independent self/soul).",
+        "The Four Noble Truths (compared to a doctor diagnosing an illness): 1) Life involves suffering (Dukkha); 2) Suffering is caused by craving/tanha and ignorance (Samudaya); 3) Suffering can end by overcoming craving — reaching Nirvana (Nirodha); 4) The path to end suffering is the Noble Eightfold Path (Magga).",
+        "Buddhist ethics include the Noble Eightfold Path (grouped into Ethics/Sila, Meditation/Samadhi, and Wisdom/Panna) and the Five Moral Precepts, starting with Ahimsa (avoiding harm to any living being)."
+      ],
+      "reference_table": [
+        { "term": "The Four Sights & Middle Way", "detail": "Old man, Sick man, Dead man, Holy man → led Siddhartha to the Middle Way (moderation)" },
+        { "term": "Three Marks of Existence", "detail": "Dukkha (suffering) | Anicca (impermanence) | Anatta (no permanent self)" },
+        { "term": "Four Noble Truths", "detail": "1. Suffering exists | 2. Caused by craving (tanha) | 3. Can end (Nirvana) | 4. Eightfold Path" },
+        { "term": "The Three Poisons & Five Precepts", "detail": "Poisons: Greed, Hatred, Ignorance | 1st Precept: Abstain from harming living things (Ahimsa)" }
+      ],
+      "exam_tip": "Gigi's Tip: Remember the medical analogy for the Four Noble Truths: 1) The symptom (Dukkha), 2) The cause (Tanha/craving), 3) The cure is possible (Nirvana), 4) The prescription (The Eightfold Path)!",
+      "display_order": 3
+    },
+    {
+      "id": "rs-life-after-death",
+      "name": "Summer 1 & 2: Life After Death (Philosophical, Abrahamic, Dharmic & Humanist Views)",
+      "summary": "Dualism vs materialism, Christian and Muslim beliefs in resurrection and judgement, Hindu/Sikh/Buddhist beliefs in reincarnation/rebirth, and Humanism.",
+      "key_points": [
+        "Philosophical views of the person: Dualism (we have both a physical body AND a non-physical soul/mind that can survive death, e.g. Plato/Descartes) vs Materialism/Physicalism (we are purely physical matter, so consciousness ends when the brain dies).",
+        "Abrahamic Religions (Christianity & Islam) believe in a linear life: one earthly life followed by bodily Resurrection, a Day of Judgement based on faith and deeds, and eternal life in Heaven (Jannah) or Hell (Jahannam).",
+        "Dharmic Religions (Hinduism, Sikhi, Buddhism) believe in a cyclical process: Samsara (the cycle of birth, death, and rebirth), governed by Karma (the law of cause and effect — good/bad actions shape future rebirths), aiming for liberation (Moksha in Hinduism/Sikhi; Nirvana in Buddhism).",
+        "Humanists and atheists do not believe in an afterlife or immortal soul; they believe this is our one life and that we live on after death through our memories, good deeds, children, and positive legacy in the world."
+      ],
+      "reference_table": [
+        { "term": "Dualism vs Materialism", "detail": "Dualism = body + immortal soul | Materialism = physical body/brain only" },
+        { "term": "Resurrection (Christianity/Islam)", "detail": "Rising from the dead for final Judgement (Heaven/Jannah or Hell/Jahannam)" },
+        { "term": "Samsara, Karma & Moksha", "detail": "Samsara = cycle of rebirth | Karma = action & consequence | Moksha/Nirvana = liberation from Samsara" },
+        { "term": "Humanist View of Death", "detail": "This is our one life; we survive through our legacy, impact on others, and atoms returning to nature" }
+      ],
+      "exam_tip": "Gigi's Tip: Note a subtle difference for top marks: Hindus believe an eternal soul (Atman) reincarnates into a new body, whereas Buddhists believe in Anatta (no permanent soul) and call it 'rebirth' (like one candle flame lighting another)!",
+      "display_order": 4
+    },
+    {
+      "id": "rs-year7-cumulative-recall",
+      "name": "Cumulative Recall: Abrahamic Faiths, 5 Pillars of Islam & Hindu Dharma",
+      "summary": "Essential Year 7 foundations tested alongside Year 8 units in Coombe Girls' Religion & Worldviews half-term assessments.",
+      "key_points": [
+        "The Three Abrahamic Religions (in chronological order): Judaism → Christianity → Islam. All three are monotheistic (believe in one God) and trace their spiritual roots back to the patriarch Abraham.",
+        "Judaism: Covenant with Abraham and Moses, the Torah (5 Books of Moses), the 10 Commandments (Mitzvot), and Shabbat.",
+        "Christianity: Belief in the Trinity (Father, Son, Holy Spirit), the Incarnation (Jesus as God in human form), Crucifixion, Resurrection, and Salvation.",
+        "The 5 Pillars of Islam: 1) Shahadah (declaration of faith), 2) Salah (prayer 5 times a day towards Makkah), 3) Zakah (giving 2.5% of savings to charity), 4) Sawm (fasting during Ramadan), 5) Hajj (pilgrimage to Makkah).",
+        "Hindu Dharma: Belief in Brahman (one supreme ultimate reality) understood through the Trimurti: Brahma (Creator), Vishnu (Preserver), and Shiva (Destroyer/Transformer), plus Atman (soul), Dharma (duty), Karma, and Moksha."
+      ],
+      "reference_table": [
+        { "term": "Abrahamic Chronology", "detail": "1. Judaism → 2. Christianity → 3. Islam (all monotheistic)" },
+        { "term": "5 Pillars of Islam", "detail": "Shahadah (Faith), Salah (Prayer), Zakah (2.5% Charity), Sawm (Ramadan Fast), Hajj (Pilgrimage)" },
+        { "term": "Christian Trinity & Incarnation", "detail": "Trinity = Father, Son, Holy Spirit | Incarnation = God becoming human in Jesus" },
+        { "term": "Hindu Trimurti (Brahman)", "detail": "Brahma (Creator), Vishnu (Preserver), Shiva (Destroyer/Transformer)" }
+      ],
+      "exam_tip": "Gigi's Tip: Every Year 8 Religion & Worldviews assessment at Coombe Girls' includes short-answer recall questions on Year 7 topics — keep the 5 Pillars of Islam, Abrahamic chronology, and the Hindu Trimurti fresh in your mind!",
+      "display_order": 5
+    }
+  ],
+  "questions": [
+    {
+      "id": "rs-sik-q1",
+      "topic_id": "rs-sikhi",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "Who founded Sikhi in the Punjab region in the late 15th century, and who founded the Khalsa in 1699?",
+      "options": [
+        "Guru Nanak founded Sikhi; Guru Gobind Singh (the 10th Guru) founded the Khalsa",
+        "Siddhartha Gautama founded Sikhi; Prophet Muhammad (the final Messenger) founded the Khalsa",
+        "Guru Tegh Bahadur founded Sikhi; Maharaja Ranjit Singh (the lion of Punjab) founded the Khalsa",
+        "Guru Angad founded Sikhi; Guru Har Krishan (the eighth child Guru) founded the Khalsa"
+      ],
+      "answer": "Guru Nanak founded Sikhi; Guru Gobind Singh (the 10th Guru) founded the Khalsa",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Guru Nanak Dev Ji is the 1st Guru and founder of Sikhi; Guru Gobind Singh Ji (10th Guru) established the Khalsa brotherhood/sisterhood in 1699.",
+      "explanation": "Guru Nanak founded Sikhi, and Guru Gobind Singh created the Khalsa at Vaisakhi in 1699."
+    },
+    {
+      "id": "rs-sik-q2",
+      "topic_id": "rs-sikhi",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "How does the Langar (free communal kitchen in a Gurdwara) express core Sikh beliefs?",
+      "options": [
+        "It puts Sewa (selfless service) into action and shows equality because everyone sits on the floor together and shares vegetarian food regardless of caste, wealth, or religion",
+        "It restricts dining exclusively to initiated Khalsa members, requiring distinct separate seating areas based on ancestral caste, social background, or dietary rank",
+        "It requires all worshippers to purchase ceremonial sacrificial meals to fund international pilgrimages, serving luxury meat dishes cooked exclusively by priests",
+        "It provides private banquet halls reserved specifically for royalty and village elders, charging modest entrance fees to maintain temple architectural decor"
+      ],
+      "answer": "It puts Sewa (selfless service) into action and shows equality because everyone sits on the floor together and shares vegetarian food regardless of caste, wealth, or religion",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "The Langar demonstrates equality and Sewa (selfless service) by serving free vegetarian meals to all people sitting together on the same level.",
+      "explanation": "Instituted by Guru Nanak, the Langar rejects caste divisions and practises Vand Chakna (sharing with others)."
+    },
+    {
+      "id": "rs-sik-q3",
+      "topic_id": "rs-sikhi",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "Which of the 5 Ks in Sikhi is the circular steel bracelet that reminds a Sikh that God is eternal (with no beginning and no end)?",
+      "options": [],
+      "answer": "Kara",
+      "accepted_answers": ["kara", "the kara"],
+      "required_keywords": ["kara"],
+      "key_point": "The Kara is a steel bangle/bracelet symbolising the eternal nature of God (one unbroken circle).",
+      "explanation": "The 5 Ks are Kesh (uncut hair), Kara (steel bracelet), Kanga (comb), Kachera (shorts), and Kirpan (ceremonial sword)."
+    },
+    {
+      "id": "rs-sik-q4",
+      "topic_id": "rs-sikhi",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "What does the Sikh phrase 'Ik Onkar' (the opening words of the Mool Mantar composed by Guru Nanak) mean?",
+      "options": [
+        "There is only One God (the eternal Creator without fear or hatred)",
+        "There are three primary supreme deities who govern the cosmic universe",
+        "Holy scriptures can only be interpreted and spoken by ordained priests",
+        "Acquiring personal material wealth is the foremost virtue in daily life"
+      ],
+      "answer": "There is only One God (the eternal Creator without fear or hatred)",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "'Ik Onkar' is the opening phrase of the Mool Mantar and means 'There is only One God'.",
+      "explanation": "Guru Nanak taught strict monotheism: because there is only One God (Waheguru) who created everyone, all human beings are equal."
+    },
+    {
+      "id": "rs-sik-q5",
+      "topic_id": "rs-sikhi",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "After the 10th human Guru (Guru Gobind Singh Ji), what is the name of the holy scripture that Sikhs revere as the eternal living Guru?",
+      "options": [],
+      "answer": "Guru Granth Sahib",
+      "accepted_answers": [
+        "guru granth sahib",
+        "the guru granth sahib",
+        "guru granth sahib ji",
+        "sri guru granth sahib"
+      ],
+      "required_keywords": ["guru granth sahib"],
+      "key_point": "Before passing away in 1708, Guru Gobind Singh declared the holy scripture, the Guru Granth Sahib, to be the eternal living Guru.",
+      "explanation": "In a Gurdwara, the Guru Granth Sahib is placed on a raised throne (Takht) under a canopy (Chanani) and treated with the respect given to a living Guru."
+    },
+    {
+      "id": "rs-sik-q6",
+      "topic_id": "rs-sikhi",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Which option accurately matches all FIVE of the 5 Ks worn by initiated Khalsa Sikhs?",
+      "options": [
+        "Kesh (uncut hair), Kara (steel bracelet), Kanga (wooden comb), Kachera (cotton shorts), and Kirpan (ceremonial sword)",
+        "Kesh (steel bracelet), Kara (wooden comb), Kanga (uncut hair), Kachera (ceremonial sword), and Kirpan (silk turban)",
+        "Karma (spiritual deed), Khalsa (holy brotherhood), Kaur (royal princess), Kirat (honest work), and Langar (free kitchen)",
+        "Kesh (shaved head), Kanga (bronze mirror), Kurta (linen tunic), Kalash (sacred water pot), and Karma (cosmic justice)"
+      ],
+      "answer": "Kesh (uncut hair), Kara (steel bracelet), Kanga (wooden comb), Kachera (cotton shorts), and Kirpan (ceremonial sword)",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "The 5 Ks are Kesh (uncut hair), Kara (steel bangle), Kanga (wooden comb), Kachera (cotton shorts), and Kirpan (ceremonial blade).",
+      "explanation": "Each of the 5 Ks has a spiritual meaning: Kesh (accepting God's will), Kara (one eternal God), Kanga (cleanliness/order), Kachera (self-control), and Kirpan (defending justice and the weak)."
+    },
+    {
+      "id": "rs-sik-q7",
+      "topic_id": "rs-sikhi",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "Which of the 5 Ks is 'uncut hair', kept by Sikhs to show respect for the perfection of God's creation?",
+      "options": [],
+      "answer": "Kesh",
+      "accepted_answers": ["kesh"],
+      "required_keywords": ["kesh"],
+      "key_point": "Kesh means uncut hair, kept neat with the Kanga (wooden comb) and covered with a Dastar (turban).",
+      "explanation": "Keeping Kesh shows acceptance of God's design and devotion to the Khalsa identity."
+    },
+    {
+      "id": "rs-sik-q8",
+      "topic_id": "rs-sikhi",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Guru Nanak summarised a good Sikh life into Three Pillars: Naam Japna, Kirat Karni, and Vand Chakna. What do these three pillars mean?",
+      "options": [
+        "Naam Japna = remembering God's name; Kirat Karni = earning an honest living; Vand Chakna = sharing with others",
+        "Naam Japna = undertaking silent monastic retreats; Kirat Karni = ritual fasting; Vand Chakna = donating all family wealth",
+        "Naam Japna = erecting ornate sacred shrines; Kirat Karni = compulsory military conquest; Vand Chakna = studying ancient Latin",
+        "Naam Japna = abandoning worldly labour; Kirat Karni = meditating isolated in forests; Vand Chakna = keeping personal earnings"
+      ],
+      "answer": "Naam Japna = remembering God's name; Kirat Karni = earning an honest living; Vand Chakna = sharing with others",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "The Three Pillars of Sikhi are Naam Japna (remembering God), Kirat Karni (honest work), and Vand Chakna (sharing with those in need).",
+      "explanation": "Instead of withdrawing from the world like ascetics, Guru Nanak taught Sikhs to live active family lives centered on prayer, honest work, and generosity."
+    },
+    {
+      "id": "rs-sik-q9",
+      "topic_id": "rs-sikhi",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "What is the Punjabi/Sikh term for 'selfless service' performed to help others without expecting any reward (practised physically with Tan, mentally with Man, and financially with Dhan)?",
+      "options": [],
+      "answer": "Sewa",
+      "accepted_answers": ["sewa", "seva"],
+      "required_keywords": [],
+      "key_point": "Sewa (or Seva) is selfless service to humanity, performed with body (Tan), mind (Man), and wealth (Dhan).",
+      "explanation": "Serving in the Langar, helping the elderly, and charity work are all forms of Sewa, which brings a Sikh closer to Waheguru (God)."
+    },
+    {
+      "id": "rs-sik-q10",
+      "topic_id": "rs-sikhi",
+      "type": "mcq",
+      "difficulty": "challenge",
+      "prompt": "When Guru Gobind Singh formed the Khalsa with the Panj Pyare (Five Beloved Ones) at Vaisakhi in 1699, why did he give initiated men the surname 'Singh' (Lion) and women the surname 'Kaur' (Princess)?",
+      "options": [
+        "To remove caste-based family names (which revealed a person's social rank) and establish complete equality and dignity for both men and women",
+        "To maintain traditional aristocratic status distinctions between hereditary landowning families and general agricultural working-class communities",
+        "To strictly distinguish royal warrior bloodlines from ordinary citizens across civil court records and military recruitment registers",
+        "To signify that men were destined for holy leadership roles while women were designated exclusively for domestic temple responsibilities"
+      ],
+      "answer": "To remove caste-based family names (which revealed a person's social rank) and establish complete equality and dignity for both men and women",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Giving Khalsa men the name 'Singh' (Lion) and women 'Kaur' (Princess) abolished caste surnames and affirmed the equal dignity of women and men.",
+      "explanation": "In 17th-century India, a person's surname revealed their caste. Replacing caste names with Singh and Kaur made every member of the Khalsa equal."
+    },
+    {
+      "id": "rs-sik-q11",
+      "topic_id": "rs-sikhi",
+      "type": "non_mcq",
+      "difficulty": "challenge",
+      "prompt": "What is the name of the Sikh place of worship (which literally translates as 'Doorway to the Guru')?",
+      "options": [],
+      "answer": "Gurdwara",
+      "accepted_answers": ["gurdwara", "the gurdwara", "gurudwara"],
+      "required_keywords": [],
+      "key_point": "The Gurdwara ('Doorway to the Guru') is the Sikh place of worship and community centre, housing the Guru Granth Sahib and the Langar.",
+      "explanation": "Many Gurdwaras have four doors facing north, south, east, and west to show that people from all four corners of the world and all backgrounds are welcome."
+    },
+    {
+      "id": "rs-hr-q1",
+      "topic_id": "rs-human-rights",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "What is the key difference between 'prejudice' and 'discrimination'?",
+      "options": [
+        "Prejudice is pre-judging someone in your thoughts/attitudes; discrimination is acting on that prejudice by treating someone unfairly",
+        "Prejudice is treating someone unfairly in employment or education; discrimination is keeping private, unspoken personal assumptions",
+        "Prejudice is an official government policy enforced by law courts; discrimination is informal personal disagreement between neighbours",
+        "Prejudice describes international diplomatic disputes between countries; discrimination refers only to disagreements within a family"
+      ],
+      "answer": "Prejudice is pre-judging someone in your thoughts/attitudes; discrimination is acting on that prejudice by treating someone unfairly",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Prejudice = unfair thought or attitude; Discrimination = unfair action or treatment based on prejudice.",
+      "explanation": "Prejudice happens in the mind (pre-judging), whereas discrimination is the behaviour that results from it."
+    },
+    {
+      "id": "rs-hr-q2",
+      "topic_id": "rs-human-rights",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "In what year (shortly after World War II) did the United Nations adopt the Universal Declaration of Human Rights (UDHR)? (Write the 4-digit year).",
+      "options": [],
+      "answer": "1948",
+      "accepted_answers": ["1948"],
+      "required_keywords": [],
+      "key_point": "The United Nations adopted the Universal Declaration of Human Rights (UDHR) in 1948.",
+      "explanation": "Drafted by a committee chaired by Eleanor Roosevelt after WWII, the UDHR was adopted in December 1948."
+    },
+    {
+      "id": "rs-hr-q3",
+      "topic_id": "rs-human-rights",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "What does Article 18 of the Universal Declaration of Human Rights (UDHR) protect?",
+      "options": [
+        "Everyone's right to freedom of thought, conscience, and religion (including the right to follow any religion, no religion, or change one's beliefs peacefully)",
+        "The exclusive legal right of state-approved majority religious bodies to construct places of worship, broadcast services, and hold public religious gatherings",
+        "The mandatory civic requirement for every resident citizen to register with the established national state church upon reaching adulthood",
+        "An absolute prohibition preventing all citizens from holding, discussing, or peacefully sharing philosophical worldviews in public spaces"
+      ],
+      "answer": "Everyone's right to freedom of thought, conscience, and religion (including the right to follow any religion, no religion, or change one's beliefs peacefully)",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Article 18 of the UDHR protects freedom of thought, conscience, and religion or belief for all people.",
+      "explanation": "Article 18 ensures that both religious believers and non-religious people (such as atheists and humanists) can hold and practise their worldview peacefully."
+    },
+    {
+      "id": "rs-hr-q4",
+      "topic_id": "rs-human-rights",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "What two-word term means ensuring a fair distribution of wealth, opportunities, and rights within society so that vulnerable people are protected? (Hint: Social ___).",
+      "options": [],
+      "answer": "Social justice",
+      "accepted_answers": ["social justice", "justice"],
+      "required_keywords": ["justice"],
+      "key_point": "Social justice is the fair distribution of rights, opportunities, and resources in society.",
+      "explanation": "Working for social justice includes tackling poverty, fighting discrimination, and defending human rights."
+    },
+    {
+      "id": "rs-hr-q5",
+      "topic_id": "rs-human-rights",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Which Christian teachings directly support universal human rights and the equality of all people?",
+      "options": [
+        "Genesis 1:27 (all humans are created in the 'Image of God' / Imago Dei), Galatians 3:28 ('all are one in Christ Jesus'), and Jesus' command to 'Love your neighbour as yourself'",
+        "The Old Testament historical narratives of King Solomon's palace construction, the Levitical dietary guidelines, and Paul's maritime voyage to Rome across the Mediterranean Sea",
+        "The belief that only wealthy or noble rulers reflect the divine Image of God, while ordinary labourers and foreign migrants hold lesser spiritual value",
+        "The doctrine that charity and moral support must be strictly confined to one's local congregation, while neglecting or rejecting outsiders and foreigners"
+      ],
+      "answer": "Genesis 1:27 (all humans are created in the 'Image of God' / Imago Dei), Galatians 3:28 ('all are one in Christ Jesus'), and Jesus' command to 'Love your neighbour as yourself'",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Christianity teaches Imago Dei (Genesis 1:27), Galatians 3:28 ('neither Jew nor Greek, slave nor free, male nor female'), and 'Love your neighbour'.",
+      "explanation": "Because every human is created in the Image of God (Imago Dei), every person has sacred, equal value that must never be violated."
+    },
+    {
+      "id": "rs-hr-q6",
+      "topic_id": "rs-human-rights",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "According to Genesis 1:27, human beings have equal value and dignity because God created humanity in His own image. What is the two-word Latin term (or three-word English phrase) for 'Image of God'?",
+      "options": [],
+      "answer": "Imago Dei",
+      "accepted_answers": ["imago dei", "image of god", "the image of god"],
+      "required_keywords": [],
+      "key_point": "Imago Dei ('Image of God', Genesis 1:27) is the Christian and Jewish belief that all humans reflect God's image and therefore possess inherent dignity and human rights.",
+      "explanation": "Imago Dei is a foundational argument used by Christians against racism, slavery, and human rights abuses."
+    },
+    {
+      "id": "rs-hr-q7",
+      "topic_id": "rs-human-rights",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "How did religious beliefs inspire human rights champions Rev. Dr Martin Luther King Jr. and Malala Yousafzai?",
+      "options": [
+        "Dr King was a Christian minister whose belief in Imago Dei and Agape love inspired non-violent civil rights protests against racism; Malala drew on Islamic teachings about seeking knowledge to campaign for girls' right to education",
+        "Dr King advocated armed insurrection through regional militias based on Old Testament warfare; Malala campaigned strictly for boys' boarding schools while rejecting secular textbooks and universal human rights treaties",
+        "Both leaders rejected religious morality entirely, campaigning exclusively on economic Marxism and urging global trade unions to abolish the Universal Declaration of Human Rights and dismantle religious charities",
+        "Dr King focused exclusively on church architecture and liturgical reforms in Georgia; Malala campaigned primarily for municipal agricultural reforms across Swat Valley without referencing educational rights or faith"
+      ],
+      "answer": "Dr King was a Christian minister whose belief in Imago Dei and Agape love inspired non-violent civil rights protests against racism; Malala drew on Islamic teachings about seeking knowledge to campaign for girls' right to education",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Martin Luther King Jr. (Christian) used non-violent protest for racial equality; Malala Yousafzai (Muslim) championed girls' right to education (UDHR Article 26).",
+      "explanation": "Both leaders showed how religious convictions about human dignity and justice can drive courageous action for human rights."
+    },
+    {
+      "id": "rs-hr-q8",
+      "topic_id": "rs-human-rights",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "What is the term for prejudice or discrimination directed against someone because of their race, skin colour, or ethnic origin?",
+      "options": [],
+      "answer": "Racism",
+      "accepted_answers": ["racism", "racial discrimination", "racial prejudice"],
+      "required_keywords": [],
+      "key_point": "Racism is prejudice or discrimination against someone based on their race or ethnicity, condemned by all major world religions and the UDHR.",
+      "explanation": "All major religions and Article 2 of the UDHR condemn racism and teach the equal dignity of all human beings."
+    },
+    {
+      "id": "rs-hr-q9",
+      "topic_id": "rs-human-rights",
+      "type": "mcq",
+      "difficulty": "challenge",
+      "prompt": "How do Islamic teachings support universal human rights and condemn racial discrimination?",
+      "options": [
+        "The Qur'an teaches that Allah created all humanity from a single pair, the Ummah unites believers as equals, and in his Final Sermon the Prophet Muhammad declared that an Arab is not superior to a non-Arab nor a white person to a black person",
+        "Islamic tradition restricts fundamental legal protections and civic liberties strictly to native Arabic speakers residing in the Arabian peninsula, requiring non-Arab believers to remain socially separate from communal mosques",
+        "Early theological scholars created a rigid hereditary caste hierarchy dividing the global Ummah into four segregated social classes based on skin tone, ancestral wealth, and tribal heritage",
+        "The Qur'an encourages tribal segregation and explicitly forbids Muslims from distributing charitable aid (Zakah) or showing compassion to foreign communities outside their immediate clan"
+      ],
+      "answer": "The Qur'an teaches that Allah created all humanity from a single pair, the Ummah unites believers as equals, and in his Final Sermon the Prophet Muhammad declared that an Arab is not superior to a non-Arab nor a white person to a black person",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "In his Final Sermon, the Prophet Muhammad explicitly condemned racism, and the Ummah (global Muslim community) treats all people as equal before Allah (as shown during Hajj).",
+      "explanation": "During Hajj, all pilgrims wear simple white Ihram garments to symbolise that all humans stand equal before Allah regardless of race or wealth."
+    },
+    {
+      "id": "rs-hr-q10",
+      "topic_id": "rs-human-rights",
+      "type": "non_mcq",
+      "difficulty": "challenge",
+      "prompt": "What is the Greek word used in the New Testament for selfless, unconditional Christian love for all people (even one's enemies), which inspired Martin Luther King Jr.'s non-violent civil rights campaign?",
+      "options": [],
+      "answer": "Agape",
+      "accepted_answers": ["agape", "agape love"],
+      "required_keywords": ["agape"],
+      "key_point": "Agape is selfless, unconditional love for others, taught by Jesus in the Parable of the Good Samaritan and the Sermon on the Mount.",
+      "explanation": "Dr Martin Luther King Jr. taught that Agape love seeks the good of every neighbour and overcomes hatred through non-violent resistance."
+    },
+    {
+      "id": "rs-hr-q11",
+      "topic_id": "rs-human-rights",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "In Jesus' Parable of the Good Samaritan (Luke 10), how does the story challenge prejudice and support universal human rights?",
+      "options": [
+        "Jesus shows 'your neighbour' includes everyone—even an outsider from another group—teaching us to help anyone in need without prejudice",
+        "Jesus teaches that religious believers should only help members of their own local temple and walk past injured strangers on dangerous roads",
+        "Jesus praises the priest and the Levite for crossing to the other side of the road to avoid ritual impurity when they saw the wounded traveller",
+        "Jesus argues that Roman law courts should abolish all charitable giving and leave wounded travellers to pay for their own medical care at inns"
+      ],
+      "answer": "Jesus shows 'your neighbour' includes everyone—even an outsider from another group—teaching us to help anyone in need without prejudice",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "In the Parable of the Good Samaritan, a Samaritan (a group despised by many Jews at the time) rescues a beaten man after a priest and Levite walk by, proving that 'love your neighbour' has no racial or religious boundaries.",
+      "explanation": "The parable puts Agape (unconditional love) into action and directly challenges racial and religious prejudice."
+    },
+    {
+      "id": "rs-hr-q12",
+      "topic_id": "rs-human-rights",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "Name the Christian Archbishop of Cape Town who campaigned peacefully against the racist system of Apartheid in South Africa and chaired the Truth and Reconciliation Commission.",
+      "options": [],
+      "answer": "Desmond Tutu",
+      "accepted_answers": [
+        "desmond tutu",
+        "archbishop desmond tutu",
+        "tutu",
+        "archbishop tutu"
+      ],
+      "required_keywords": ["tutu"],
+      "key_point": "Archbishop Desmond Tutu drew on Christian teachings (Imago Dei, forgiveness) and the African concept of Ubuntu to oppose Apartheid in South Africa.",
+      "explanation": "Desmond Tutu won the Nobel Peace Prize in 1984 for his non-violent campaign against South African Apartheid."
+    },
+    {
+      "id": "rs-hr-q13",
+      "topic_id": "rs-human-rights",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "How does the Islamic Pillar of Zakah (alongside Sadaqah) promote social justice and human rights?",
+      "options": [
+        "Muslims who can afford it give 2.5% of annual savings to support the poor, because wealth is a trust (amanah) from Allah to share fairly",
+        "Zakah requires only the poorest families in a community to pay high taxes to wealthy landowners so that royal palaces can be decorated with gold",
+        "Zakah is a voluntary meditation ritual performed once a lifetime in complete isolation without providing any food, money, or shelter to the needy",
+        "Islamic law forbids giving charity or aid to anyone experiencing poverty, teaching that material wealth should be hoarded privately by individuals"
+      ],
+      "answer": "Muslims who can afford it give 2.5% of annual savings to support the poor, because wealth is a trust (amanah) from Allah to share fairly",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "In Islam, Zakah (giving 2.5% of savings annually to the poor) is a religious duty (3rd Pillar), not just optional charity, redistributing wealth to achieve social justice.",
+      "explanation": "Muslims believe humans are Khalifahs (stewards) of Allah's resources and have a duty to ensure the poor have their basic human rights met."
+    },
+    {
+      "id": "rs-hr-q14",
+      "topic_id": "rs-human-rights",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "Name the young Pakistani Muslim activist and Nobel Peace Prize winner who survived a Taliban attack and campaigned globally for girls' human right to education.",
+      "options": [],
+      "answer": "Malala Yousafzai",
+      "accepted_answers": [
+        "malala yousafzai",
+        "malala"
+      ],
+      "required_keywords": ["malala"],
+      "key_point": "Malala Yousafzai championed girls' right to education (UDHR Article 26), inspired by the Islamic duty to seek knowledge ('Iqra' = Read!).",
+      "explanation": "In 2014, at age 17, Malala Yousafzai became the youngest-ever Nobel Peace Prize laureate for her human rights advocacy."
+    },
+    {
+      "id": "rs-bud-q1",
+      "topic_id": "rs-buddhism",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "What were the 'Four Sights' that Prince Siddhartha Gautama saw when he left his royal palace for the first time?",
+      "options": [
+        "An old man, a sick man, a dead man (corpse), and a peaceful holy man (ascetic)",
+        "A royal king, a courageous soldier, an honest merchant, and a hardworking farmer",
+        "Four mighty snow-fed rivers flowing through northern India from the Himalayas",
+        "Four golden meditation temples constructed at the sacred site of Bodh Gaya"
+      ],
+      "answer": "An old man, a sick man, a dead man (corpse), and a peaceful holy man (ascetic)",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "The Four Sights were Old Age, Illness, Death, and a Holy Man — inspiring Siddhartha to seek the answer to human suffering.",
+      "explanation": "Seeing old age, sickness, and death shocked Siddhartha into realising that wealth could not prevent suffering, while the holy man inspired his spiritual quest."
+    },
+    {
+      "id": "rs-bud-q2",
+      "topic_id": "rs-buddhism",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "In Buddhist teaching, what are the 'Three Marks of Existence'?",
+      "options": [
+        "Dukkha (suffering), Anicca (impermanence), and Anatta (no fixed permanent self)",
+        "Brahma (the creator), Vishnu (the preserver), and Shiva (the great transformer)",
+        "Kesh (uncut sacred hair), Kara (steel bangle), and Kirpan (ceremonial blade)",
+        "Shahadah (declaration of faith), Salah (daily prayer), and Zakah (charity)"
+      ],
+      "answer": "Dukkha (suffering), Anicca (impermanence), and Anatta (no fixed permanent self)",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "The Three Marks of Existence are Dukkha (suffering), Anicca (impermanence), and Anatta (no permanent soul/self).",
+      "explanation": "Buddhism teaches that all conditioned things share these three characteristics: Dukkha, Anicca, and Anatta."
+    },
+    {
+      "id": "rs-bud-q3",
+      "topic_id": "rs-buddhism",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "According to the Second Noble Truth in Buddhism, what is the main cause of suffering (Dukkha)? (Accepts English or Pali term).",
+      "options": [],
+      "answer": "Craving",
+      "accepted_answers": [
+        "craving",
+        "tanha",
+        "desire",
+        "attachment",
+        "craving and ignorance",
+        "selfish desire",
+        "greed"
+      ],
+      "required_keywords": [],
+      "key_point": "The Second Noble Truth teaches that suffering is caused by craving / attachment (Tanha) and ignorance.",
+      "explanation": "Craving (Tanha) — wanting things to be permanent when everything changes (Anicca) — causes suffering."
+    },
+    {
+      "id": "rs-bud-q4",
+      "topic_id": "rs-buddhism",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "After rejecting both extreme royal luxury and extreme self-starvation (asceticism), what name did Siddhartha Gautama give to the balanced path of moderation that led to his Enlightenment?",
+      "options": [],
+      "answer": "The Middle Way",
+      "accepted_answers": ["the middle way", "middle way", "middle path", "the middle path"],
+      "required_keywords": ["middle"],
+      "key_point": "The Middle Way is the Buddhist path of moderation between extreme self-indulgence (luxury) and extreme self-mortification (asceticism).",
+      "explanation": "Accepting a bowl of rice milk to regain his strength, Siddhartha realised that a balanced mind and body are needed to meditate and reach Enlightenment."
+    },
+    {
+      "id": "rs-bud-q5",
+      "topic_id": "rs-buddhism",
+      "type": "mcq",
+      "difficulty": "challenge",
+      "prompt": "In Buddhist ethics, what is the First Moral Precept, and which Sanskrit/Pali principle of non-harming is it based on?",
+      "options": [
+        "To abstain from harming or killing any living being, based on the principle of Ahimsa (non-violence) and Karuna (compassion)",
+        "To observe strict dietary fasting from sunrise until dusk throughout the forty days of the spring festival of Vaisakhi",
+        "To dedicate one's entire adult career to accumulating commercial trade wealth and constructing ornate multi-storey golden stupas",
+        "To perform ritual morning sacrifices and offer incense before the stone statues of the Hindu Trimurti three times each day"
+      ],
+      "answer": "To abstain from harming or killing any living being, based on the principle of Ahimsa (non-violence) and Karuna (compassion)",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "The First Moral Precept in Buddhism is to abstain from harming living beings (Ahimsa), guided by compassion (Karuna) and loving-kindness (Metta).",
+      "explanation": "Because all sentient beings experience suffering (Dukkha), Buddhists strive to practise Ahimsa (non-harming) in thought, speech, and action."
+    },
+    {
+      "id": "rs-lad-q1",
+      "topic_id": "rs-life-after-death",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "In the philosophy of mind and life after death, what is the difference between 'Dualism' and 'Materialism'?",
+      "options": [
+        "Dualism holds that humans consist of both a physical body and a non-physical soul; Materialism holds that only physical matter exists so death of the body is the end",
+        "Dualism teaches that the cosmic universe is ruled equally by two rival creator gods; Materialism teaches that donating personal wealth brings divine salvation",
+        "Dualism represents a strictly secular Humanist scientific worldview; Materialism represents the orthodox Christian conviction in bodily resurrection at the end of time",
+        "Both philosophical traditions argue that an immortal conscious soul migrates through continuous animal rebirths across different physical planes of existence"
+      ],
+      "answer": "Dualism holds that humans consist of both a physical body and a non-physical soul; Materialism holds that only physical matter exists so death of the body is the end",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Dualists believe the mind/soul is distinct from the physical body and can survive death; Materialists believe we are purely physical.",
+      "explanation": "Philosophers like Plato and Descartes argued for dualism, while materialists argue consciousness is purely brain activity."
+    },
+    {
+      "id": "rs-lad-q2",
+      "topic_id": "rs-life-after-death",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "In Hindu and Sikh traditions, what is the Sanskrit term for the continuous cycle of birth, death, and rebirth?",
+      "options": [],
+      "answer": "Samsara",
+      "accepted_answers": ["samsara"],
+      "required_keywords": ["samsara"],
+      "key_point": "Samsara is the cycle of birth, death, and rebirth; liberating the soul from Samsara is called Moksha (or Mukti).",
+      "explanation": "Actions (Karma) in this life determine the soul's next rebirth within Samsara until it achieves Moksha."
+    },
+    {
+      "id": "rs-lad-q3",
+      "topic_id": "rs-life-after-death",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "How do Humanists view death and the idea of life after death?",
+      "options": [
+        "Humanists take a materialist view that this is our one and only life; after death we live on through our memories, good deeds, children, and positive legacy in the world",
+        "Humanists believe that every human soul faces an angelic tribunal immediately after biological passing to be assigned eternally to either heavenly paradise or fiery judgment",
+        "Humanists teach that an eternal divine soul (Atman) journeys through thousands of earthly rebirth cycles (Samsara) according to the cosmic law of individual karma",
+        "Humanists maintain that only certified moral philosophers and university scholars possess an immortal spiritual spark that ascends to an immaterial paradise"
+      ],
+      "answer": "Humanists take a materialist view that this is our one and only life; after death we live on through our memories, good deeds, children, and positive legacy in the world",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Humanists do not believe in a supernatural afterlife; they focus on making the most of this one life and leaving a positive legacy.",
+      "explanation": "Humanist funerals celebrate the person's life, relationships, and the lasting impact they had on others."
+    },
+    {
+      "id": "rs-y7-q1",
+      "topic_id": "rs-year7-cumulative-recall",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "Which of the Five Pillars of Islam requires Muslims who can afford it to give 2.5% of their annual savings to help the poor and needy?",
+      "options": ["Zakah", "Salah", "Sawm", "Hajj"],
+      "answer": "Zakah",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Zakah is compulsory charitable giving (2.5% of savings each year); Salah = prayer, Sawm = fasting, Hajj = pilgrimage.",
+      "explanation": "Zakah purifies wealth and promotes social justice by supporting the poor."
+    },
+    {
+      "id": "rs-y7-q2",
+      "topic_id": "rs-year7-cumulative-recall",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "In Hindu Dharma, what is the collective name for the three main deities (Brahma the Creator, Vishnu the Preserver, and Shiva the Destroyer) who represent key aspects of Brahman?",
+      "options": [],
+      "answer": "Trimurti",
+      "accepted_answers": ["trimurti", "the trimurti"],
+      "required_keywords": ["trimurti"],
+      "key_point": "The Trimurti ('three forms') consists of Brahma (Creator), Vishnu (Preserver), and Shiva (Destroyer/Transformer).",
+      "explanation": "In Hindu Dharma, the Trimurti represents the cosmic functions of creation, preservation, and transformation of the universe."
+    },
+    {
+      "id": "rs-y7-q3",
+      "topic_id": "rs-year7-cumulative-recall",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "What is the correct chronological order (oldest to youngest) of the three Abrahamic religions, and what belief do all three share?",
+      "options": [
+        "1. Judaism → 2. Christianity → 3. Islam; all three are monotheistic (believe in one God) and trace their spiritual roots back to Abraham",
+        "1. Islam → 2. Christianity → 3. Judaism; all three are polytheistic traditions worshipping multiple patron deities across ancient shrines",
+        "1. Christianity → 2. Judaism → 3. Sikhi; all three reject monotheism and share identical scriptures authored in ancient classical Greek",
+        "1. Hinduism → 2. Buddhism → 3. Judaism; all three traditions originated in the Indus Valley and centre their worship on the sacred Trimurti"
+      ],
+      "answer": "1. Judaism → 2. Christianity → 3. Islam; all three are monotheistic (believe in one God) and trace their spiritual roots back to Abraham",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "The three Abrahamic religions in chronological order are Judaism, Christianity, and Islam; all three are monotheistic.",
+      "explanation": "Coombe Girls' Year 8 Religion & Worldviews assessments include cumulative recall of the Year 7 Abrahamic Story."
+    },
+    {
+      "id": "rs-y7-q4",
+      "topic_id": "rs-year7-cumulative-recall",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "What is the name of the First Pillar of Islam — the declaration of faith that 'There is no god but Allah, and Muhammad is the Messenger of Allah'?",
+      "options": [],
+      "answer": "Shahadah",
+      "accepted_answers": ["shahadah", "the shahadah", "shahada", "the shahada"],
+      "required_keywords": [],
+      "key_point": "The Shahadah is the First Pillar of Islam: declaring faith in the oneness of Allah (Tawhid) and the prophethood of Muhammad.",
+      "explanation": "The Five Pillars of Islam are Shahadah (Faith), Salah (Prayer), Zakah (Charity), Sawm (Fasting in Ramadan), and Hajj (Pilgrimage to Makkah)."
+    },
+    {
+      "id": "rs-y7-q5",
+      "topic_id": "rs-year7-cumulative-recall",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "In Christian theology, what do the terms 'Trinity' and 'Incarnation' mean?",
+      "options": [
+        "The Trinity is the belief that there is One God in three persons (Father, Son, and Holy Spirit); the Incarnation is the belief that God became human in the person of Jesus",
+        "The Trinity means Christians worship three separate and independent rival deities; the Incarnation means the human soul repeatedly reincarnates into different animal bodies",
+        "The Trinity refers to the opening three historical books of the Hebrew Torah; the Incarnation refers to the strict spiritual discipline of fasting during the season of Lent",
+        "The Trinity refers to the Hindu triad of Brahma, Vishnu, and Shiva; the Incarnation refers to extinguishing personal craving to attain the state of transcendent Nirvana"
+      ],
+      "answer": "The Trinity is the belief that there is One God in three persons (Father, Son, and Holy Spirit); the Incarnation is the belief that God became human in the person of Jesus",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "The Trinity is One God in three persons (Father, Son, Holy Spirit); the Incarnation ('in flesh') is God becoming human in Jesus Christ.",
+      "explanation": "Christians celebrate the Incarnation at Christmas and believe Jesus is both fully God and fully human."
+    }
+  ]
+}

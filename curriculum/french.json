@@ -1,0 +1,524 @@
+{
+  "subject": {
+    "id": "french",
+    "name": "French",
+    "icon": "🥐",
+    "color": "#e11d48",
+    "description": "Coombe Girls' Year 8 French: My Home & Town (Local Area & Directions), House & Prepositions, Hobbies & Passé Composé, Technology & 3 Tenses, and Fashion, Shopping & Francophone Music",
+    "display_order": 6
+  },
+  "topics": [
+    {
+      "id": "fr-home-town-local-area",
+      "name": "Autumn 1: My Home & Town — Local Area, Modal Verbs & Directions",
+      "summary": "Describing your town vs countryside, modal verb 'pouvoir' (on peut + infinitive), near future plans in town, and giving directions.",
+      "key_points": [
+        "Key places in town: la bibliothèque (library), la piscine (swimming pool), la patinoire (ice rink), le centre commercial (shopping centre), la gare (train station), le commissariat (police station).",
+        "Modal verb 'pouvoir' (to be able to / can) + INFINITIVE: On peut aller au cinéma (One/We can go to the cinema); Je peux jouer au parc (I can play in the park).",
+        "Giving directions: Tournez à gauche (Turn left), Tournez à droite (Turn right), Allez tout droit (Go straight ahead), Prenez la première/deuxième rue à gauche (Take the 1st/2nd street on the left).",
+        "Saying 'to the / at the' with prepositions: au (masculine, e.g. au musée), à la (feminine, e.g. à la piscine), à l' (before a vowel, e.g. à l'église), aux (plural, e.g. aux magasins)."
+      ],
+      "reference_table": [
+        { "term": "On peut + infinitive", "detail": "You/One can... (e.g. On peut faire du shopping / On peut visiter le château)" },
+        { "term": "Directions", "detail": "tout droit (straight on) | à gauche (left) | à droite (right) | traversez le pont (cross the bridge)" },
+        { "term": "au / à la / à l' / aux", "detail": "to/at the: au cinéma (m), à la gare (f), à l'hôpital (vowel), aux magasins (pl)" },
+        { "term": "City vs Countryside", "detail": "en ville (in town) vs à la campagne (in the countryside)" }
+      ],
+      "exam_tip": "Gigi's Tip: After a modal verb like 'on peut' (one can) or 'je veux' (I want), the SECOND verb MUST stay in the full infinitive (-er, -ir, -re), e.g. 'On peut visiter'!",
+      "display_order": 1
+    },
+    {
+      "id": "fr-house-prepositions-negatives",
+      "name": "Autumn 2: My House, Prepositions & Negatives",
+      "summary": "Describing rooms and furniture, prepositions of place, il y a / il n'y a pas de, and present tense negative structures.",
+      "key_points": [
+        "Rooms of the house: la cuisine (kitchen), le salon (living room), la salle à manger (dining room), la chambre (bedroom), la salle de bains (bathroom), le jardin (garden), le sous-sol (basement).",
+        "Prepositions of place: sur (on), sous (under), dans (in), devant (in front of), derrière (behind), entre (between), à côté de (next to), en face de (opposite).",
+        "Describing what there is: Il y a un jardin (There is a garden) → Negative: Il n'y a pas de jardin (There is not a garden — notice 'un/une/des' changes to 'de' after a negative!).",
+        "Negative structures sandwich the conjugated verb: ne...pas (not), ne...jamais (never), ne...plus (no longer), e.g. Je ne range jamais ma chambre (I never tidy my bedroom)."
+      ],
+      "reference_table": [
+        { "term": "Prepositions of Place", "detail": "sur (on) | sous (under) | devant (in front of) | derrière (behind) | à côté de (next to)" },
+        { "term": "Il y a vs Il n'y a pas de", "detail": "There is/are vs There isn't/aren't any (un/une/des → de/d')" },
+        { "term": "Negatives around the verb", "detail": "ne ... pas (not) | ne ... jamais (never) | ne ... rien (nothing)" },
+        { "term": "Home actions (present tense)", "detail": "j'habite (I live), je dors (I sleep), je regarde (I watch), je fais mes devoirs (I do homework)" }
+      ],
+      "exam_tip": "Gigi's Tip: Watch out for the negative rule in your 60-word writing task! 'Il y a une piscine' becomes 'Il n'y a pas DE piscine' (not 'pas une')!",
+      "display_order": 2
+    },
+    {
+      "id": "fr-hobbies-passe-compose",
+      "name": "Spring 1: Hobbies, Free Time & The Passé Composé (Perfect Tense)",
+      "summary": "Sports, music, books, cinema/TV, jouer à/de vs faire de, and forming the Passé Composé with avoir and être.",
+      "key_points": [
+        "With sports/games use 'jouer à' (au/à la/aux): Je joue au netball / au foot. With musical instruments use 'jouer de' (du/de la/des): Je joue du piano / de la guitare. With other activities use 'faire de': Je fais de la natation / du vélo.",
+        "The Passé Composé (Perfect Tense — past completed actions) has TWO parts: 1) Present tense of auxiliary verb AVOIR (j'ai, tu as, il/elle a, nous avons, vous avez, ils/elles ont) or ÊTRE + 2) Past Participle.",
+        "Regular Past Participles: -ER verbs → -é (regarder → regardé, jouer → joué); -IR verbs → -i (finir → fini); -RE verbs → -u (attendre → attendu).",
+        "Key irregular past participles with avoir: fait (did/made), vu (saw), lu (read), bu (drank), pris (took).",
+        "Movement verbs (MRS VANDERTRAMP, notably aller = to go) use ÊTRE as the auxiliary and the past participle agrees with the subject: Je suis allé(e) au cinéma (Malak writes: Je suis allée!)."
+      ],
+      "reference_table": [
+        { "term": "Avoir (Present Auxiliary)", "detail": "j'ai, tu as, il/elle/on a, nous avons, vous avez, ils/elles ont" },
+        { "term": "Regular Past Participles", "detail": "-er → -é (joué) | -ir → -i (choisi) | -re → -u (vendu)" },
+        { "term": "Irregular Past Participles", "detail": "faire → fait | voir → vu | lire → lu | boire → bu | prendre → pris" },
+        { "term": "Aller in Passé Composé (Être)", "detail": "Je suis allé(e), Il est allé, Elle est allée, Nous sommes allé(e)s" }
+      ],
+      "exam_tip": "Gigi's Tip: Since Malak is a girl, whenever she writes 'I went' in French using 'être', she adds an extra '-e' for feminine agreement: 'Je suis allée'!",
+      "display_order": 3
+    },
+    {
+      "id": "fr-technology-three-tenses",
+      "name": "Spring 2: Technology, Pros/Cons & Combining 3 Tenses",
+      "summary": "Talking about phones, social media and online life, pros and cons of technology, subordinating conjunctions, and combining past, present, and near future tenses.",
+      "key_points": [
+        "Key technology vocabulary: mon portable (my mobile phone), les réseaux sociaux (social media), télécharger des chansons (to download songs), envoyer des textos (to send texts), partager des photos (to share photos), en ligne (online).",
+        "Pros and cons of technology: C'est pratique et rapide (It's practical and fast), mais c'est dangereux / addictif (but it's dangerous / addictive); le cyberharcèlement (cyberbullying).",
+        "Combining 3 Tenses (Essential Year 8 Target!): Present (Tous les jours j'utilise... = Every day I use...), Passé Composé (Hier j'ai envoyé... = Yesterday I sent...), Near Future / Futur Proche (Demain je vais regarder... = Tomorrow I am going to watch...).",
+        "Near Future Tense (Futur Proche) = Present tense of ALLER (je vais, tu vas, il/elle va, nous allons, vous allez, ils/elles vont) + INFINITIVE."
+      ],
+      "reference_table": [
+        { "term": "Present Tense Marker", "detail": "Normalement / Tous les jours, je tchatte en ligne (Normally / Every day, I chat online)" },
+        { "term": "Passé Composé (Past) Marker", "detail": "Hier / Le week-end dernier, j'ai téléchargé un film (Yesterday, I downloaded a film)" },
+        { "term": "Futur Proche (Near Future)", "detail": "Demain / Ce soir, je vais jouer aux jeux vidéo (Tomorrow, I am going to play video games)" },
+        { "term": "Connectives & Justifications", "detail": "parce que / car (because), cependant / pourtant (however), bien que (although)" }
+      ],
+      "exam_tip": "Gigi's Tip: Look at the time phrase at the start of the sentence ('Hier' = past, 'Tous les jours' = present, 'Demain' = future) to pick the right tense immediately!",
+      "display_order": 4
+    },
+    {
+      "id": "fr-fashion-shopping-music",
+      "name": "Summer 1 & 2: Fashion, Shopping & Francophone Music",
+      "summary": "Clothes, colours/patterns and adjective agreement, demonstrative adjectives (ce/cet/cette/ces), shopping transactions, and comparatives/superlatives.",
+      "key_points": [
+        "Clothing vocabulary: un jean (jeans), un pull (jumper), un manteau (coat), une robe (dress), une jupe (skirt), une chemise (shirt), des baskets (trainers), des chaussures (shoes).",
+        "Adjective Agreement & Word Order: In French, colour and pattern adjectives go AFTER the noun and agree in gender and number (e.g. une jupe bleue, des robes vertes, des baskets blanches). Note: marron and orange are INVARIABLE (never change!).",
+        "Demonstrative Adjectives ('this / these'): ce (masculine singular, e.g. ce pull), cet (masculine singular before vowel/silent h, e.g. cet imperméable), cette (feminine singular, e.g. cette robe), ces (any plural, e.g. ces chaussures).",
+        "Comparatives: plus + adjective + que (more ... than), moins + adjective + que (less ... than), aussi + adjective + que (as ... as). Superlative: le/la/les plus ... (the most ...)."
+      ],
+      "reference_table": [
+        { "term": "Adjective Agreement Rules", "detail": "Masc: vert | Fem (+e): verte | Masc Pl (+s): verts | Fem Pl (+es): vertes (blanche for blanc)" },
+        { "term": "Invariable Colours", "detail": "marron (brown) and orange NEVER add -e or -s (e.g. des chaussures marron)" },
+        { "term": "This / These (ce, cet, cette, ces)", "detail": "ce pantalon (m) | cet anorak (m vowel) | cette jupe (f) | ces bottes (pl)" },
+        { "term": "Comparatives", "detail": "plus cher que (more expensive than) | moins joli que (less pretty than)" }
+      ],
+      "exam_tip": "Gigi's Tip: Remember that 'marron' and 'orange' come from nouns (chestnut and orange fruit), so they NEVER add an -e or -s even when describing plural feminine clothes!",
+      "display_order": 5
+    }
+  ],
+  "questions": [
+    {
+      "id": "fr-ht-q1",
+      "topic_id": "fr-home-town-local-area",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "How do you say 'One can go to the swimming pool' in French using the modal verb 'pouvoir'?",
+      "options": [
+        "On peut aller à la piscine",
+        "On peut vais à la piscine",
+        "On pouvez aller au piscine",
+        "Je suis allé à la piscine"
+      ],
+      "answer": "On peut aller à la piscine",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "After 'on peut' (one can), the second verb must be in the infinitive ('aller'), and 'piscine' is feminine ('à la piscine').",
+      "explanation": "'On peut' + infinitive 'aller' + 'à la piscine' = 'One/You can go to the swimming pool'."
+    },
+    {
+      "id": "fr-ht-q2",
+      "topic_id": "fr-home-town-local-area",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "Translate into English: 'Allez tout droit et tournez à gauche.'",
+      "options": [],
+      "answer": "Go straight ahead and turn left",
+      "accepted_answers": [
+        "go straight ahead and turn left",
+        "go straight on and turn left",
+        "go straight and turn left",
+        "go straight ahead and turn to the left"
+      ],
+      "required_keywords": ["straight", "left"],
+      "key_point": "'Allez tout droit' = Go straight ahead/on; 'tournez à gauche' = turn left ('à droite' = right).",
+      "explanation": "'Allez tout droit' means 'Go straight ahead/on' and 'tournez à gauche' means 'turn left'."
+    },
+    {
+      "id": "fr-ht-q3",
+      "topic_id": "fr-home-town-local-area",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "Which row correctly matches the French places in town with their English meanings?",
+      "options": [
+        "la bibliothèque = the library | la patinoire = the ice rink | la gare = the train station",
+        "la bibliothèque = the bookshop | la patinoire = the swimming pool | la gare = the bus stop",
+        "la bibliothèque = the town hall | la patinoire = the bowling alley | la gare = the airport",
+        "la bibliothèque = the pharmacy | la patinoire = the sports stadium | la gare = the castle"
+      ],
+      "answer": "la bibliothèque = the library | la patinoire = the ice rink | la gare = the train station",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Watch out for the false friend: 'la bibliothèque' is the library (where you borrow books), whereas 'la librairie' is the bookshop!",
+      "explanation": "la bibliothèque = library, la patinoire = ice rink, and la gare = train station."
+    },
+    {
+      "id": "fr-ht-q4",
+      "topic_id": "fr-home-town-local-area",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "How do you say 'to the / at the' in French before a masculine noun ('le centre commercial'), a feminine noun ('la gare'), and a plural noun ('les magasins')?",
+      "options": [
+        "au centre commercial (masculine), à la gare (feminine), aux magasins (plural)",
+        "à le centre commercial (masculine), au gare (feminine), à les magasins (plural)",
+        "du centre commercial (masculine), de la gare (feminine), des magasins (plural)",
+        "en centre commercial (masculine), dans la gare (feminine), sur magasins (plural)"
+      ],
+      "answer": "au centre commercial (masculine), à la gare (feminine), aux magasins (plural)",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "In French, 'à + le' contracts to 'au', 'à + la' stays 'à la' (or 'à l'' before a vowel), and 'à + les' contracts to 'aux'.",
+      "explanation": "Never write 'à le' or 'à les' in French — they always contract to 'au' and 'aux'!"
+    },
+    {
+      "id": "fr-ht-q5",
+      "topic_id": "fr-home-town-local-area",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "How do you say 'in the countryside' in French (as opposed to 'en ville' = in town)?",
+      "options": [],
+      "answer": "à la campagne",
+      "accepted_answers": ["à la campagne", "a la campagne", "la campagne"],
+      "required_keywords": ["campagne"],
+      "key_point": "'en ville' = in town; 'à la campagne' = in the countryside; 'au bord de la mer' = at the seaside.",
+      "explanation": "'J'habite à la campagne' means 'I live in the countryside'."
+    },
+    {
+      "id": "fr-ht-q6",
+      "topic_id": "fr-home-town-local-area",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "Translate into English: 'Prenez la première rue à droite.'",
+      "options": [],
+      "answer": "Take the first street on the right",
+      "accepted_answers": [
+        "take the first street on the right",
+        "take the first road on the right",
+        "take the 1st street on the right",
+        "take the first turning on the right"
+      ],
+      "required_keywords": ["first", "right"],
+      "key_point": "'Prenez' = Take; 'la première rue' = the first street ('la deuxième rue' = the second street); 'à droite' = on the right.",
+      "explanation": "'Prenez la première rue à droite' is a key direction phrase meaning 'Take the first street on the right'."
+    },
+    {
+      "id": "fr-hp-q1",
+      "topic_id": "fr-house-prepositions-negatives",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Which sentence correctly changes 'Il y a un jardin' (There is a garden) into the negative ('There is not a garden')?",
+      "options": [
+        "Il n'y a pas de jardin",
+        "Il n'y a pas un jardin",
+        "Il ne pas y a de jardin",
+        "Il y a ne pas jardin"
+      ],
+      "answer": "Il n'y a pas de jardin",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "In a negative sentence ('Il n'y a pas...'), 'un / une / des' always changes to 'de' (or d' before a vowel).",
+      "explanation": "'Il y a un...' becomes 'Il n'y a pas de...' in the negative."
+    },
+    {
+      "id": "fr-hp-q2",
+      "topic_id": "fr-house-prepositions-negatives",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "What does the French preposition 'derrière' mean in English (as in 'Le jardin est derrière la maison')?",
+      "options": [],
+      "answer": "Behind",
+      "accepted_answers": ["behind", "at the back of"],
+      "required_keywords": ["behind"],
+      "key_point": "'devant' = in front of; 'derrière' = behind; 'sous' = under; 'sur' = on.",
+      "explanation": "'Le jardin est derrière la maison' means 'The garden is behind the house'."
+    },
+    {
+      "id": "fr-hp-q3",
+      "topic_id": "fr-house-prepositions-negatives",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "Which option accurately translates the rooms 'la cuisine', 'le salon', 'la salle à manger', and 'la salle de bains'?",
+      "options": [
+        "la cuisine = kitchen | le salon = living room | la salle à manger = dining room | la salle de bains = bathroom",
+        "la cuisine = bedroom | le salon = bathroom | la salle à manger = attic | la salle de bains = dining room",
+        "la cuisine = basement | le salon = kitchen | la salle à manger = garden | la salle de bains = living room",
+        "la cuisine = dining room | le salon = study | la salle à manger = kitchen | la salle de bains = hallway"
+      ],
+      "answer": "la cuisine = kitchen | le salon = living room | la salle à manger = dining room | la salle de bains = bathroom",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Core rooms: la cuisine (kitchen), le salon (living room), la salle à manger (dining room), la salle de bains (bathroom), la chambre (bedroom).",
+      "explanation": "'Manger' means 'to eat', so 'la salle à manger' is the dining room, and 'bains' relates to bath ('la salle de bains' = bathroom)."
+    },
+    {
+      "id": "fr-hp-q4",
+      "topic_id": "fr-house-prepositions-negatives",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "Translate into English: 'Dans ma chambre, il y a un lit, une armoire et un bureau.'",
+      "options": [],
+      "answer": "In my bedroom, there is a bed, a wardrobe and a desk",
+      "accepted_answers": [
+        "in my bedroom, there is a bed, a wardrobe and a desk",
+        "in my bedroom there is a bed, a wardrobe and a desk",
+        "in my room, there is a bed, a wardrobe and a desk",
+        "in my room there is a bed, a wardrobe and a desk",
+        "in my bedroom, there is a bed, a wardrobe, and a desk"
+      ],
+      "required_keywords": ["bed", "wardrobe", "desk"],
+      "key_point": "Bedroom furniture: un lit (a bed), une armoire (a wardrobe), un bureau (a desk), une chaise (a chair), une lampe (a lamp), un tapis (a rug).",
+      "explanation": "'Dans ma chambre' = In my bedroom; 'il y a' = there is; 'un lit, une armoire et un bureau' = a bed, a wardrobe and a desk."
+    },
+    {
+      "id": "fr-hp-q5",
+      "topic_id": "fr-house-prepositions-negatives",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "How do you say 'The desk is next to the bed and opposite the window' in French (remember: 'le lit' is masculine and 'la fenêtre' is feminine)?",
+      "options": [
+        "Le bureau est à côté du lit et en face de la fenêtre",
+        "Le bureau est sous le lit et derrière de la fenêtre",
+        "Le bureau est à côté de le lit et entre la fenêtre",
+        "Le bureau est devant du lit et sur de la fenêtre"
+      ],
+      "answer": "Le bureau est à côté du lit et en face de la fenêtre",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "'à côté de' = next to, and 'en face de' = opposite. Before masculine 'le lit', 'de + le' contracts to 'du' ('à côté du lit')!",
+      "explanation": "Compound prepositions ending in 'de' (à côté de, en face de, près de) contract with 'le' to form 'du' ('à côté du lit') and stay 'de la' for feminine ('en face de la fenêtre')."
+    },
+    {
+      "id": "fr-hp-q6",
+      "topic_id": "fr-house-prepositions-negatives",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "How do you say 'under the table' in French (using 'sous' or 'sur')?",
+      "options": [],
+      "answer": "sous la table",
+      "accepted_answers": ["sous la table"],
+      "required_keywords": ["sous", "table"],
+      "key_point": "'sous' = under ('sous la table' = under the table), whereas 'sur' = on ('sur la table' = on the table).",
+      "explanation": "Don't mix up 'sur' (on) and 'sous' (under): 'sous la table' means 'under the table'."
+    },
+    {
+      "id": "fr-hp-q7",
+      "topic_id": "fr-house-prepositions-negatives",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Where do negative words like 'ne ... pas' (not) and 'ne ... jamais' (never) go in a present-tense French sentence, and which sentence correctly says 'I never tidy my bedroom'?",
+      "options": [
+        "They sandwich the conjugated verb: 'Je ne range jamais ma chambre'",
+        "They go right at the end of the sentence: 'Je range ma chambre ne jamais'",
+        "They go before the subject pronoun: 'Ne jamais je range ma chambre'",
+        "They sandwich the noun at the end: 'Je range ne ma chambre jamais'"
+      ],
+      "answer": "They sandwich the conjugated verb: 'Je ne range jamais ma chambre'",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "In French, negative pairs ('ne...pas', 'ne...jamais', 'ne...plus') form a sandwich around the conjugated verb ('ne range jamais').",
+      "explanation": "'ne' goes immediately before the verb ('range') and 'pas' or 'jamais' goes immediately after the verb."
+    },
+    {
+      "id": "fr-hp-q8",
+      "topic_id": "fr-house-prepositions-negatives",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "Translate into French: 'I live in a house' (using the verb 'habiter' and 'une maison').",
+      "options": [],
+      "answer": "J'habite dans une maison",
+      "accepted_answers": [
+        "j'habite dans une maison",
+        "jhabite dans une maison"
+      ],
+      "required_keywords": ["habite", "maison"],
+      "key_point": "Because 'habiter' starts with a silent 'h', 'Je + habite' contracts to 'J'habite' ('J'habite dans une maison' / 'J'habite dans un appartement').",
+      "explanation": "Always elide 'je' to 'j'' before silent 'h': 'J'habite dans une maison'."
+    },
+    {
+      "id": "fr-hp-q9",
+      "topic_id": "fr-house-prepositions-negatives",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Which sentence uses the irregular present-tense verbs 'faire' (to do/make) and 'prendre' (to take/have) accurately to describe daily routines at home?",
+      "options": [
+        "Je fais mes devoirs dans ma chambre et nous prenons le dîner dans la salle à manger",
+        "Je faire mes devoirs dans ma chambre et nous prendre le dîner dans la salle à manger",
+        "Je fait mes devoirs dans ma chambre et nous prenez le dîner dans la salle à manger",
+        "Je faisons mes devoirs dans ma chambre et nous prennent le dîner dans la salle à manger"
+      ],
+      "answer": "Je fais mes devoirs dans ma chambre et nous prenons le dîner dans la salle à manger",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Present tense of 'faire': je fais, tu fais, il/elle fait, nous faisons, vous faites, ils font. Present tense of 'prendre': je prends, tu prends, il/elle prend, nous prenons, vous prenez, ils prennent.",
+      "explanation": "For 'je', faire → 'je fais'; for 'nous', prendre → 'nous prenons'."
+    },
+    {
+      "id": "fr-hp-q10",
+      "topic_id": "fr-house-prepositions-negatives",
+      "type": "non_mcq",
+      "difficulty": "challenge",
+      "prompt": "Rewrite 'Il y a une piscine' (There is a swimming pool) in the negative in French ('There is not a swimming pool').",
+      "options": [],
+      "answer": "Il n'y a pas de piscine",
+      "accepted_answers": [
+        "il n'y a pas de piscine",
+        "il ny a pas de piscine"
+      ],
+      "required_keywords": ["pas", "de", "piscine"],
+      "key_point": "After 'Il n'y a pas', both 'un', 'une', and 'des' change to 'de' (or d' before a vowel): 'Il n'y a pas de piscine'.",
+      "explanation": "Even though 'piscine' is feminine ('une piscine'), in the negative it becomes 'pas de piscine'!"
+    },
+    {
+      "id": "fr-hp-q11",
+      "topic_id": "fr-house-prepositions-negatives",
+      "type": "mcq",
+      "difficulty": "challenge",
+      "prompt": "In your Autumn 2 60-word writing assessment on 'Ma Maison', which sentence combines a preposition of place, a negative structure, and a justified opinion with 100% grammatical accuracy?",
+      "options": [
+        "Dans ma chambre, mon lit est entre l'armoire et le bureau, mais il n'y a pas de télévision parce que je préfère lire.",
+        "Dans ma chambre, mon lit est entre l'armoire et le bureau, mais il n'y a pas une télévision parce que je préférer lire.",
+        "Sur ma chambre, ma lit est à côté de le bureau, mais je ne pas regarde la télévision parce que c'est très ennuyeux.",
+        "Dans mon chambre, le lit est devant de la fenêtre, mais il y a ne pas de télévision car j'aime écouter de la musique."
+      ],
+      "answer": "Dans ma chambre, mon lit est entre l'armoire et le bureau, mais il n'y a pas de télévision parce que je préfère lire.",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Top-band Year 8 French writing combines prepositions ('entre l'armoire et le bureau'), accurate negatives ('il n'y a pas de...'), and justified opinions ('parce que je préfère + infinitive').",
+      "explanation": "Notice how 'pas de télévision' uses 'de' after the negative and 'je préfère lire' keeps the second verb ('lire') in the infinitive."
+    },
+    {
+      "id": "fr-hob-q1",
+      "topic_id": "fr-hobbies-passe-compose",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Which sentence correctly says 'Yesterday I played basketball' in the Passé Composé?",
+      "options": [
+        "Hier, j'ai joué au basket",
+        "Hier, je joue au basket",
+        "Hier, je vais jouer au basket",
+        "Hier, je suis joué au basket"
+      ],
+      "answer": "Hier, j'ai joué au basket",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "'Jouer' uses the auxiliary verb 'avoir' (j'ai) + past participle 'joué'.",
+      "explanation": "In the Passé Composé, 'I played' is formed with 'j'ai' (present of avoir) + 'joué' (past participle of jouer)."
+    },
+    {
+      "id": "fr-hob-q2",
+      "topic_id": "fr-hobbies-passe-compose",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "What is the irregular past participle of the verb 'faire' (as in 'Hier, j'ai ___ de la natation')?",
+      "options": ["fait", "fais", "fairé", "faisu"],
+      "answer": "fait",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "The irregular past participle of 'faire' is 'fait' → J'ai fait (I did / I made).",
+      "explanation": "'Faire' has the irregular past participle 'fait', so 'J'ai fait de la natation' means 'I went swimming / did swimming'."
+    },
+    {
+      "id": "fr-hob-q3",
+      "topic_id": "fr-hobbies-passe-compose",
+      "type": "non_mcq",
+      "difficulty": "challenge",
+      "prompt": "Complete the sentence in the Passé Composé for Malak (feminine subject): 'Samedi dernier, je suis ______ au cinéma avec mes amies.' (Write the past participle of 'aller').",
+      "options": [],
+      "answer": "allée",
+      "accepted_answers": ["allée", "allé", "allee"],
+      "required_keywords": [],
+      "key_point": "Because 'aller' takes 'être' in the Passé Composé, a female speaker adds an extra '-e': 'Je suis allée'.",
+      "explanation": "Verbs using 'être' in the perfect tense agree with the subject in gender and number, so Malak writes 'allée'."
+    },
+    {
+      "id": "fr-tech-q1",
+      "topic_id": "fr-technology-three-tenses",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Which sentence is in the Near Future tense (le futur proche)?",
+      "options": [
+        "Ce soir, je vais télécharger un film",
+        "Hier soir, j'ai téléchargé un film",
+        "Tous les soirs, je télécharge un film",
+        "J'aime télécharger des films"
+      ],
+      "answer": "Ce soir, je vais télécharger un film",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Near Future (Futur Proche) = present tense of 'aller' (je vais) + infinitive ('télécharger').",
+      "explanation": "'Je vais télécharger' means 'I am going to download' (near future tense)."
+    },
+    {
+      "id": "fr-tech-q2",
+      "topic_id": "fr-technology-three-tenses",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "Translate into English: 'J'utilise mon portable pour envoyer des textos et partager des photos.'",
+      "options": [],
+      "answer": "I use my mobile phone to send texts and share photos",
+      "accepted_answers": [
+        "i use my mobile phone to send texts and share photos",
+        "i use my phone to send texts and share photos",
+        "i use my mobile to send texts and share photos",
+        "i use my mobile to send text messages and share photos",
+        "i use my mobile phone to send text messages and share photos",
+        "i use my phone to send text messages and share photos"
+      ],
+      "required_keywords": ["phone", "send", "photos"],
+      "key_point": "'mon portable' = my mobile phone; 'envoyer des textos' = to send texts; 'partager des photos' = to share photos.",
+      "explanation": "'pour' + infinitive means 'in order to / to': 'to send texts and share photos'."
+    },
+    {
+      "id": "fr-fash-q1",
+      "topic_id": "fr-fashion-shopping-music",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Which phrase correctly translates 'a white dress and brown shoes' with accurate French adjective agreement?",
+      "options": [
+        "une robe blanche et des chaussures marron",
+        "une blanche robe et des chaussures marrons",
+        "une robe blanc et des chaussures marrones",
+        "un robe blanche et des chaussure marron"
+      ],
+      "answer": "une robe blanche et des chaussures marron",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "'Blanc' becomes 'blanche' for feminine singular ('une robe blanche'), while 'marron' is invariable and never adds -s!",
+      "explanation": "Colour adjectives follow the noun; 'blanc' → 'blanche' (f), and 'marron' is invariable so it stays 'marron'."
+    },
+    {
+      "id": "fr-fash-q2",
+      "topic_id": "fr-fashion-shopping-music",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Which demonstrative adjective ('this') completes the phrase: '____ jupe est plus jolie que ce jean' (remember 'jupe' is feminine singular)?",
+      "options": ["Cette", "Ce", "Cet", "Ces"],
+      "answer": "Cette",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Demonstrative adjectives: ce (m), cet (m before vowel), cette (f), ces (pl). Since 'jupe' is feminine, use 'Cette'.",
+      "explanation": "'La jupe' is feminine singular, so 'this skirt' is 'cette jupe'."
+    },
+    {
+      "id": "fr-fash-q3",
+      "topic_id": "fr-fashion-shopping-music",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "Translate into French: 'more expensive than' (using the adjective 'cher').",
+      "options": [],
+      "answer": "plus cher que",
+      "accepted_answers": ["plus cher que", "plus chère que", "plus chere que"],
+      "required_keywords": ["plus", "cher", "que"],
+      "key_point": "Comparative 'more ... than' = plus + adjective + que (e.g. plus cher que).",
+      "explanation": "To compare two items with 'more ... than', wrap the adjective in 'plus ... que': 'plus cher que'."
+    }
+  ]
+}

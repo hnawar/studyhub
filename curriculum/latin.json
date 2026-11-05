@@ -1,0 +1,1097 @@
+{
+  "subject": {
+    "id": "latin",
+    "name": "Latin",
+    "icon": "🏛️",
+    "color": "#9333ea",
+    "description": "Coombe Girls' Year 8 Latin (CLC Book II & Year 7 Recall): Infinitives, Irregular Verbs & Boudica, Relative Clauses & Cogidubnus, Pluperfect & Fishbourne, Genitive Case & Alexandria, plus Year 7 Recall of Verb Sum, the Dative Case & Roman Baths",
+    "display_order": 7
+  },
+  "topics": [
+    {
+      "id": "lat-britain-boudica-irregulars",
+      "name": "Autumn 1: Infinitives, Irregular Verbs (volo, nolo, possum), Adjectives & Boudica",
+      "summary": "Present infinitives (-are, -ere, -ire), conjugating volo/nolo/possum, adjective agreement, Celtic vs Roman Britain, Claudius's AD 43 invasion, and Boudica's rebellion.",
+      "key_points": [
+        "An infinitive is the 'to ___' form of a verb ending in -āre (1st conj., e.g. laborāre = to work, pugnāre = to fight), -ēre/-ere (2nd/3rd conj., e.g. manēre = to stay, fugere = to flee), or -īre (4th conj., e.g. audīre = to hear, dormīre = to sleep).",
+        "Three vital irregular verbs take an infinitive: VOLO = I want (volo, vis, vult, volumus, vultis, volunt); NOLO = I do not want (nolo, non vis, non vult, nolumus, non vultis, nolunt); POSSUM = I am able / can (possum, potes, potest, possumus, potestis, possunt).",
+        "Adjectives must agree with the noun they describe in CASE, NUMBER, and GENDER (e.g. servus bonus = the good slave [nom sg]; villam magnam = the big house [acc sg]; servi fessi = the tired slaves [nom pl]).",
+        "Life in Roman Britain: Before the Romans, Celtic Britons lived in circular wattle-and-daub roundhouses with conical thatched roofs and farmed the land in tribes (such as the Cantiaci and Iceni). Wealthy Romans (like Salvius) built rectangular stone villas with tiled roofs, mosaics, bath suites, and hypocaust heating, and exploited British silver, iron, and gold mines.",
+        "Claudius & Boudica: Emperor Claudius invaded Britain in AD 43. In AD 60/61, Boudica, Queen of the Iceni tribe, led a major rebellion after Roman mistreatment following her husband Prasutagus's death—burning Camulodunum (Colchester), Londinium (London), and Verulamium (St Albans) before being defeated by Roman governor Suetonius Paulinus."
+      ],
+      "reference_table": [
+        { "term": "possum (I can / am able)", "detail": "possum, potes, potest, possumus, potestis, possunt (+ infinitive)" },
+        { "term": "volo (I want)", "detail": "volo, vis, vult, volumus, vultis, volunt (+ infinitive)" },
+        { "term": "nolo (I do not want)", "detail": "nolo, non vis, non vult, nolumus, non vultis, nolunt (+ infinitive)" },
+        { "term": "Celtic Roundhouse vs Roman Villa", "detail": "Roundhouse = circular wattle-and-daub & thatch | Villa = rectangular stone, tiles, mosaics, hypocaust" },
+        { "term": "Roman Britain Key Dates", "detail": "AD 43: Invasion under Emperor Claudius | AD 60/61: Queen Boudica's Iceni revolt" }
+      ],
+      "exam_tip": "Gigi's Tip: Look for the '-re' ending to spot a Latin infinitive ('to ___') right next to forms of possum, volo, or nolo (e.g. 'dormīre potest' = 'he/she is able to sleep')!",
+      "display_order": 1
+    },
+    {
+      "id": "lat-relative-clauses-cogidubnus",
+      "name": "Autumn 2: Relative Clauses, Imperfect Irregulars & King Cogidubnus",
+      "summary": "Relative pronouns (qui, quae, quod — who/which) and antecedents, imperfect tense of possum/volo/nolo/sum, and client King Tiberius Claudius Cogidubnus.",
+      "key_points": [
+        "A relative clause describes a preceding noun (called the ANTECEDENT) and starts with a part of QUI, QUAE, QUOD ('who, which, that').",
+        "The relative pronoun agrees with its antecedent noun in NUMBER and GENDER, but its CASE comes from its job inside the relative clause: Nominative (subject of clause) = qui (masc sg/pl), quae (fem sg/pl), quod (neuter sg); Accusative (object of clause) = quem (masc sg), quam (fem sg), quod (neuter sg).",
+        "Examples: 'ancilla, QUAE laborabat' = the slave-girl, WHO was working (nominative subject); 'mercator, QUEM vidi' = the merchant, WHOM I saw (accusative object); 'donum, QUOD rex dedit' = the gift, WHICH the king gave (neuter).",
+        "Imperfect tense of irregular verbs: poteram, poteras, poterat, poteramus, poteratis, poterant (I/you/he was able / could); volebam, volebas, volebat... (wanted / was wanting); nolebam, nolebas, nolebat... (did not want); eram, eras, erat, eramus, eratis, erant (was/were).",
+        "King Tiberius Claudius Cogidubnus was a Roman 'client king' of the Regnenses tribe in southern Britain (around Chichester / Noviomagus) who cooperated loyally with Rome, received Roman citizenship, hosted Roman-style games, and authorised a famous stone temple inscription dedicated to Neptune and Minerva."
+      ],
+      "reference_table": [
+        { "term": "qui, quae, quod (Nominative)", "detail": "who / which (Subject of relative clause: Masc = qui, Fem = quae, Neut = quod)" },
+        { "term": "quem, quam, quod (Accusative)", "detail": "whom / which (Object of relative clause: Masc = quem, Fem = quam, Neut = quod)" },
+        { "term": "Imperfect of possum / volo / nolo", "detail": "poteram, poteras, poterat... (was able) | volebam... (wanted) | nolebam... (did not want)" },
+        { "term": "Imperfect of sum (to be)", "detail": "eram (I was), eras (you were), erat (he/she was), eramus (we were), eratis, erant (they were)" },
+        { "term": "Client King Cogidubnus", "detail": "Pro-Roman ruler of the Regnenses; Chichester inscription to Neptune & Minerva" }
+      ],
+      "exam_tip": "Gigi's Tip: Spot 'poterat' vs 'potest' carefully! 'potest' = he/she IS able (present), whereas 'poterat' (with -era-) = he/she WAS able (imperfect)!",
+      "display_order": 2
+    },
+    {
+      "id": "lat-pluperfect-tenses-fishbourne",
+      "name": "Spring 1: The Pluperfect Tense, All Tenses Recap & Fishbourne Palace",
+      "summary": "Recognising and translating the Pluperfect tense ('had ___ed'), distinguishing all four tenses (Present, Imperfect, Perfect, Pluperfect), and Fishbourne Roman Palace.",
+      "key_points": [
+        "The Pluperfect Tense means 'HAD ___ed' (an action completed even further back in the past) and is formed using the perfect stem + -eram, -eras, -erat, -eramus, -eratis, -erant.",
+        "Four Latin Tenses Master Summary: Present = 'is ___ing / ___s' (-o, -s, -t, -mus, -tis, -nt); Imperfect = 'was/were ___ing' (-bam, -bas, -bat, -bamus, -batis, -bant); Perfect = '___ed / has ___ed' (-i, -isti, -it, -imus, -istis, -erunt); Pluperfect = 'HAD ___ed' (-eram, -eras, -erat, -eramus, -eratis, -erant).",
+        "Fishbourne Palace (near Chichester in West Sussex) was the largest Roman residence in Britain (likely built for King Cogidubnus), featuring hypocaust underfloor heating, formal gardens, bath suites, and famous mosaics (such as Cupid on a Dolphin)."
+      ],
+      "reference_table": [
+        { "term": "Present Tense (portat)", "detail": "he/she carries, is carrying (-o/-m, -s, -t, -mus, -tis, -nt)" },
+        { "term": "Imperfect Tense (portabat)", "detail": "he/she was carrying (-bam, -bas, -bat, -bamus, -batis, -bant)" },
+        { "term": "Perfect Tense (portavit)", "detail": "he/she carried, has carried (-i, -isti, -it, -imus, -istis, -erunt)" },
+        { "term": "Pluperfect Tense (portaverat)", "detail": "he/she HAD carried (-eram, -eras, -erat, -eramus, -eratis, -erant)" }
+      ],
+      "exam_tip": "Gigi's Tip: Always translate '-era-' in the pluperfect with the magic English word 'HAD' (e.g. 'laboraverat' = 'he/she HAD worked', 'laboraverant' = 'they HAD worked')!",
+      "display_order": 3
+    },
+    {
+      "id": "lat-genitive-all-cases",
+      "name": "Spring 2: The Genitive Case & All Cases Revision (Nom, Acc, Gen, Dat)",
+      "summary": "The Genitive case ('of' / possession) across 1st, 2nd, and 3rd declensions, and full revision of Nominative, Accusative, Genitive, and Dative.",
+      "key_points": [
+        "The Genitive case shows possession and is translated with 'OF' or an apostrophe-'s (e.g. villa domini = the house OF the master / the master's house).",
+        "Genitive Singular endings: 1st declension = -ae (puellae = of the girl); 2nd declension = -i (servi = of the slave); 3rd declension = -is (regis = of the king, mercatoris = of the merchant).",
+        "Genitive Plural endings: 1st declension = -ārum (puellarum = of the girls); 2nd declension = -ōrum (servorum = of the slaves); 3rd declension = -um / -ium (regum = of the kings, civium = of the citizens).",
+        "Full Case Summary: Nominative = Subject; Accusative = Object (or after prepositions like ad, in, per); Genitive = 'of' (possession); Dative = 'to' or 'for' (indirect object, or after verbs like do, ostendo, trado, credo, faveo, placet)."
+      ],
+      "reference_table": [
+        { "term": "1st Declension (puella)", "detail": "Nom: puella / puellae | Acc: puellam / puellas | Gen: puellae / puellarum | Dat: puellae / puellis" },
+        { "term": "2nd Declension (servus)", "detail": "Nom: servus / servi | Acc: servum / servos | Gen: servi / servorum | Dat: servo / servis" },
+        { "term": "3rd Declension (rex / mercator)", "detail": "Nom: rex / reges | Acc: regem / reges | Gen: regis / regum | Dat: regi / regibus" },
+        { "term": "Case Jobs", "detail": "Nom = Subject | Acc = Object | Gen = 'of' | Dat = 'to / for'" }
+      ],
+      "exam_tip": "Gigi's Tip: Look out for '-arum' and '-orum' — they ALWAYS mean Genitive Plural ('of the ___s')!",
+      "display_order": 4
+    },
+    {
+      "id": "lat-alexandria-gender-mythology",
+      "name": "Summer 1 & 2: Roman Alexandria, Gender Agreement & Classical Mythology",
+      "summary": "Masculine, feminine and neuter noun-adjective agreement, life and glassmaking in Alexandria, the Pharos lighthouse, and translation skills.",
+      "key_points": [
+        "Every Latin noun has a grammatical GENDER: Masculine (mostly 2nd declension -us/-er, plus 3rd decl. like rex), Feminine (mostly 1st declension -a, plus 3rd decl. like mater/urbs), or Neuter.",
+        "Wait — tricky masculine 1st declension jobs! Words for jobs ending in -a like agricola (farmer), nauta (sailor), and pirata (pirate) are MASCULINE, so they take masculine adjectives (e.g. agricola bonus = the good farmer).",
+        "Alexandria in Egypt was one of the greatest cities of the Roman Empire, famous for the Pharos (one of the Seven Wonders of the Ancient World — a giant lighthouse), the Great Library/Mouseion, multicultural trade, and luxury glassmaking.",
+        "In exam translations, always check the verb ending FIRST to find the person/tense, then check the Nominative (subject) and Accusative (object) — don't just translate in English word order!"
+      ],
+      "reference_table": [
+        { "term": "1st Declension Masculine Job Nouns (PAIN)", "detail": "poeta (poet), agricola (farmer), incola (inhabitant), nauta (sailor) — all Masculine!" },
+        { "term": "The Pharos of Alexandria", "detail": "Giant lighthouse built on Pharos island in Alexandria's harbour (one of the 7 Wonders)" },
+        { "term": "Alexandrian Glassmaking", "detail": "Famous luxury export using natron, silica sand, and skilled glassblowing" },
+        { "term": "Core CLC Book II Vocab", "detail": "rex (king), aula (palace), donum (gift), hostis (enemy), mare (sea), urbs (city), vita (life)" }
+      ],
+      "exam_tip": "Gigi's Tip: Remember the acronym PAIN for masculine 1st-declension nouns ending in -a: Poeta, Agricola, Incola, Nauta!",
+      "display_order": 5
+    },
+    {
+      "id": "lat-y7-verb-sum",
+      "name": "Year 7 Recap: The Irregular Verb 'sum' (to be) & Predicate Nominative",
+      "summary": "Conjugating 'sum' in the Present (sum, es, est...), Imperfect (eram, eras, erat...), and Perfect (fui, fuisti, fuit...) tenses, translating accurately, and using the predicate nominative instead of an accusative object.",
+      "key_points": [
+        "The irregular verb 'sum' (to be) is one of the most common verbs in Latin: PRESENT = sum (I am), es (you are), est (he/she/it is), sumus (we are), estis (you [pl] are), sunt (they are).",
+        "IMPERFECT tense of sum ('was / were'): eram (I was), eras (you were), erat (he/she/it was), eramus (we were), eratis (you [pl] were), erant (they were).",
+        "PERFECT tense of sum ('was / has been'): fui (I was/have been), fuisti (you were), fuit (he/she/it was), fuimus (we were), fuistis (you were), fuerunt (they were).",
+        "CRITICAL SYNTAX RULE: 'sum' is a linking/copular verb, NOT an action verb. It NEVER takes an accusative object! Instead, the noun or adjective after 'sum' stays in the NOMINATIVE case (called the Predicate Nominative or Complement): e.g. 'Metella est mater' (both nominative singular); 'Pompeiani erant laeti' (both nominative plural).",
+        "Compound verbs of sum: 'adsum' = I am present / here (adest = is present; adsunt = are present); 'absum' = I am absent / away (aberat = was away; aberant = were away)."
+      ],
+      "reference_table": [
+        { "term": "Present (I am / they are)", "detail": "sum (I am), es (you are), est (he/she is) | sumus (we are), estis (you pl are), sunt (they are)" },
+        { "term": "Imperfect (I was / they were)", "detail": "eram (I was), eras (you were), erat (he/she was) | eramus (we were), eratis, erant (they were)" },
+        { "term": "Perfect (I have been / was)", "detail": "fui (I was), fuisti (you were), fuit (he/she was) | fuimus (we were), fuistis, fuerunt (they were)" },
+        { "term": "Predicate Nominative Rule", "detail": "Nouns and adjectives after 'sum' remain in the Nominative case (never Accusative!)" },
+        { "term": "adsum & absum", "detail": "adest / adsunt = is/are present | aberat / aberant = was/were absent" }
+      ],
+      "exam_tip": "Gigi's Tip: Never look for an accusative ending (-m or -s) after 'est' or 'erat'! Because 'sum' is like an equals sign (=), both sides of the sentence are always Nominative (e.g. 'Grumio erat coquus' — both are nominative)!",
+      "display_order": 6
+    },
+    {
+      "id": "lat-y7-dative-case",
+      "name": "Year 7 Recap: The Dative Case (Indirect Object & Endings)",
+      "summary": "Identifying and translating the Dative case ('to' or 'for'), endings across 1st (-ae/-is), 2nd (-o/-is), and 3rd (-i/-ibus) declensions, and key verbs taking a dative object.",
+      "key_points": [
+        "The Dative case is used for the INDIRECT OBJECT — the person or thing to or for whom something is given, shown, said, or done (translate with 'to' or 'for').",
+        "Dative Singular endings: 1st Declension = -ae (puellae = to/for the girl); 2nd Declension = -o (servo = to/for the slave, amico = to/for the friend); 3rd Declension = -i (mercatori = to/for the merchant, civi = to/for the citizen).",
+        "Dative Plural endings: 1st & 2nd Declension = -is (puellis = to the girls, servis = to the slaves, amicis = to the friends); 3rd Declension = -ibus (mercatoribus = to the merchants, civibus = to the citizens, leonibus = to the lions).",
+        "Verbs that naturally take the dative: 'dare' (dedit = gave [to]), 'tradere' (tradidit = handed over [to]), 'ostendere' (ostendit = showed [to]), 'respondere' (respondit = replied [to]), and 'dicere' (dixit = said [to]).",
+        "Special Latin verbs taking a DATIVE where English uses a direct object: 'credere' (credo + dat = I trust/believe someone); 'favere' (faveo + dat = I support someone); 'placēre' (placet + dat = it pleases someone / someone likes: 'placet mihi' = I like); 'persuadēre' (persuadeo + dat = I persuade someone)."
+      ],
+      "reference_table": [
+        { "term": "1st Decl. Dative (puella)", "detail": "Singular: puellae (to/for the girl) | Plural: puellis (to/for the girls)" },
+        { "term": "2nd Decl. Dative (servus)", "detail": "Singular: servo (to/for the slave) | Plural: servis (to/for the slaves)" },
+        { "term": "3rd Decl. Dative (mercator)", "detail": "Singular: mercatori (to/for the merchant) | Plural: mercatoribus (to/for the merchants)" },
+        { "term": "Key Dative Verbs", "detail": "dedit (gave to) | ostendit (showed to) | tradidit (handed to) | respondit (replied to)" },
+        { "term": "Special Dative Verbs", "detail": "credo + dat (trust/believe) | faveo + dat (support) | placet mihi (it pleases me / I like)" }
+      ],
+      "exam_tip": "Gigi's Tip: Spot '-ibus' instantly! Whenever a Latin noun ends in '-ibus' (e.g. 'civibus', 'mercatoribus', 'leonibus'), it is 3rd declension Dative (or Ablative) Plural: 'to or for the ___s'!",
+      "display_order": 7
+    },
+    {
+      "id": "lat-y7-roman-baths",
+      "name": "Year 7 Recap: Roman Baths (Rooms, Strigils & Hypocaust)",
+      "summary": "The social and hygienic role of Roman public baths (thermae), the sequence of rooms (palaestra, apodyterium, tepidarium, caldarium, frigidarium), cleaning with olive oil and strigils, and the hypocaust heating system.",
+      "key_points": [
+        "Roman Public Baths (Thermae / Balneae): A vital daily social, leisure, and hygienic ritual in Pompeii and across the Roman Empire, visited in the middle of the afternoon after work or business in the forum. Open to all social classes (men, women, slaves, and freedmen) for a tiny entrance fee (a quadrans, the smallest copper coin).",
+        "The 5 Main Rooms in Sequence: 1) PALAESTRA = open exercise courtyard for wrestling, discus, and ball games (trigon); 2) APODYTERIUM = changing room with stone benches and wall cubby-holes/recesses to leave clothes (often guarded by slaves against thieves / fures); 3) TEPIDARIUM = warm room with warm air and benches to prepare the body for heat and induce gentle sweating.",
+        "4) CALDARIUM = hot, steamy room with a hot-water immersion bath (alveus) and a raised cold-water basin (labrum) to splash the face; 5) FRIGIDARIUM = cold room with an unheated plunge pool to close the pores and refresh the body after the hot rooms.",
+        "Cleaning Method (No Soap!): The Romans did not use soap. Instead, bathers (or their slaves) rubbed OLIVE OIL (oleum) onto their skin to trap sweat and dirt, then scraped it off using a curved, blunt metal scraping blade called a STRIGIL (strigilis), followed by a rinse and perfumed oils.",
+        "The Hypocaust Underfloor Heating: Heated air and smoke from an external charcoal/wood furnace (praefurnium) circulated beneath floors raised on brick tile pillars (pilae) and travelled up through hollow wall flue-tiles (tubuli). Floors in the caldarium were so scalding that bathers wore wooden sandals (soleae)."
+      ],
+      "reference_table": [
+        { "term": "Palaestra", "detail": "Open exercise courtyard for wrestling, discus, and ball games (trigon) before bathing" },
+        { "term": "Apodyterium", "detail": "Changing room with stone benches & wall cubby-holes; guarded against clothes thieves (fures)" },
+        { "term": "Tepidarium", "detail": "Warm transition room with heated benches for relaxing and gradual acclimatisation" },
+        { "term": "Caldarium & Labrum", "detail": "Hot steamy room with hot-water plunge bath (alveus) and cold splash fountain basin (labrum)" },
+        { "term": "Frigidarium", "detail": "Cold plunge bath to close pores, invigorate the skin, and complete the bathing cycle" },
+        { "term": "Strigil & Olive Oil", "detail": "Olive oil rubbed on skin and scraped off with a curved metal strigil instead of soap" },
+        { "term": "Hypocaust System", "detail": "Furnace (praefurnium) circulating hot air under floors raised on tile pillars (pilae)" }
+      ],
+      "exam_tip": "Gigi's Tip: Remember the room sequence: Palaestra (exercise) → Apodyterium (change) → Tepidarium (warm) → Caldarium (hot sweat) → Frigidarium (cold plunge)! And remember: olive oil + strigil, NEVER soap!",
+      "display_order": 8
+    }
+  ],
+  "questions": [
+    {
+      "id": "lat-bb-q1",
+      "topic_id": "lat-britain-boudica-irregulars",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "What is the correct English translation of the Latin sentence: 'ancillae dormīre volunt'?",
+      "options": [
+        "The slave-girls want to sleep",
+        "The slave-girl is able to sleep",
+        "The slave-girls do not want to sleep",
+        "The slave-girls were sleeping"
+      ],
+      "answer": "The slave-girls want to sleep",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "'volunt' = they want (from volo); 'dormīre' = to sleep (infinitive); 'ancillae' = the slave-girls (nominative plural).",
+      "explanation": "'ancillae' is nominative plural ('the slave-girls'), 'volunt' means 'want', and 'dormīre' is the infinitive 'to sleep'."
+    },
+    {
+      "id": "lat-bb-q2",
+      "topic_id": "lat-britain-boudica-irregulars",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Which British tribe did Queen Boudica lead in her famous rebellion against Roman rule in AD 60/61?",
+      "options": ["The Iceni", "The Regnenses", "The Brigantes", "The Cantiaci"],
+      "answer": "The Iceni",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Boudica was Queen of the Iceni tribe in East Anglia and led the AD 60/61 revolt burning Camulodunum, Londinium, and Verulamium.",
+      "explanation": "Following the death of her husband Prasutagus and Roman mistreatment, Queen Boudica led the Iceni in rebellion."
+    },
+    {
+      "id": "lat-bb-q3",
+      "topic_id": "lat-britain-boudica-irregulars",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "Translate into English: 'fugere non possumus' (remember: fugere = to flee/run away).",
+      "options": [],
+      "answer": "We cannot flee",
+      "accepted_answers": [
+        "we cannot flee",
+        "we are not able to flee",
+        "we cannot run away",
+        "we are not able to run away",
+        "we can't flee",
+        "we can't run away",
+        "we are unable to flee",
+        "we are unable to run away"
+      ],
+      "required_keywords": [],
+      "key_point": "'possumus' = we are able / we can; 'non possumus' = we cannot / are not able; 'fugere' = to flee / run away.",
+      "explanation": "The '-mus' ending on 'possumus' means 'we': 'We are not able to flee / We cannot run away'."
+    },
+    {
+      "id": "lat-bb-q4",
+      "topic_id": "lat-britain-boudica-irregulars",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "How do you recognise a Present Infinitive verb in Latin (such as laborare, manere, or audire), and how is it translated into English?",
+      "options": [
+        "It ends in -re (-are, -ere, -ire) and is translated as 'to ___' (e.g. 'to work', 'to stay', 'to hear')",
+        "It ends in -bam (-abam, -ebam, -iebam) and is translated as 'was ___ing' (e.g. 'was working', 'was staying')",
+        "It ends in -erunt (-averunt, -uerunt) and is translated as 'they ___ed' (e.g. 'they worked', 'they stayed')",
+        "It ends in -isti (-avisti, -uisti) and is translated as 'you have ___ed' (e.g. 'you worked', 'you listened')"
+      ],
+      "answer": "It ends in -re (-are, -ere, -ire) and is translated as 'to ___' (e.g. 'to work', 'to stay', 'to hear')",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "A Latin present infinitive ends in -are, -ere, or -ire and translates as 'to [verb]' (e.g. laborare = to work).",
+      "explanation": "Whenever you see a verb ending in -re paired with volo, nolo, or possum, translate it with 'to ___'."
+    },
+    {
+      "id": "lat-bb-q5",
+      "topic_id": "lat-britain-boudica-irregulars",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "What is the correct difference in meaning between the irregular verb forms 'vis', 'non vis', and 'potes'?",
+      "options": [
+        "vis = you (sg) want | non vis = you (sg) do not want | potes = you (sg) are able / can",
+        "vis = I want to go | non vis = we do not wish to stay | potes = they are capable of coming",
+        "vis = he is able to see | non vis = she refuses to listen | potes = I am unable to leave",
+        "vis = we desperately want | non vis = you (pl) do not desire | potes = they can run away"
+      ],
+      "answer": "vis = you (sg) want | non vis = you (sg) do not want | potes = you (sg) are able / can",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "2nd person singular ('you' sg) forms: vis (you want), non vis (you do not want), potes (you are able / can).",
+      "explanation": "Notice the '-s' ending on all three 2nd-person singular ('you' singular) forms: vis, non vis, and potes."
+    },
+    {
+      "id": "lat-bb-q6",
+      "topic_id": "lat-britain-boudica-irregulars",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "Translate into English: 'laborare nolo' (remember: laborare = to work, nolo = I do not want).",
+      "options": [],
+      "answer": "I do not want to work",
+      "accepted_answers": [
+        "i do not want to work",
+        "i don't want to work",
+        "i dont want to work",
+        "i am unwilling to work"
+      ],
+      "required_keywords": ["want", "work"],
+      "key_point": "'nolo' = I do not want; 'laborare' = to work (infinitive).",
+      "explanation": "'nolo' is 1st person singular ('I do not want') + infinitive 'laborare' ('to work') = 'I do not want to work'."
+    },
+    {
+      "id": "lat-bb-q7",
+      "topic_id": "lat-britain-boudica-irregulars",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "In the sentence 'mercator villam magnam habet' (The merchant has a big house), why does the adjective 'magnam' end in '-am'?",
+      "options": [
+        "Because an adjective must agree with the noun it describes ('villam') in case (accusative), number (singular), and gender (feminine)",
+        "Because 1st declension adjectives must always agree with the grammatical nominative subject of the main verb in number, gender, and grammatical person",
+        "Because 'magnam' is a 1st conjugation present infinitive verb expressing continuous possession after the verb 'habet'",
+        "Because all Latin descriptive adjectives automatically take accusative singular endings regardless of their noun's gender"
+      ],
+      "answer": "Because an adjective must agree with the noun it describes ('villam') in case (accusative), number (singular), and gender (feminine)",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Latin adjectives always agree with their noun in Case, Number, and Gender.",
+      "explanation": "Since 'villam' is accusative singular feminine (the object of 'habet'), the adjective 'magnam' matches it in case, number, and gender."
+    },
+    {
+      "id": "lat-bb-q8",
+      "topic_id": "lat-britain-boudica-irregulars",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "Under which Roman Emperor did the successful Roman invasion and conquest of Britain begin in AD 43?",
+      "options": [],
+      "answer": "Claudius",
+      "accepted_answers": [
+        "claudius",
+        "emperor claudius"
+      ],
+      "required_keywords": ["claudius"],
+      "key_point": "Emperor Claudius ordered the invasion of Britain in AD 43 (nearly a century after Julius Caesar's brief expeditions in 55–54 BC).",
+      "explanation": "In AD 43, Emperor Claudius sent four legions under Aulus Plautius to conquer Britain and even travelled to Britain himself with war elephants!"
+    },
+    {
+      "id": "lat-bb-q9",
+      "topic_id": "lat-britain-boudica-irregulars",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "How did traditional Celtic homes in Iron Age Britain differ from Roman villas built after the conquest (such as Salvius's villa in CLC Book II)?",
+      "options": [
+        "Celtic Britons lived in circular wattle-and-daub roundhouses with conical thatched roofs, whereas wealthy Romans built rectangular stone villas with tiled roofs, mosaics, bath suites, and hypocaust heating",
+        "Celtic Britons constructed multi-storey timber apartment insulae with imported glass windows, whereas Roman governors lived in fortified canvas military tents throughout their entire provincial posting in southern Britain",
+        "Celtic tribes lived exclusively in limestone cave complexes alongside their livestock, whereas Romans built wooden log cabins heated by central open hearths with smoke holes instead of masonry chimneys",
+        "Celtic families inhabited subterranean underground stone tunnels to escape winter frost, whereas Roman villas were built without roofs or drainage systems to replicate Mediterranean coastal architecture"
+      ],
+      "answer": "Celtic Britons lived in circular wattle-and-daub roundhouses with conical thatched roofs, whereas wealthy Romans built rectangular stone villas with tiled roofs, mosaics, bath suites, and hypocaust heating",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Celtic roundhouses were circular structures made of wattle-and-daub with thatched roofs around a central fire; Roman villas were rectangular stone/brick country houses with mosaics, columns, baths, and underfloor heating.",
+      "explanation": "After AD 43, wealthy Roman officials (like Salvius) and Romanised British elites built grand Roman-style villas across southern Britain."
+    },
+    {
+      "id": "lat-bb-q10",
+      "topic_id": "lat-britain-boudica-irregulars",
+      "type": "mcq",
+      "difficulty": "challenge",
+      "prompt": "Choose the accurate translation of: 'servi fessi pugnare nolunt, sed effugere non possunt.'",
+      "options": [
+        "The tired slaves do not want to fight, but they are not able to escape.",
+        "The courageous slaves are eager to fight, but they cannot find weapons.",
+        "The wounded slaves refuse to work in fields, but they are willing to row.",
+        "The angry slaves did not want to serve, but they could not leave Britain."
+      ],
+      "answer": "The tired slaves do not want to fight, but they are not able to escape.",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "'servi fessi' = the tired slaves (nom pl); 'pugnare nolunt' = do not want to fight; 'effugere non possunt' = are not able / cannot escape.",
+      "explanation": "Both 'nolunt' (they do not want) and 'non possunt' (they cannot) are 3rd person plural (-nt), matching 'servi fessi' (the tired slaves), and each takes an infinitive ('pugnare' and 'effugere')."
+    },
+    {
+      "id": "lat-rc-q1",
+      "topic_id": "lat-relative-clauses-cogidubnus",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Choose the correct translation of: 'mercator, quem in foro vidi, erat dives.'",
+      "options": [
+        "The merchant, whom I saw in the forum, was rich.",
+        "The merchant, who saw me in the forum, was rich.",
+        "The merchants, whom we saw in the forum, are rich.",
+        "The merchant, whose forum I saw, was rich."
+      ],
+      "answer": "The merchant, whom I saw in the forum, was rich.",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "'quem' is accusative singular masculine ('whom'), so 'I' (vidi) is the subject of the relative clause: 'whom I saw'.",
+      "explanation": "'quem' is accusative (object of 'vidi' = I saw), so the relative clause translates as 'whom I saw in the forum'."
+    },
+    {
+      "id": "lat-rc-q2",
+      "topic_id": "lat-relative-clauses-cogidubnus",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "What does the imperfect irregular verb 'poterat' mean in English?",
+      "options": [],
+      "answer": "He was able",
+      "accepted_answers": [
+        "he was able",
+        "she was able",
+        "it was able",
+        "he/she was able",
+        "he could",
+        "she could",
+        "was able",
+        "could"
+      ],
+      "required_keywords": [],
+      "key_point": "'poterat' is the 3rd person singular imperfect of possum, meaning 'he/she/it was able' or 'could'.",
+      "explanation": "Present 'potest' = he/she is able; Imperfect 'poterat' = he/she was able (or could)."
+    },
+    {
+      "id": "lat-rc-q3",
+      "topic_id": "lat-relative-clauses-cogidubnus",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "In the sentence 'ancilla, quae in culina laborabat, erat laeta' (The slave-girl, who was working in the kitchen, was happy), why is 'quae' used instead of 'qui' or 'quod'?",
+      "options": [
+        "Because its antecedent ('ancilla') is feminine singular, and she is the nominative subject of 'laborabat'",
+        "Because the antecedent noun ('ancilla') is feminine accusative plural, acting as the direct object of the verb 'erat'",
+        "Because 'culina' is a neuter plural noun in the ablative case, requiring a matching neuter relative pronoun",
+        "Because relative clauses referring to rooms inside a villa must always begin with the feminine connector 'quae'"
+      ],
+      "answer": "Because its antecedent ('ancilla') is feminine singular, and she is the nominative subject of 'laborabat'",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "A relative pronoun matches its antecedent in gender and number: 'qui' (masculine), 'quae' (feminine), 'quod' (neuter).",
+      "explanation": "'ancilla' is feminine singular, and inside the relative clause she is doing the working (nominative), so feminine nominative 'quae' is used."
+    },
+    {
+      "id": "lat-rc-q4",
+      "topic_id": "lat-relative-clauses-cogidubnus",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "What is the grammatical name for the noun that comes before a relative clause and which the relative pronoun (qui, quae, quod) describes?",
+      "options": [],
+      "answer": "Antecedent",
+      "accepted_answers": [
+        "antecedent",
+        "the antecedent",
+        "antecedent noun"
+      ],
+      "required_keywords": ["antecedent"],
+      "key_point": "The noun that a relative pronoun refers back to is called the antecedent (from Latin ante + cedo = 'going before').",
+      "explanation": "For example, in 'rex, qui in aula sedebat', 'rex' (the king) is the antecedent of 'qui'."
+    },
+    {
+      "id": "lat-rc-q5",
+      "topic_id": "lat-relative-clauses-cogidubnus",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Which row correctly matches the imperfect tense irregular verbs 'poteram', 'volebam', and 'nolebam' with their English meanings?",
+      "options": [
+        "poteram = I was able / could | volebam = I wanted / was wanting | nolebam = I did not want",
+        "poteram = I am able / can | volebam = I want / am wanting | nolebam = I do not want / refuse",
+        "poteram = they were able / could | volebam = we wanted / were wishing | nolebam = you did not want",
+        "poteram = I did not want / refused | volebam = I was able / could | nolebam = I wanted / wished"
+      ],
+      "answer": "poteram = I was able / could | volebam = I wanted / was wanting | nolebam = I did not want",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "In the 1st person singular ('-m' = I) imperfect tense: poteram = I was able/could; volebam = I wanted; nolebam = I did not want.",
+      "explanation": "Notice the imperfect markers '-era-' in poteram and '-ba-' in volebam and nolebam, plus '-m' for 'I'."
+    },
+    {
+      "id": "lat-rc-q6",
+      "topic_id": "lat-relative-clauses-cogidubnus",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "Translate into English: 'dormire volebamus' (remember: dormire = to sleep, volebamus = imperfect tense of volo with '-mus').",
+      "options": [],
+      "answer": "We wanted to sleep",
+      "accepted_answers": [
+        "we wanted to sleep",
+        "we were wanting to sleep",
+        "we wished to sleep"
+      ],
+      "required_keywords": ["we", "sleep"],
+      "key_point": "'volebamus' = we wanted / were wanting (imperfect tense, '-ba-' + '-mus'); 'dormire' = to sleep.",
+      "explanation": "The '-ba-' shows imperfect tense ('wanted / were wanting') and '-mus' means 'we': 'We wanted to sleep'."
+    },
+    {
+      "id": "lat-rc-q7",
+      "topic_id": "lat-relative-clauses-cogidubnus",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Choose the accurate translation of: 'donum, quod rex dedit, erat pretiosum.'",
+      "options": [
+        "The gift, which the king gave, was valuable/precious.",
+        "The generous king, who gave the valuable gift, was very rich and powerful.",
+        "The costly gifts, which all the regional kings gave, were extremely heavy.",
+        "The royal gift, which gave great honour to the king, was remarkably fine."
+      ],
+      "answer": "The gift, which the king gave, was valuable/precious.",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "'donum' (gift) is neuter singular, so its relative pronoun is 'quod' ('which'); 'rex dedit' = the king gave.",
+      "explanation": "Because 'donum' (gift) is a neuter singular noun, the relative clause begins with neuter 'quod' ('which')."
+    },
+    {
+      "id": "lat-rc-q8",
+      "topic_id": "lat-relative-clauses-cogidubnus",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "In CLC Book II (Stage 14–15), why was King Tiberius Claudius Cogidubnus known as a Roman 'client king'?",
+      "options": [
+        "He was a British tribal king (of the Regnenses) who ruled loyally on behalf of Rome, keeping the peace in exchange for Roman wealth, protection, and citizenship",
+        "He was a Roman-appointed provincial tax collector who managed customs revenue across southern British harbours and imperial lead mines",
+        "He was a rebel Celtic chieftain of the Iceni tribe who fought pitched guerrilla battles against Roman legions to expel foreign invaders",
+        "He was an aristocratic Roman senator dispatched directly from Rome to command the second legion Augusta and build defensive fortifications along the southern coast"
+      ],
+      "answer": "He was a British tribal king (of the Regnenses) who ruled loyally on behalf of Rome, keeping the peace in exchange for Roman wealth, protection, and citizenship",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "A client king was a native British ruler (like Cogidubnus of the Regnenses) kept in power by Rome to govern peacefully and loyally.",
+      "explanation": "Cogidubnus even took the Roman Emperor's family name ('Tiberius Claudius') when granted Roman citizenship."
+    },
+    {
+      "id": "lat-rc-q9",
+      "topic_id": "lat-relative-clauses-cogidubnus",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "A famous Roman stone inscription found at Chichester (Noviomagus) records a temple dedicated on the authority of King Cogidubnus to which TWO Roman deities (the god of the sea and the goddess of wisdom/crafts)?",
+      "options": [],
+      "answer": "Neptune and Minerva",
+      "accepted_answers": [
+        "neptune and minerva",
+        "minerva and neptune",
+        "neptune, minerva",
+        "neptune",
+        "minerva"
+      ],
+      "required_keywords": [],
+      "key_point": "The Chichester inscription dedicates a temple to Neptune (god of the sea) and Minerva (goddess of wisdom and crafts) under the authority of King Tiberius Claudius Cogidubnus.",
+      "explanation": "This carved stone slab found in Chichester in 1723 is primary archaeological evidence for King Cogidubnus's rule and Romanisation."
+    },
+    {
+      "id": "lat-rc-q10",
+      "topic_id": "lat-relative-clauses-cogidubnus",
+      "type": "mcq",
+      "difficulty": "challenge",
+      "prompt": "Choose the accurate translation of: 'principes, qui ad aulam venerunt, regem Cogidubnum salutaverunt.'",
+      "options": [
+        "The chieftains, who came to the palace, greeted King Cogidubnus.",
+        "The chieftain, whom King Cogidubnus greeted, came to the palace.",
+        "King Cogidubnus, who came to the palace, greeted the chieftains.",
+        "The chieftains, who are coming to the palace, will greet the king."
+      ],
+      "answer": "The chieftains, who came to the palace, greeted King Cogidubnus.",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "'principes' = the chieftains (nom pl); 'qui ad aulam venerunt' = who came to the palace; 'regem Cogidubnum salutaverunt' = greeted King Cogidubnus.",
+      "explanation": "'qui' can be masculine nominative plural as well as singular; here it agrees with 'principes' (the chieftains) and is the subject of plural perfect 'venerunt' (came)."
+    },
+    {
+      "id": "lat-rc-q11",
+      "topic_id": "lat-relative-clauses-cogidubnus",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "In the sentence 'puella, quam mater vocavit, in horto sedebat' (The girl, whom the mother called, was sitting in the garden), why is 'quam' used instead of 'quae'?",
+      "options": [
+        "Because 'puella' is feminine singular, and inside the relative clause she is the accusative object of 'vocavit' (whom the mother called)",
+        "Because 'puella' is masculine plural, and inside the relative clause she is the nominative subject performing the verb 'sedebat'",
+        "Because 'horto' is a neuter singular noun, requiring every relative pronoun in the sentence to take the accusative ending '-am'",
+        "Because 'vocavit' is an imperfect irregular verb that always forces the preceding noun into the genitive plural case"
+      ],
+      "answer": "Because 'puella' is feminine singular, and inside the relative clause she is the accusative object of 'vocavit' (whom the mother called)",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Use 'quae' (nominative feminine) when the woman/girl is the SUBJECT of the relative clause ('who...'); use 'quam' (accusative feminine) when she is the OBJECT of the relative clause ('whom...').",
+      "explanation": "Here 'mater' (the mother) is the nominative subject of 'vocavit' (called), and the girl ('quam') is the person being called (accusative object)."
+    },
+    {
+      "id": "lat-rc-q12",
+      "topic_id": "lat-relative-clauses-cogidubnus",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "Translate into English: 'currere non poteramus' (remember: currere = to run, poteramus = imperfect tense of possum with '-mus').",
+      "options": [],
+      "answer": "We were not able to run",
+      "accepted_answers": [
+        "we were not able to run",
+        "we could not run",
+        "we couldn't run",
+        "we were unable to run"
+      ],
+      "required_keywords": ["we", "run"],
+      "key_point": "'poteramus' = we were able / we could (imperfect tense); 'non poteramus' = we were not able / could not; 'currere' = to run.",
+      "explanation": "The '-era-' shows imperfect tense ('were able / could') and '-mus' shows 'we': 'We were not able to run / We could not run'."
+    },
+    {
+      "id": "lat-rc-q13",
+      "topic_id": "lat-relative-clauses-cogidubnus",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Choose the accurate translation of: 'servi, qui vinum ferre nolebant, in culina manebant.'",
+      "options": [
+        "The slaves, who did not want to carry the wine, were staying in the kitchen.",
+        "The slave, who wants to carry the wine, is staying inside the kitchen today.",
+        "The slaves, who were not able to drink the wine, fled out of the kitchen.",
+        "The master, whom the slaves did not want to see, was waiting in the kitchen."
+      ],
+      "answer": "The slaves, who did not want to carry the wine, were staying in the kitchen.",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "'servi, qui...' = The slaves, who...; 'vinum ferre nolebant' = did not want to carry the wine (imperfect of nolo); 'in culina manebant' = were staying in the kitchen.",
+      "explanation": "'nolebant' is 3rd person plural imperfect of 'nolo' ('they did not want'), paired with the irregular infinitive 'ferre' ('to carry/bring')."
+    },
+    {
+      "id": "lat-rc-q14",
+      "topic_id": "lat-relative-clauses-cogidubnus",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "Which British tribe in southern England (around Chichester and Fishbourne in West Sussex) was ruled by client King Tiberius Claudius Cogidubnus?",
+      "options": [],
+      "answer": "Regnenses",
+      "accepted_answers": [
+        "regnenses",
+        "the regnenses",
+        "regni",
+        "the regni"
+      ],
+      "required_keywords": ["regn"],
+      "key_point": "King Cogidubnus was ruler of the Regnenses (also called the Regni) in southern Britain, whereas Boudica was Queen of the Iceni and Cartimandua was Queen of the Brigantes.",
+      "explanation": "The Regnenses lived in modern-day West Sussex and Hampshire, with their capital at Noviomagus (Chichester) near Fishbourne Palace."
+    },
+    {
+      "id": "lat-plu-q1",
+      "topic_id": "lat-pluperfect-tenses-fishbourne",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "Which tense is the verb 'paraverant', and how should it be translated into English?",
+      "options": [
+        "Pluperfect tense — 'they had prepared'",
+        "Imperfect tense — 'they were preparing'",
+        "Perfect tense — 'they prepared'",
+        "Present tense — 'they prepare'"
+      ],
+      "answer": "Pluperfect tense — 'they had prepared'",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "The '-erant' ending on the perfect stem marks the 3rd person plural Pluperfect tense: 'they HAD ___ed'.",
+      "explanation": "Pluperfect endings (-eram, -eras, -erat, -eramus, -eratis, -erant) are always translated with 'had'."
+    },
+    {
+      "id": "lat-plu-q2",
+      "topic_id": "lat-pluperfect-tenses-fishbourne",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "What was the Roman system of underfloor central heating (found at Fishbourne Roman Palace) called?",
+      "options": ["Hypocaust", "Forum", "Palaestra", "Amphitheatre"],
+      "answer": "Hypocaust",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "A hypocaust was the Roman underfloor heating system where hot air from a furnace circulated beneath floors raised on tile pillars (pilae).",
+      "explanation": "Wealthy Romano-British villas and palaces like Fishbourne used hypocaust underfloor heating."
+    },
+    {
+      "id": "lat-plu-q3",
+      "topic_id": "lat-pluperfect-tenses-fishbourne",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "Translate the pluperfect verb 'audiverat' into English (using 'he' as the subject).",
+      "options": [],
+      "answer": "He had heard",
+      "accepted_answers": [
+        "he had heard",
+        "she had heard",
+        "he/she had heard",
+        "had heard",
+        "he had listened",
+        "she had listened",
+        "had listened"
+      ],
+      "required_keywords": ["had", "heard"],
+      "key_point": "Perfect stem 'audiv-' + pluperfect ending '-erat' = 'he/she had heard'.",
+      "explanation": "The '-erat' ending shows 3rd person singular pluperfect ('had heard')."
+    },
+    {
+      "id": "lat-gen-q1",
+      "topic_id": "lat-genitive-all-cases",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "In the phrase 'multi servi domini laborabant', what case is 'domini' and what does the whole sentence mean?",
+      "options": [
+        "Genitive singular — 'Many slaves of the master were working'",
+        "Dative singular — 'Many slaves were giving food to the master'",
+        "Accusative plural — 'The master was making many slaves work hard'",
+        "Nominative plural — 'Many masters and slaves were working together'"
+      ],
+      "answer": "Genitive singular — 'Many slaves of the master were working'",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "'multi servi' is Nominative plural ('many slaves' — agreeing with plural verb 'laborabant'), and 'domini' is Genitive singular ('of the master').",
+      "explanation": "Since 'multi' is masculine nominative plural agreeing with 'servi', 'domini' here is genitive singular ('of the master')."
+    },
+    {
+      "id": "lat-gen-q2",
+      "topic_id": "lat-genitive-all-cases",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "Translate the genitive plural phrase 'turba feminarum' into English (remember: turba = crowd, femina = woman).",
+      "options": [],
+      "answer": "A crowd of women",
+      "accepted_answers": [
+        "a crowd of women",
+        "the crowd of women",
+        "crowd of women",
+        "a crowd of the women"
+      ],
+      "required_keywords": ["crowd", "of", "women"],
+      "key_point": "The '-arum' ending on 'feminarum' is 1st declension Genitive Plural ('of the women').",
+      "explanation": "'turba' = a/the crowd, and 'feminarum' (genitive plural) = of women."
+    },
+    {
+      "id": "lat-alex-q1",
+      "topic_id": "lat-alexandria-gender-mythology",
+      "type": "mcq",
+      "difficulty": "challenge",
+      "prompt": "Why is the Latin phrase for 'the angry farmer' written as 'agricola iratus' (and NOT 'agricola irata')?",
+      "options": [
+        "Because 'agricola' (farmer) is a 1st declension MASCULINE noun, so the adjective must be masculine ('iratus')",
+        "Because 'agricola' is a 2nd declension feminine noun, meaning adjectives describing it must take neuter endings like 'iratus'",
+        "Because adjectives ending in '-us' always modify 1st declension nouns regardless of whether the subject is masculine or feminine",
+        "Because 'iratus' is an irregular deponent participle that only agrees with nominative singular subjects of occupational verbs"
+      ],
+      "answer": "Because 'agricola' (farmer) is a 1st declension MASCULINE noun, so the adjective must be masculine ('iratus')",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Although 'agricola' ends in -a (1st declension), it is masculine in gender (remember PAIN: poeta, agricola, incola, nauta), so it takes masculine adjectives.",
+      "explanation": "Adjectives match a noun's gender, not necessarily its declension spelling; 'agricola' is masculine, so it takes 'iratus'."
+    },
+    {
+      "id": "lat-alex-q2",
+      "topic_id": "lat-alexandria-gender-mythology",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "What was the name of the famous giant lighthouse in the harbour of Alexandria (one of the Seven Wonders of the Ancient World)?",
+      "options": [],
+      "answer": "Pharos",
+      "accepted_answers": ["pharos", "the pharos", "pharos of alexandria"],
+      "required_keywords": ["pharos"],
+      "key_point": "The Pharos of Alexandria was the famous giant lighthouse built on the island of Pharos to guide ships into Alexandria's harbour.",
+      "explanation": "Standing over 100 metres tall with a fire and mirror at the top, the Pharos was one of the Seven Wonders of the Ancient World."
+    },
+    {
+      "id": "lat-sum-q1",
+      "topic_id": "lat-y7-verb-sum",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "Which row correctly matches the present tense forms of the irregular Latin verb 'sum' with their English translations?",
+      "options": [
+        "sum = I am | es = you are | est = he/she/it is | sumus = we are | estis = you (pl) are | sunt = they are",
+        "sum = I was | es = you were | est = he was | sumus = we were | estis = you (pl) were | sunt = they were",
+        "sum = I can | es = you can | est = he can | sumus = we can | estis = you (pl) can | sunt = they can",
+        "sum = I want | es = you want | est = he wants | sumus = we want | estis = you (pl) want | sunt = they want"
+      ],
+      "answer": "sum = I am | es = you are | est = he/she/it is | sumus = we are | estis = you (pl) are | sunt = they are",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "The present tense of sum is: sum (I am), es (you are), est (he/she/it is), sumus (we are), estis (you pl are), sunt (they are).",
+      "explanation": "Remember that 'sum' is irregular: it does not follow the standard -o, -s, -t conjugation endings."
+    },
+    {
+      "id": "lat-sum-q2",
+      "topic_id": "lat-y7-verb-sum",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "What does the Latin imperfect verb 'erat' mean in English? (Using 'he' as the subject).",
+      "options": [],
+      "answer": "He was",
+      "accepted_answers": [
+        "he was",
+        "she was",
+        "it was",
+        "he/she/it was",
+        "was",
+        "there was"
+      ],
+      "required_keywords": ["was"],
+      "key_point": "'erat' is the 3rd person singular imperfect of sum ('he/she/it was' or 'there was').",
+      "explanation": "Present 'est' = he/she is; Imperfect 'erat' = he/she was."
+    },
+    {
+      "id": "lat-sum-q3",
+      "topic_id": "lat-y7-verb-sum",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "In the sentence 'Grumio erat coquus' (Grumio was a cook), why is the word 'coquus' in the NOMINATIVE case rather than the accusative case ('coquum')?",
+      "options": [
+        "Because 'sum' is a linking copular verb with no physical direct object, so the word after it is a predicate nominative complement",
+        "Because 2nd declension occupational masculine nouns always drop the accusative '-m' ending when preceded by any past tense irregular verb",
+        "Because 'coquus' acts as an ablative of instrument explaining how Grumio successfully prepared elaborate banquets for Caecilius's guests",
+        "Because relative clauses introduced by forms of 'sum' require both the main subject and predicate to be in the genitive singular case"
+      ],
+      "answer": "Because 'sum' is a linking copular verb with no physical direct object, so the word after it is a predicate nominative complement",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "'sum' connects the subject to a description (predicate nominative) — it never takes an accusative object.",
+      "explanation": "Because 'sum' functions like an equals sign (=), both sides of the verb stay in the Nominative case."
+    },
+    {
+      "id": "lat-sum-q4",
+      "topic_id": "lat-y7-verb-sum",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "Translate into English: 'servi in horto sunt' (remember: servus = slave, hortus = garden).",
+      "options": [],
+      "answer": "The slaves are in the garden",
+      "accepted_answers": [
+        "the slaves are in the garden",
+        "slaves are in the garden",
+        "the slaves are in a garden",
+        "slaves are in a garden"
+      ],
+      "required_keywords": ["slaves", "garden"],
+      "key_point": "'servi' = the slaves (nom pl); 'in horto' = in the garden; 'sunt' = are (3rd person plural present).",
+      "explanation": "'sunt' is plural ('they are'), agreeing with plural subject 'servi' (the slaves)."
+    },
+    {
+      "id": "lat-sum-q5",
+      "topic_id": "lat-y7-verb-sum",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Choose the accurate translation of the sentence: 'Pompeiani in foro erant laeti.'",
+      "options": [
+        "The Pompeians in the forum were happy.",
+        "The Pompeians in the forum are happy.",
+        "The Pompeians in the forum will be happy.",
+        "The happy Pompeians were running through the forum."
+      ],
+      "answer": "The Pompeians in the forum were happy.",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "'erant' is imperfect tense ('were'), describing a past ongoing state: 'The Pompeians in the forum were happy.'",
+      "explanation": "'Pompeiani' = the Pompeians (nom pl), 'in foro' = in the forum, 'erant' = were (imperfect), 'laeti' = happy (nom pl adjective)."
+    },
+    {
+      "id": "lat-sum-q6",
+      "topic_id": "lat-y7-verb-sum",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "Which form of the verb 'sum' means 'we were' in Latin?",
+      "options": [],
+      "answer": "Eramus",
+      "accepted_answers": [
+        "eramus"
+      ],
+      "required_keywords": ["eramus"],
+      "key_point": "The 1st person plural imperfect of sum is 'eramus' (we were).",
+      "explanation": "eram (I was), eras (you were), erat (he was), eramus (we were), eratis (you pl were), erant (they were)."
+    },
+    {
+      "id": "lat-sum-q7",
+      "topic_id": "lat-y7-verb-sum",
+      "type": "mcq",
+      "difficulty": "challenge",
+      "prompt": "How do the compound verbs 'adest' and 'aberat' differ in meaning and grammatical tense?",
+      "options": [
+        "adest is present tense meaning 'he/she is present'; aberat is imperfect tense meaning 'he/she was absent'",
+        "adest is imperfect tense meaning 'he/she was arriving'; aberat is pluperfect tense meaning 'he/she had departed'",
+        "adest is future tense meaning 'he/she will assist'; aberat is present tense meaning 'he/she is hiding away'",
+        "adest is perfect tense meaning 'he/she stood near'; aberat is imperfect tense meaning 'he/she was running away'"
+      ],
+      "answer": "adest is present tense meaning 'he/she is present'; aberat is imperfect tense meaning 'he/she was absent'",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Compound verbs of sum: 'adest' = ad + est (is present/here); 'aberat' = ab + erat (was away/absent).",
+      "explanation": "'ad-' means near/at (present tense 'adest'), while 'ab-' means away/from (imperfect tense 'aberat')."
+    },
+    {
+      "id": "lat-dat-q1",
+      "topic_id": "lat-y7-dative-case",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "What is the primary grammatical role of the DATIVE case in a Latin sentence, and how is it usually translated into English?",
+      "options": [
+        "It marks the indirect object receiving something, translated into English with the prepositions 'to' or 'for'",
+        "It marks the instrument or weapon with which an action is performed, translated into English with 'by', 'with', or 'from'",
+        "It marks the possessor of an object or building, translated into English with the preposition 'of' or an apostrophe-s",
+        "It marks the direct physical object receiving the action of a transitive verb, translated with no preposition at all"
+      ],
+      "answer": "It marks the indirect object receiving something, translated into English with the prepositions 'to' or 'for'",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "The Dative case is used for the Indirect Object — the person to or for whom something is given, shown, said, or done.",
+      "explanation": "Whenever someone gives, shows, tells, or hands over something to another person, that receiving person is in the Dative case ('to/for')."
+    },
+    {
+      "id": "lat-dat-q2",
+      "topic_id": "lat-y7-dative-case",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "In the sentence 'Caecilius Metellae anulum dedit' (Caecilius gave a ring to Metella), which Latin word is in the Dative case?",
+      "options": [],
+      "answer": "Metellae",
+      "accepted_answers": [
+        "metellae"
+      ],
+      "required_keywords": ["metellae"],
+      "key_point": "'Metellae' ends in 1st declension dative singular '-ae', meaning 'to Metella'.",
+      "explanation": "'Caecilius' is nominative subject, 'anulum' is accusative direct object, and 'Metellae' is dative indirect object ('to Metella')."
+    },
+    {
+      "id": "lat-dat-q3",
+      "topic_id": "lat-y7-dative-case",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "In the sentence 'mercator civibus togas ostendebat', why does the noun 'civibus' end in '-ibus' and what does it mean?",
+      "options": [
+        "It is 3rd declension DATIVE PLURAL, meaning the merchant was showing togas 'to the citizens'",
+        "It is 3rd declension ACCUSATIVE PLURAL, meaning the citizens were actively purchasing togas from the merchant",
+        "It is 3rd declension GENITIVE PLURAL, meaning the togas originally belonged to the wealthy citizens of the town",
+        "It is 3rd declension NOMINATIVE PLURAL, meaning the citizens were standing together inside the merchant's shop"
+      ],
+      "answer": "It is 3rd declension DATIVE PLURAL, meaning the merchant was showing togas 'to the citizens'",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "The '-ibus' ending is 3rd declension Dative Plural (meaning 'to or for the ___s').",
+      "explanation": "'civibus' (from civis) is dative plural with verb 'ostendebat' (was showing): 'The merchant was showing togas TO THE CITIZENS'."
+    },
+    {
+      "id": "lat-dat-q4",
+      "topic_id": "lat-y7-dative-case",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "What is the 2nd declension Dative SINGULAR form of the noun 'servus' (a slave) when translating 'to the slave'? (Write just the Latin word).",
+      "options": [],
+      "answer": "Servo",
+      "accepted_answers": [
+        "servo"
+      ],
+      "required_keywords": ["servo"],
+      "key_point": "2nd declension Dative Singular ends in '-o': servus (nom) → servo (dative = 'to/for the slave').",
+      "explanation": "For example: 'dominus servo cibum dedit' = The master gave food to the slave."
+    },
+    {
+      "id": "lat-dat-q5",
+      "topic_id": "lat-y7-dative-case",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Which of the following options correctly translates: 'Grumio amicis cenam optimam paravit'?",
+      "options": [
+        "Grumio prepared an excellent dinner for his friends.",
+        "Grumio and his friends prepared an excellent dinner.",
+        "The friends of Grumio were preparing an excellent dinner.",
+        "Grumio prepared dinner for the master of the friends."
+      ],
+      "answer": "Grumio prepared an excellent dinner for his friends.",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "'amicis' is dative plural ('for his friends'), 'cenam optimam' is accusative object ('an excellent dinner'), and 'paravit' is perfect tense ('prepared').",
+      "explanation": "'amicis' ends in 2nd declension dative plural '-is', showing who the dinner was prepared for: 'for his friends'."
+    },
+    {
+      "id": "lat-dat-q6",
+      "topic_id": "lat-y7-dative-case",
+      "type": "non_mcq",
+      "difficulty": "challenge",
+      "prompt": "Translate into English: 'dominus mercatori pecuniam tradidit' (remember: trado/tradere = to hand over).",
+      "options": [],
+      "answer": "The master handed over money to the merchant",
+      "accepted_answers": [
+        "the master handed over money to the merchant",
+        "the master handed money to the merchant",
+        "the master gave money to the merchant",
+        "the master handed over the money to the merchant",
+        "master handed over money to the merchant"
+      ],
+      "required_keywords": ["master", "money", "merchant"],
+      "key_point": "'mercatori' is 3rd declension dative singular ('to the merchant'); 'tradidit' = handed over (perfect tense).",
+      "explanation": "'dominus' (nom subject), 'pecuniam' (acc object), 'mercatori' (dative indirect object: to the merchant), 'tradidit' (handed over)."
+    },
+    {
+      "id": "lat-dat-q7",
+      "topic_id": "lat-y7-dative-case",
+      "type": "mcq",
+      "difficulty": "challenge",
+      "prompt": "Why do special Latin verbs like 'credo' (I trust), 'faveo' (I support), and 'placet' (it pleases) take a DATIVE noun rather than an accusative object?",
+      "options": [
+        "In Latin grammar, these verbs express attitudes, support, or giving trust 'to' someone rather than performing a direct physical action on them",
+        "In classical Roman legal contracts, these verbs were categorised as deponent infinitives requiring both subject and indirect recipient to agree in case",
+        "These verbs were derived from ancient Greek loan words which prohibited accusative case endings across all philosophical dialogue texts",
+        "These verbs can only be used in the passive voice, which automatically shifts any expected direct accusative object into the dative case"
+      ],
+      "answer": "In Latin grammar, these verbs express attitudes, support, or giving trust 'to' someone rather than performing a direct physical action on them",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Certain Latin verbs (credo, faveo, placet, persuadeo) take a dative object: e.g. 'candidato faveo' = I support the candidate (literally 'I show favour TO the candidate').",
+      "explanation": "Because these verbs describe giving support, trust, or pleasure TO someone, Latin treats the person as an indirect recipient (dative)."
+    },
+    {
+      "id": "lat-baths-q1",
+      "topic_id": "lat-y7-roman-baths",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "What was the Latin name for the changing room in a Roman public bathhouse where bathers undressed and stored their tunics in wall niches?",
+      "options": [
+        "Apodyterium",
+        "Tepidarium",
+        "Caldarium",
+        "Frigidarium"
+      ],
+      "answer": "Apodyterium",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "The Apodyterium was the changing room in Roman baths, lined with stone benches and square wall niches to hold clothes.",
+      "explanation": "Wealthy bathers brought slaves (capsarii) to guard their clothing in the apodyterium against bath thieves (fures)."
+    },
+    {
+      "id": "lat-baths-q2",
+      "topic_id": "lat-y7-roman-baths",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "What was the open-air exercise colonnade or courtyard in a Roman bath complex called, where Romans wrestled, lifted weights, or played ball games before bathing?",
+      "options": [],
+      "answer": "Palaestra",
+      "accepted_answers": [
+        "palaestra",
+        "the palaestra"
+      ],
+      "required_keywords": ["palaestra"],
+      "key_point": "The palaestra was the open-air exercise courtyard surrounded by colonnades where citizens exercised before bathing.",
+      "explanation": "Romans warmed up and built up a sweat in the palaestra by playing ball games (such as trigon), wrestling, or running."
+    },
+    {
+      "id": "lat-baths-q3",
+      "topic_id": "lat-y7-roman-baths",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "How did ancient Romans clean their skin at the public baths without using modern soap?",
+      "options": [
+        "They rubbed olive oil onto the skin and scraped away oil, sweat, and dirt using a curved metal blade called a strigil",
+        "They submerged their bodies in hot bubbling sulfur baths and rubbed pumice stones over their limbs to dissolve accumulated road dust",
+        "They lathered their limbs with scented goat-milk soap imported from Alexandria and wiped it away with linen Egyptian towels",
+        "They showered under cold mountain aqueduct jets while slaves scrubbed their backs using sea sponges soaked in perfumed vinegar"
+      ],
+      "answer": "They rubbed olive oil onto the skin and scraped away oil, sweat, and dirt using a curved metal blade called a strigil",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Romans had no soap; they rubbed olive oil (oleum) onto their skin and scraped it off with a metal strigil (strigilis) to remove dirt.",
+      "explanation": "The oil trapped sweat and dirt, and the curved, blunted strigil scraped it clean before bathers rinsed in the water pools."
+    },
+    {
+      "id": "lat-baths-q4",
+      "topic_id": "lat-y7-roman-baths",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "What is the name of the curved, blunted metal tool that Romans (or their slaves) used to scrape off olive oil, sweat, and dirt in the baths?",
+      "options": [],
+      "answer": "Strigil",
+      "accepted_answers": [
+        "strigil",
+        "strigilis",
+        "a strigil",
+        "the strigil"
+      ],
+      "required_keywords": ["strigil"],
+      "key_point": "A strigil (strigilis) was the curved metal scraping instrument used with olive oil instead of soap.",
+      "explanation": "Strigils were typically made of bronze or iron and were an essential part of a bather's toiletry set (alongside an oil flask, ampulla)."
+    },
+    {
+      "id": "lat-baths-q5",
+      "topic_id": "lat-y7-roman-baths",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "What was the primary purpose of the 'frigidarium' (cold room with an unheated plunge pool) at the end of a Roman bathing sequence?",
+      "options": [
+        "To close the skin's pores and invigorate the bather after sweating in the intense heat of the caldarium",
+        "To test whether athletes possessed sufficient physical endurance to swim across deep subterranean winter channels",
+        "To thoroughly wash dirty travelling clothes and oil-stained towels before exiting through the palaestra colonnade",
+        "To provide drinking water for horses and pack mules stationed outside the public entrance gates of the baths"
+      ],
+      "answer": "To close the skin's pores and invigorate the bather after sweating in the intense heat of the caldarium",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "The frigidarium contained an unheated cold plunge bath designed to close the skin's pores and cool off after the caldarium.",
+      "explanation": "Bathers ended their routine with a bracing plunge in the frigidarium before drying off with linen towels and applying perfume."
+    },
+    {
+      "id": "lat-baths-q6",
+      "topic_id": "lat-y7-roman-baths",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "What was the Roman underfloor heating system called, where hot air from a wood furnace circulated beneath floors raised on brick tile pillars?",
+      "options": [],
+      "answer": "Hypocaust",
+      "accepted_answers": [
+        "hypocaust",
+        "the hypocaust",
+        "hypocaustum"
+      ],
+      "required_keywords": ["hypocaust"],
+      "key_point": "The hypocaust was the ingenious underfloor heating system used in Roman baths and wealthy villas.",
+      "explanation": "Hot air and smoke from the furnace (praefurnium) circulated beneath floors raised on tile pillars (pilae) and through hollow wall flue-tiles (tubuli)."
+    },
+    {
+      "id": "lat-baths-q7",
+      "topic_id": "lat-y7-roman-baths",
+      "type": "mcq",
+      "difficulty": "challenge",
+      "prompt": "Why was the entrance fee to public baths in Roman towns like Pompeii kept extremely cheap (costing only a single 'quadrans', the smallest bronze coin)?",
+      "options": [
+        "So that all Roman citizens, including the poor, labourers, and enslaved people, could visit daily for hygiene, relaxation, and socializing",
+        "Because municipal city councils were legally prohibited by imperial decree from generating any state revenue from public entertainment",
+        "Because the baths were strictly funded through mandatory religious temple tithes collected every month from local merchant guilds",
+        "Because visitors had to supply their own charcoal logs and stone building tiles upon arrival in order to enter through the apodyterium"
+      ],
+      "answer": "So that all Roman citizens, including the poor, labourers, and enslaved people, could visit daily for hygiene, relaxation, and socializing",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Roman baths were heavily subsidised by local magistrates and emperors so that every resident could afford daily bathing and socialising.",
+      "explanation": "Wealthy Romans seeking public office often paid for free admission days to win popularity and votes from the townspeople."
+    }
+  ]
+}

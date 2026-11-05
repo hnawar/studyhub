@@ -1,0 +1,910 @@
+{
+  "subject": {
+    "id": "maths",
+    "name": "Mathematics",
+    "icon": "📐",
+    "color": "#2563eb",
+    "description": "Coombe Girls' Year 8 Maths: Ratio & Multipliers, Indices & Standard Form, Cartesian Plane, Brackets/Equations/Inequalities, Fractions/Percentages/Averages, Angles & Polygons, Area & Trapezia, Probability & Data, Circles & 3D Shapes",
+    "display_order": 1
+  },
+  "topics": [
+    {
+      "id": "maths-ratio-scale-multipliers",
+      "name": "Autumn 1a: Ratio, Scale & Multipliers",
+      "summary": "Simplifying ratios, sharing in a ratio, map scales, and decimal multipliers for percentage change.",
+      "key_points": [
+        "To simplify a ratio, divide all parts by their Highest Common Factor (HCF). Ensure all parts are in the SAME units first (e.g. convert 2 m to 200 cm).",
+        "To share an amount in a ratio a : b, add the parts (a + b), divide the total to find 1 part, then multiply by a and b.",
+        "A map scale of 1 : n means 1 cm on the map represents n cm in real life (100 cm = 1 m; 100,000 cm = 1 km).",
+        "Decimal Multipliers: For an increase of r%, multiply by (1 + r/100). For a decrease of r%, multiply by (1 - r/100)."
+      ],
+      "reference_table": [
+        { "term": "Share £T in ratio a : b", "detail": "1 part = £T ÷ (a + b)" },
+        { "term": "Increase by 15% multiplier", "detail": "1 + 0.15 = × 1.15" },
+        { "term": "Decrease by 15% multiplier", "detail": "1 - 0.15 = × 0.85" },
+        { "term": "Scale 1 : 50,000", "detail": "1 cm on map = 50,000 cm = 500 m = 0.5 km in real life" }
+      ],
+      "exam_tip": "Gigi's Tip: Before simplifying a ratio with units (like 40p : £2), ALWAYS convert both sides to the same unit first (40p : 200p = 1 : 5)!",
+      "display_order": 1
+    },
+    {
+      "id": "maths-indices-standard-form",
+      "name": "Autumn 1b: Indices & Standard Form",
+      "summary": "Index laws for multiplication, division, power of a power, zero/negative indices, and Standard Form A × 10^n.",
+      "key_points": [
+        "Multiplying powers with the same base: ADD the indices → a^m × a^n = a^(m+n).",
+        "Dividing powers with the same base: SUBTRACT the indices → a^m ÷ a^n = a^(m-n).",
+        "Power of a power: MULTIPLY the indices → (a^m)^n = a^(m×n). Also a^0 = 1 for any non-zero a, and a^(-n) = 1 / a^n.",
+        "Standard Form writes numbers as A × 10^n where 1 ≤ A < 10 and n is an integer (positive n for large numbers, negative n for small decimals)."
+      ],
+      "reference_table": [
+        { "term": "a^m × a^n and a^m ÷ a^n", "detail": "a^(m+n) and a^(m-n)" },
+        { "term": "(a^m)^n and a^0", "detail": "a^(m×n) and a^0 = 1" },
+        { "term": "Large Standard Form", "detail": "580,000 = 5.8 × 10^5" },
+        { "term": "Small Standard Form", "detail": "0.0042 = 4.2 × 10^-3" }
+      ],
+      "exam_tip": "Gigi's Tip: In Standard Form (A × 10^n), A must be at least 1 and strictly less than 10. If your working gives 25 × 10^4, adjust it to 2.5 × 10^5!",
+      "display_order": 2
+    },
+    {
+      "id": "maths-cartesian-plane",
+      "name": "Autumn 2a: The Cartesian Plane & Straight-Line Graphs",
+      "summary": "Coordinates in all four quadrants, midpoints of line segments, horizontal/vertical lines, gradient, y-intercept, parallel lines, and y = mx + c.",
+      "key_points": [
+        "Coordinates are written as (x, y) — 'along the corridor (x), then up/down the stairs (y)'. The 4 quadrants go anticlockwise from top-right: 1st (+,+), 2nd (-,+), 3rd (-,-), 4th (+,-).",
+        "The midpoint of (x1, y1) and (x2, y2) is the average of the coordinates: ((x1 + x2)/2, (y1 + y2)/2).",
+        "Horizontal lines have equation y = k (gradient 0); Vertical lines have equation x = k (undefined gradient). The x-axis has equation y = 0, and the y-axis has equation x = 0.",
+        "In y = mx + c, m is the gradient (Change in y ÷ Change in x) and c is the y-intercept where the line crosses the y-axis at (0, c). Parallel lines ALWAYS have the exact same gradient m.",
+        "To check if a point (x, y) lies on a line, substitute the x-value into the equation and see if it gives the matching y-value. To find the x-intercept (where the line crosses the x-axis), set y = 0 and solve for x."
+      ],
+      "reference_table": [
+        { "term": "Midpoint of (x1, y1) and (x2, y2)", "detail": "( (x1 + x2) ÷ 2 , (y1 + y2) ÷ 2 )" },
+        { "term": "Gradient m", "detail": "Change in y ÷ Change in x = (y2 − y1) ÷ (x2 − x1)" },
+        { "term": "y = mx + c", "detail": "m = gradient, (0, c) = y-intercept | Parallel lines have equal m" },
+        { "term": "Horizontal vs Vertical lines", "detail": "y = a is horizontal (crosses y-axis at a); x = b is vertical (crosses x-axis at b)" },
+        { "term": "x-intercept vs y-intercept", "detail": "y-intercept: set x = 0 → (0, c) | x-intercept: set y = 0 and solve for x" }
+      ],
+      "exam_tip": "Gigi's Tip: Don't mix up x = 3 and y = 3! Every point on x = 3 has an x-coordinate of 3, so x = 3 is a VERTICAL line cutting the x-axis at 3.",
+      "display_order": 3
+    },
+    {
+      "id": "maths-brackets-equations-inequalities",
+      "name": "Autumn 2b: Brackets, Factorising & Linear Equations",
+      "summary": "Expanding single and double brackets, factorising expressions into single brackets, and forming and solving linear equations with brackets and unknowns on both sides.",
+      "key_points": [
+        "To expand a single bracket, multiply the outside term by EVERY term inside: a(b + c) = ab + ac. Watch negative signs carefully: -3(2x - 5) = -6x + 15.",
+        "To expand double brackets (x + a)(x + b), multiply every term in the first bracket by every term in the second (FOIL / grid method) and collect like terms: (x + 3)(x + 4) = x² + 7x + 12.",
+        "To factorise completely into a single bracket, take out the Highest Common Factor (HCF) of both the numbers and the algebra: 12x² + 18x = 6x(2x + 3).",
+        "To solve linear equations with unknowns on both sides (e.g. 5x - 2 = 2x + 10), eliminate the smaller x-term from both sides first, then use inverse operations to isolate x.",
+        "In word or geometry problems (e.g. perimeter of a rectangle or angles on a straight line), write down an algebraic equation first, simplify like terms, and solve step by step."
+      ],
+      "reference_table": [
+        { "term": "Expand -3(2x - 5)", "detail": "-6x + 15 (negative × negative = positive)" },
+        { "term": "Expand (x + a)(x + b)", "detail": "x² + (a + b)x + ab" },
+        { "term": "Factorise 12x² + 18x", "detail": "6x(2x + 3) — divide out HCF of numbers (6) and letters (x)" },
+        { "term": "Unknowns on Both Sides", "detail": "Subtract the smaller x-term from both sides first, then isolate x" }
+      ],
+      "exam_tip": "Gigi's Tip: When expanding two brackets with a minus in between, like 4(x + 2) - 3(x - 5), treat the second multiplier as -3: so -3 × (-5) gives +15, NOT -15!",
+      "display_order": 4
+    },
+    {
+      "id": "maths-inequalities",
+      "name": "Autumn 2c: Representing & Solving Linear Inequalities",
+      "summary": "Inequality symbols, open vs closed circles on number lines, listing integer solutions in a range, and solving one- and two-step linear inequalities.",
+      "key_points": [
+        "The four inequality symbols: < means strictly less than; > means strictly greater than; ≤ means less than or equal to; ≥ means greater than or equal to.",
+        "Number Line Representation: Strict inequalities (< and >) use an OPEN (unshaded) circle ○ because the boundary value is NOT included; inclusive inequalities (≤ and ≥) use a CLOSED (shaded) circle ● because the boundary value IS included.",
+        "Double (compound) inequalities like -3 < n ≤ 2 represent a range between two endpoints: here n is strictly greater than -3 (open circle at -3) and up to and including 2 (closed circle at 2), giving integer values -2, -1, 0, 1, 2.",
+        "Solve linear inequalities using the exact same inverse operations as equations (e.g. 3x - 4 ≤ 11 → add 4 → 3x ≤ 15 → divide by 3 → x ≤ 5).",
+        "CRITICAL NEGATIVE RULE: Whenever you multiply or divide both sides of an inequality by a NEGATIVE number, you MUST flip the inequality sign (e.g. -2x < 10 becomes x > -5)."
+      ],
+      "reference_table": [
+        { "term": "Open circle ○ on number line", "detail": "Strict inequality: < (less than) or > (greater than)" },
+        { "term": "Closed circle ● on number line", "detail": "Inclusive inequality: ≤ (less than or equal) or ≥ (greater than or equal)" },
+        { "term": "Integer values in -2 < x ≤ 3", "detail": "-1, 0, 1, 2, 3 (-2 is excluded; 3 is included)" },
+        { "term": "Divide/Multiply by a Negative", "detail": "FLIP the inequality sign (e.g. -3x ≥ 12 → x ≤ -4)" }
+      ],
+      "exam_tip": "Gigi's Tip: Always check whether a question asks for 'the inequality solution' (like x < 4) or 'the largest integer value of x' (which for x < 4 is 3, NOT 4)!",
+      "display_order": 5
+    },
+    {
+      "id": "maths-fractions-percentages-averages",
+      "name": "Spring 1: Fractions, Percentages & Averages",
+      "summary": "Operations with fractions and mixed numbers, percentage increase/decrease/reverse percentages, and mean, median, mode & range.",
+      "key_points": [
+        "Dividing fractions (KFC — Keep, Flip, Change): Keep the first fraction, Flip the second into its reciprocal, Change ÷ to ×.",
+        "Always convert mixed numbers (e.g. 2 ½ = 5/2) into improper fractions BEFORE multiplying or dividing.",
+        "Percentage change = (Actual Change ÷ Original Amount) × 100.",
+        "Averages: Mean = Sum of values ÷ Number of values; Median = middle value when ordered; Mode = most frequent; Range = Highest − Lowest (measures spread, not average)."
+      ],
+      "reference_table": [
+        { "term": "Divide Fractions: a/b ÷ c/d", "detail": "a/b × d/c (Keep, Flip, Change)" },
+        { "term": "Percentage Profit/Loss", "detail": "(Difference ÷ Original Value) × 100%" },
+        { "term": "Mean", "detail": "Total sum of all data values ÷ Total number of values" },
+        { "term": "Median (for n ordered values)", "detail": "Value in position (n + 1) ÷ 2" }
+      ],
+      "exam_tip": "Gigi's Tip: Always put numbers in ascending order BEFORE finding the median! And remember: the Range is a measure of spread/consistency, not an average.",
+      "display_order": 6
+    },
+    {
+      "id": "maths-angles-polygons",
+      "name": "Spring 2a: Angles in Parallel Lines, Polygons & Loci",
+      "summary": "Alternate, corresponding and co-interior angles, interior/exterior angles of polygons, and standard ruler-and-compasses constructions.",
+      "key_points": [
+        "Parallel line angles: Alternate (Z) angles are equal; Corresponding (F) angles are equal; Co-interior/Allied (C) angles add up to 180°.",
+        "The sum of exterior angles of ANY polygon is always 360°. For a regular n-sided polygon, each exterior angle = 360° ÷ n.",
+        "The sum of interior angles of an n-sided polygon is (n − 2) × 180°. Also: Interior angle + Exterior angle = 180°.",
+        "Loci: The locus of points equidistant from a single point is a circle; equidistant from two points A and B is the perpendicular bisector of AB; equidistant from two intersecting lines is the angle bisector."
+      ],
+      "reference_table": [
+        { "term": "Alternate & Corresponding Angles", "detail": "Equal (when lines are parallel)" },
+        { "term": "Co-interior (Allied) Angles", "detail": "Add up to 180°" },
+        { "term": "Sum of Interior Angles (n sides)", "detail": "(n − 2) × 180°" },
+        { "term": "Exterior Angle of Regular Polygon", "detail": "360° ÷ n (and Interior = 180° − Exterior)" }
+      ],
+      "exam_tip": "Gigi's Tip: In exam questions asking for 'reasons', write the full geometric term ('Alternate angles are equal'), NEVER just 'Z-angles'!",
+      "display_order": 7
+    },
+    {
+      "id": "maths-area-trapezia",
+      "name": "Spring 2b: Area of Triangles, Parallelograms & Trapezia",
+      "summary": "Calculating areas of 2D shapes, compound shapes, parallelograms, and trapezia using perpendicular heights.",
+      "key_points": [
+        "Area of a triangle = ½ × base × perpendicular height.",
+        "Area of a parallelogram = base × perpendicular height (never use the slanted side length!).",
+        "Area of a trapezium = ½ × (a + b) × h, where a and b are the two parallel sides and h is the perpendicular distance between them.",
+        "For compound shapes, split the shape into rectangles/triangles/trapezia, find each area, and add (or subtract cut-outs)."
+      ],
+      "reference_table": [
+        { "term": "Area of Triangle", "detail": "½ × b × h" },
+        { "term": "Area of Parallelogram", "detail": "b × h (use perpendicular height h)" },
+        { "term": "Area of Trapezium", "detail": "½ × (a + b) × h" },
+        { "term": "Unit conversion trap", "detail": "1 m² = 100 cm × 100 cm = 10,000 cm²" }
+      ],
+      "exam_tip": "Gigi's Tip: Remember the trapezium song: 'Half the sum of the parallel sides, times the distance between them!'",
+      "display_order": 8
+    },
+    {
+      "id": "maths-probability-data",
+      "name": "Summer 1: Probability & Data Handling",
+      "summary": "Theoretical and experimental probability, sample space diagrams, Venn diagrams, scatter graphs, and pie charts.",
+      "key_points": [
+        "Probabilities always lie between 0 and 1. For mutually exclusive events, P(A or B) = P(A) + P(B) and P(not A) = 1 − P(A).",
+        "Expected frequency of an outcome in N trials = Probability × N.",
+        "In a Venn diagram, A ∩ B (intersection) means in BOTH A and B; A ∪ B (union) means in A OR B or both.",
+        "In a Pie Chart, total angle = 360°. Angle for a category = (Category Frequency ÷ Total Frequency) × 360°."
+      ],
+      "reference_table": [
+        { "term": "P(not A)", "detail": "1 − P(A)" },
+        { "term": "Expected number of wins", "detail": "P(win) × Number of trials" },
+        { "term": "Pie Chart Sector Angle", "detail": "(Frequency ÷ Total) × 360°" },
+        { "term": "Scatter Graph Correlation", "detail": "Positive (upward trend), Negative (downward trend), or No correlation" }
+      ],
+      "exam_tip": "Gigi's Tip: Always write probabilities as fractions, decimals, or percentages — NEVER write a probability as a ratio like 1 : 4!",
+      "display_order": 9
+    },
+    {
+      "id": "maths-circles-3d-shapes",
+      "name": "Summer 2: Circles, Sectors & 3D Shapes",
+      "summary": "Circumference and area of circles, arc length and area of sectors, and surface area & volume of prisms and cylinders.",
+      "key_points": [
+        "Circle Circumference: C = πd = 2πr. Circle Area: A = πr² (where r = radius = diameter ÷ 2).",
+        "For a sector with angle θ: Fraction of circle = θ / 360°. Sector Area = (θ/360) × πr², and Arc Length = (θ/360) × 2πr.",
+        "Volume of ANY prism = Area of cross-section × Length. For a cylinder, Volume = πr²h.",
+        "Surface area of a 3D shape is the total area of all its faces (for a cylinder: 2πr² + 2πrh)."
+      ],
+      "reference_table": [
+        { "term": "Circle Area & Circumference", "detail": "Area = πr² | Circumference = πd = 2πr" },
+        { "term": "Sector Area (angle θ)", "detail": "(θ ÷ 360°) × πr²" },
+        { "term": "Volume of a Prism", "detail": "Area of cross-section × Length" },
+        { "term": "Volume of a Cylinder", "detail": "πr²h" }
+      ],
+      "exam_tip": "Gigi's Tip: If a question asks for the PERIMETER of a semicircle or sector, don't forget to add the straight diameter/radii to the curved arc length!",
+      "display_order": 10
+    }
+  ],
+  "questions": [
+    {
+      "id": "maths-rsm-q1",
+      "topic_id": "maths-ratio-scale-multipliers",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "What single decimal multiplier is used to decrease an amount by 18%?",
+      "options": ["0.82", "1.18", "0.18", "8.2"],
+      "answer": "0.82",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "For a percentage decrease of r%, subtract from 100%: 100% − 18% = 82% = 0.82.",
+      "explanation": "100% − 18% = 82%, which as a decimal multiplier is 0.82."
+    },
+    {
+      "id": "maths-rsm-q2",
+      "topic_id": "maths-ratio-scale-multipliers",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "A map has a scale of 1 : 25,000. Two landmarks are 4 cm apart on the map. What is the real-life distance between them in kilometres?",
+      "options": ["1 km", "10 km", "0.25 km", "2.5 km"],
+      "answer": "1 km",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Multiply map distance by the scale factor (4 × 25,000 = 100,000 cm), then divide by 100,000 to convert cm to km.",
+      "explanation": "4 cm × 25,000 = 100,000 cm. Since 100 cm = 1 m and 1,000 m = 1 km, 100,000 cm = 1 km."
+    },
+    {
+      "id": "maths-rsm-q3",
+      "topic_id": "maths-ratio-scale-multipliers",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "Malak and her sister share £72 in the ratio 5 : 3. How much money does Malak receive in pounds? (Write the number only).",
+      "options": [],
+      "answer": "45",
+      "accepted_answers": ["45", "£45", "45.00"],
+      "required_keywords": [],
+      "key_point": "Add the ratio parts (5 + 3 = 8), divide £72 by 8 to find 1 part (£9), then multiply by 5.",
+      "explanation": "Total parts = 5 + 3 = 8. One part = £72 ÷ 8 = £9. Malak gets 5 × £9 = £45."
+    },
+    {
+      "id": "maths-rsm-q4",
+      "topic_id": "maths-ratio-scale-multipliers",
+      "type": "non_mcq",
+      "difficulty": "challenge",
+      "prompt": "Simplify the ratio 45 minutes : 2 hours to its simplest form (write in the form a:b).",
+      "options": [],
+      "answer": "3:8",
+      "accepted_answers": ["3:8", "3 : 8"],
+      "required_keywords": [],
+      "key_point": "Convert both quantities to minutes first (45 mins : 120 mins), then divide by the HCF (15).",
+      "explanation": "2 hours = 120 minutes. The ratio is 45 : 120. Dividing both by 15 gives 3 : 8."
+    },
+    {
+      "id": "maths-isf-q1",
+      "topic_id": "maths-indices-standard-form",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "Simplify fully using the laws of indices: x^5 × x^6 ÷ x^3",
+      "options": ["x^8", "x^14", "x^10", "x^2"],
+      "answer": "x^8",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Add indices when multiplying and subtract when dividing: 5 + 6 − 3 = 8.",
+      "explanation": "x^5 × x^6 = x^11, and x^11 ÷ x^3 = x^(11-3) = x^8."
+    },
+    {
+      "id": "maths-isf-q2",
+      "topic_id": "maths-indices-standard-form",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Which of the following writes 0.00067 in standard form?",
+      "options": ["6.7 × 10^-4", "6.7 × 10^4", "67 × 10^-5", "0.67 × 10^-3"],
+      "answer": "6.7 × 10^-4",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "In standard form A × 10^n, 1 ≤ A < 10. Moving the decimal point 4 places right gives 6.7 × 10^-4.",
+      "explanation": "6.7 satisfies 1 ≤ A < 10, and the decimal point moves 4 places to get from 0.00067 to 6.7, so it is 6.7 × 10^-4."
+    },
+    {
+      "id": "maths-isf-q3",
+      "topic_id": "maths-indices-standard-form",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "Calculate the value of 12^0 + 2^4 (write your answer as a single number).",
+      "options": [],
+      "answer": "17",
+      "accepted_answers": ["17"],
+      "required_keywords": [],
+      "key_point": "Any non-zero number to the power of 0 equals 1 (12^0 = 1), and 2^4 = 16.",
+      "explanation": "12^0 = 1 and 2^4 = 2 × 2 × 2 × 2 = 16. So 1 + 16 = 17."
+    },
+    {
+      "id": "maths-isf-q4",
+      "topic_id": "maths-indices-standard-form",
+      "type": "non_mcq",
+      "difficulty": "challenge",
+      "prompt": "Work out (3 × 10^4) × (2 × 10^3) and write your answer as an ordinary number.",
+      "options": [],
+      "answer": "60000000",
+      "accepted_answers": ["60000000", "60,000,000", "6 × 10^7", "6 x 10^7"],
+      "required_keywords": [],
+      "key_point": "Multiply the front numbers (3 × 2 = 6) and add the powers of 10 (10^4 × 10^3 = 10^7).",
+      "explanation": "3 × 2 = 6 and 10^4 × 10^3 = 10^7. 6 × 10^7 = 60,000,000."
+    },
+    {
+      "id": "maths-cp-q1",
+      "topic_id": "maths-cartesian-plane",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "What are the coordinates of the midpoint of the line segment joining A(2, 5) and B(8, 13)?",
+      "options": ["(5, 9)", "(6, 8)", "(10, 18)", "(3, 4)"],
+      "answer": "(5, 9)",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Midpoint = ((x1 + x2) ÷ 2, (y1 + y2) ÷ 2).",
+      "explanation": "x-midpoint = (2 + 8) ÷ 2 = 5. y-midpoint = (5 + 13) ÷ 2 = 9. So the midpoint is (5, 9)."
+    },
+    {
+      "id": "maths-cp-q2",
+      "topic_id": "maths-cartesian-plane",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "What is the gradient and y-intercept of the line with equation y = 4x - 7?",
+      "options": [
+        "Gradient = 4, y-intercept = (0, -7)",
+        "Gradient = -7, y-intercept = (0, 4)",
+        "Gradient = 4, y-intercept = (0, 7)",
+        "Gradient = -4, y-intercept = (-7, 0)"
+      ],
+      "answer": "Gradient = 4, y-intercept = (0, -7)",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "In y = mx + c, m is the gradient and (0, c) is the y-intercept.",
+      "explanation": "Comparing y = 4x - 7 with y = mx + c shows gradient m = 4 and y-intercept c = -7, i.e. (0, -7)."
+    },
+    {
+      "id": "maths-cp-q3",
+      "topic_id": "maths-cartesian-plane",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "Find the gradient of the straight line passing through (1, 3) and (5, 15) (write the number only).",
+      "options": [],
+      "answer": "3",
+      "accepted_answers": ["3", "m = 3", "m=3"],
+      "required_keywords": [],
+      "key_point": "Gradient = Change in y ÷ Change in x = (y2 − y1) ÷ (x2 − x1).",
+      "explanation": "Gradient = (15 − 3) ÷ (5 − 1) = 12 ÷ 4 = 3."
+    },
+    {
+      "id": "maths-cp-q4",
+      "topic_id": "maths-cartesian-plane",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "Which statement accurately describes the straight lines with equations x = 5 and y = -2?",
+      "options": [
+        "x = 5 is a vertical line cutting the x-axis at 5; y = -2 is a horizontal line cutting the y-axis at -2",
+        "x = 5 is a horizontal line cutting the y-axis at 5; y = -2 is a vertical line cutting the x-axis at -2",
+        "Both x = 5 and y = -2 are diagonal lines passing directly through the origin (0, 0) with gradient 5",
+        "x = 5 is a diagonal line with gradient 5; y = -2 is a steeper diagonal line with a negative gradient of -2"
+      ],
+      "answer": "x = 5 is a vertical line cutting the x-axis at 5; y = -2 is a horizontal line cutting the y-axis at -2",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Lines of the form x = k are vertical (every point has x-coordinate k); lines of the form y = k are horizontal (every point has y-coordinate k).",
+      "explanation": "Every coordinate on x = 5 is (5, y), forming a vertical line through 5 on the x-axis; every coordinate on y = -2 is (x, -2), forming a horizontal line through -2 on the y-axis."
+    },
+    {
+      "id": "maths-cp-q5",
+      "topic_id": "maths-cartesian-plane",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "The midpoint of the line segment joining A(2, 4) and B(x, 10) is M(6, 7). Work out the value of x (write the number only).",
+      "options": [],
+      "answer": "10",
+      "accepted_answers": ["10", "x = 10", "x=10"],
+      "required_keywords": [],
+      "key_point": "Since the x-midpoint is (2 + x) ÷ 2 = 6, double 6 to get 12, then subtract 2 to find x = 10.",
+      "explanation": "From2 to the midpoint 6 is a step of +4 along the x-axis. Adding another +4 from 6 gives x = 10."
+    },
+    {
+      "id": "maths-cp-q6",
+      "topic_id": "maths-cartesian-plane",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Which of the following coordinate points lies on the straight line with equation y = 3x - 2?",
+      "options": [
+        "The point (4, 10) because 3(4) - 2 = 10",
+        "The point (4, 14) because 3(4) + 2 = 14",
+        "The point (2, -8) because 3(-2) - 2 = -8",
+        "The point (10, 4) because 3(4) - 2 = 10"
+      ],
+      "answer": "The point (4, 10) because 3(4) - 2 = 10",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "To test if a point (x, y) lies on a line, substitute the x-coordinate into the equation and check if it produces the y-coordinate.",
+      "explanation": "Substituting x = 4 into y = 3x - 2 gives y = 3(4) - 2 = 12 - 2 = 10, so (4, 10) lies on the line."
+    },
+    {
+      "id": "maths-cp-q7",
+      "topic_id": "maths-cartesian-plane",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Which of the following straight lines is PARALLEL to the line y = 2x + 5?",
+      "options": [
+        "y = 2x - 9 (both lines have gradient m = 2)",
+        "y = 5x + 2 (the gradient and intercept swap)",
+        "y = -2x + 5 (both lines share y-intercept 5)",
+        "y = 0.5x + 5 (the gradient is halved to 0.5)"
+      ],
+      "answer": "y = 2x - 9 (both lines have gradient m = 2)",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Parallel lines always have the exact same gradient m in y = mx + c.",
+      "explanation": "The line y = 2x + 5 has gradient m = 2. Any line with gradient m = 2, such as y = 2x - 9, is parallel to it."
+    },
+    {
+      "id": "maths-cp-q8",
+      "topic_id": "maths-cartesian-plane",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "Calculate the gradient of the downward-sloping line passing through (0, 10) and (4, 2) (write the number only, including any minus sign).",
+      "options": [],
+      "answer": "-2",
+      "accepted_answers": ["-2", "m = -2", "m=-2"],
+      "required_keywords": [],
+      "key_point": "Gradient = (y2 − y1) ÷ (x2 − x1). A line sloping downwards from left to right has a NEGATIVE gradient.",
+      "explanation": "Gradient = (2 − 10) ÷ (4 − 0) = -8 ÷ 4 = -2."
+    },
+    {
+      "id": "maths-cp-q9",
+      "topic_id": "maths-cartesian-plane",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "Write the equation of the straight line with a gradient of 3 that crosses the y-axis at (0, -5) in the form y = mx + c.",
+      "options": [],
+      "answer": "y = 3x - 5",
+      "accepted_answers": ["y = 3x - 5", "y=3x-5", "y = 3x + -5"],
+      "required_keywords": [],
+      "key_point": "Substitute m = 3 and c = -5 directly into y = mx + c to get y = 3x - 5.",
+      "explanation": "With gradient m = 3 and y-intercept c = -5, the equation y = mx + c is y = 3x - 5."
+    },
+    {
+      "id": "maths-cp-q10",
+      "topic_id": "maths-cartesian-plane",
+      "type": "mcq",
+      "difficulty": "challenge",
+      "prompt": "A straight line has the equation 2x + y = 9. What are its gradient and y-intercept when rearranged into the form y = mx + c?",
+      "options": [
+        "Rearranging gives y = -2x + 9, so gradient = -2 and y-intercept = (0, 9)",
+        "Rearranging gives y = 2x + 9, so gradient = 2 and y-intercept = (0, 9)",
+        "Rearranging gives y = 9x - 2, so gradient = 9 and y-intercept = (0, -2)",
+        "Rearranging gives y = -9x + 2, so gradient = -9 and y-intercept = (0, 2)"
+      ],
+      "answer": "Rearranging gives y = -2x + 9, so gradient = -2 and y-intercept = (0, 9)",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Always rearrange the equation to make y the subject (y = mx + c) before reading off the gradient m and y-intercept c.",
+      "explanation": "Subtracting 2x from both sides of 2x + y = 9 gives y = -2x + 9, which has gradient m = -2 and y-intercept (0, 9)."
+    },
+    {
+      "id": "maths-cp-q11",
+      "topic_id": "maths-cartesian-plane",
+      "type": "non_mcq",
+      "difficulty": "challenge",
+      "prompt": "At what value of x does the line y = 2x - 8 cross the x-axis (where y = 0)? (Write the number only).",
+      "options": [],
+      "answer": "4",
+      "accepted_answers": ["4", "x = 4", "x=4", "(4, 0)", "(4,0)"],
+      "required_keywords": [],
+      "key_point": "A line crosses the x-axis when y = 0. Substitute y = 0 into the equation and solve for x.",
+      "explanation": "Setting y = 0 gives 0 = 2x - 8 → 2x = 8 → x = 4, so it crosses the x-axis at (4, 0)."
+    },
+    {
+      "id": "maths-bei-q1",
+      "topic_id": "maths-brackets-equations-inequalities",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Expand and simplify: 5(2x - 3) - 2(x - 4)",
+      "options": ["8x - 7", "8x - 23", "12x - 7", "8x + 7"],
+      "answer": "8x - 7",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Multiply every term inside by the number outside, taking care that -2 × (-4) = +8.",
+      "explanation": "5(2x - 3) = 10x - 15, and -2(x - 4) = -2x + 8. Combining gives 10x - 2x - 15 + 8 = 8x - 7."
+    },
+    {
+      "id": "maths-bei-q2",
+      "topic_id": "maths-brackets-equations-inequalities",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "What are the integer values of n that satisfy the inequality -2 < n ≤ 2?",
+      "options": [
+        "-1, 0, 1, 2",
+        "-2, -1, 0, 1, 2",
+        "-2, -1, 0, 1",
+        "0, 1, 2"
+      ],
+      "answer": "-1, 0, 1, 2",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "< is strictly greater than -2 (so -2 is NOT included), while ≤ 2 includes 2.",
+      "explanation": "Since n > -2 and n ≤ 2, the integers are -1, 0, 1, and 2."
+    },
+    {
+      "id": "maths-bei-q3",
+      "topic_id": "maths-brackets-equations-inequalities",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "Solve the linear equation: 6x - 5 = 2x + 19 (give the value of x).",
+      "options": [],
+      "answer": "6",
+      "accepted_answers": ["6", "x = 6", "x=6"],
+      "required_keywords": [],
+      "key_point": "Subtract 2x from both sides first, then add 5, then divide by 4.",
+      "explanation": "Subtract 2x: 4x - 5 = 19. Add 5: 4x = 24. Divide by 4: x = 6."
+    },
+    {
+      "id": "maths-bei-q4",
+      "topic_id": "maths-brackets-equations-inequalities",
+      "type": "non_mcq",
+      "difficulty": "challenge",
+      "prompt": "Factorise fully: 15x^2 + 10x",
+      "options": [],
+      "answer": "5x(3x + 2)",
+      "accepted_answers": ["5x(3x + 2)", "5x(3x+2)", "5x(2 + 3x)", "5x(2+3x)"],
+      "required_keywords": [],
+      "key_point": "Take out the Highest Common Factor of both the numbers (5) and the algebra (x).",
+      "explanation": "The HCF of 15x² and 10x is 5x. Factorising gives 5x(3x + 2)."
+    },
+    {
+      "id": "maths-bei-q5",
+      "topic_id": "maths-brackets-equations-inequalities",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "Which expression is the correct fully factorised form of 12x - 18?",
+      "options": [
+        "6(2x - 3) — taking out the Highest Common Factor of 6",
+        "2(6x - 9) — taking out a partial common factor of 2 only",
+        "3(4x - 6) — taking out a partial common factor of 3 only",
+        "6(2x - 18) — forgetting to divide the second term by 6"
+      ],
+      "answer": "6(2x - 3) — taking out the Highest Common Factor of 6",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "To factorise completely, divide every term by the Highest Common Factor (HCF) of 12 and 18, which is 6.",
+      "explanation": "Although 2 and 3 are common factors, 6 is the Highest Common Factor: 12x ÷ 6 = 2x and -18 ÷ 6 = -3, giving 6(2x - 3)."
+    },
+    {
+      "id": "maths-bei-q6",
+      "topic_id": "maths-brackets-equations-inequalities",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "Solve the equation 3(x + 4) = 27 to find the value of x (write the number only).",
+      "options": [],
+      "answer": "5",
+      "accepted_answers": ["5", "x = 5", "x=5"],
+      "required_keywords": [],
+      "key_point": "Either expand first (3x + 12 = 27 → 3x = 15 → x = 5) or divide both sides by 3 first (x + 4 = 9 → x = 5).",
+      "explanation": "Dividing both sides by 3 gives x + 4 = 9. Subtracting 4 gives x = 5."
+    },
+    {
+      "id": "maths-bei-q7",
+      "topic_id": "maths-brackets-equations-inequalities",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Expand and simplify the double brackets: (x + 5)(x - 3)",
+      "options": [
+        "x² + 2x - 15",
+        "x² - 2x - 15",
+        "x² + 8x - 15",
+        "x² + 2x + 15"
+      ],
+      "answer": "x² + 2x - 15",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Use FOIL or a grid: x × x = x², x × (-3) = -3x, 5 × x = +5x, and 5 × (-3) = -15. Combine +5x - 3x = +2x.",
+      "explanation": "(x + 5)(x - 3) = x² - 3x + 5x - 15 = x² + 2x - 15."
+    },
+    {
+      "id": "maths-bei-q8",
+      "topic_id": "maths-brackets-equations-inequalities",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "Solve the equation: 4(2x - 1) = 3(x + 7) (write the value of x only).",
+      "options": [],
+      "answer": "5",
+      "accepted_answers": ["5", "x = 5", "x=5"],
+      "required_keywords": [],
+      "key_point": "Expand both brackets first (8x - 4 = 3x + 21), subtract 3x from both sides (5x - 4 = 21), add 4, and divide by 5.",
+      "explanation": "8x - 4 = 3x + 21 → 5x = 25 → x = 5."
+    },
+    {
+      "id": "maths-bei-q9",
+      "topic_id": "maths-brackets-equations-inequalities",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "A rectangle has a length of (2x + 3) cm and a width of (x + 1) cm. Its total perimeter is 32 cm. Which equation and solution correctly find x?",
+      "options": [
+        "6x + 8 = 32, which solves to give x = 4",
+        "3x + 4 = 32, which solves to give x = 9.33",
+        "2x² + 5x + 3 = 32, which solves to give x = 3",
+        "6x + 4 = 32, which solves to give x = 4.67"
+      ],
+      "answer": "6x + 8 = 32, which solves to give x = 4",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Perimeter of a rectangle = 2 × length + 2 × width = 2(2x + 3) + 2(x + 1) = 4x + 6 + 2x + 2 = 6x + 8.",
+      "explanation": "Adding all four sides gives 6x + 8 = 32. Subtracting 8 gives 6x = 24, so x = 4."
+    },
+    {
+      "id": "maths-bei-q10",
+      "topic_id": "maths-brackets-equations-inequalities",
+      "type": "non_mcq",
+      "difficulty": "challenge",
+      "prompt": "Expand and simplify: (x + 4)(x + 6) - x^2 (write your simplified algebraic expression in the form ax + b).",
+      "options": [],
+      "answer": "10x + 24",
+      "accepted_answers": ["10x + 24", "10x+24", "24 + 10x"],
+      "required_keywords": [],
+      "key_point": "(x + 4)(x + 6) expands to x² + 10x + 24; subtracting x² leaves 10x + 24.",
+      "explanation": "(x + 4)(x + 6) = x² + 6x + 4x + 24 = x² + 10x + 24. Subtracting x² leaves 10x + 24."
+    },
+    {
+      "id": "maths-bei-q11",
+      "topic_id": "maths-brackets-equations-inequalities",
+      "type": "non_mcq",
+      "difficulty": "challenge",
+      "prompt": "Solve the fractional linear equation: (3x + 5) / 4 = 8 (write the value of x only).",
+      "options": [],
+      "answer": "9",
+      "accepted_answers": ["9", "x = 9", "x=9"],
+      "required_keywords": [],
+      "key_point": "Multiply both sides by the denominator (4) first to clear the fraction: 3x + 5 = 32.",
+      "explanation": "Multiply both sides by 4: 3x + 5 = 32. Subtract 5: 3x = 27. Divide by 3: x = 9."
+    },
+    {
+      "id": "maths-ineq-q1",
+      "topic_id": "maths-inequalities",
+      "type": "mcq",
+      "difficulty": "foundation",
+      "prompt": "When representing an inequality on a number line, what is the difference between an OPEN circle (○) and a CLOSED/SHADED circle (●)?",
+      "options": [
+        "An open circle ○ is used for < or > (value not included); a closed circle ● is used for ≤ or ≥ (value is included)",
+        "An open circle ○ is used for ≤ or ≥ (value is included); a closed circle ● is used for < or > (value not included)",
+        "An open circle ○ is used only for negative numbers; a closed circle ● is used only for positive whole integers",
+        "An open circle ○ marks the starting origin at zero; a closed circle ● marks where the arrow leaves the number line"
+      ],
+      "answer": "An open circle ○ is used for < or > (value not included); a closed circle ● is used for ≤ or ≥ (value is included)",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Strict inequalities (< and >) use an open circle ○; inclusive inequalities (≤ and ≥) use a closed/shaded circle ●.",
+      "explanation": "Shading the circle ● shows that the boundary number itself satisfies the inequality (≤ or ≥)."
+    },
+    {
+      "id": "maths-ineq-q2",
+      "topic_id": "maths-inequalities",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "Solve the inequality 4x - 7 < 21 (write your answer as an inequality, e.g. x < ...).",
+      "options": [],
+      "answer": "x < 7",
+      "accepted_answers": ["x < 7", "x<7"],
+      "required_keywords": [],
+      "key_point": "Add 7 to both sides (4x < 28), then divide both sides by 4 (x < 7).",
+      "explanation": "4x - 7 < 21 → 4x < 28 → x < 7."
+    },
+    {
+      "id": "maths-ineq-q3",
+      "topic_id": "maths-inequalities",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "What is the LARGEST integer value of x that satisfies the strict inequality 2x + 3 < 15? (Write the number only).",
+      "options": [],
+      "answer": "5",
+      "accepted_answers": ["5", "x = 5", "x=5"],
+      "required_keywords": [],
+      "key_point": "Solving 2x + 3 < 15 gives 2x < 12 → x < 6. Since x is strictly less than 6, the largest integer is 5!",
+      "explanation": "2x < 12 means x < 6. Because 6 is not included (< 6), the largest whole number (integer) less than 6 is 5."
+    },
+    {
+      "id": "maths-ineq-q4",
+      "topic_id": "maths-inequalities",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "A number line has a CLOSED (shaded) circle ● at -3, an OPEN (unshaded) circle ○ at 4, and a line joining them. Which inequality does this show?",
+      "options": [
+        "-3 ≤ x < 4",
+        "-3 < x ≤ 4",
+        "-3 ≤ x ≤ 4",
+        "-3 < x < 4"
+      ],
+      "answer": "-3 ≤ x < 4",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Closed circle ● at -3 means -3 ≤ x; open circle ○ at 4 means x < 4. Together: -3 ≤ x < 4.",
+      "explanation": "The shaded circle at -3 includes -3 (≤), while the open circle at 4 excludes 4 (<), giving -3 ≤ x < 4."
+    },
+    {
+      "id": "maths-ineq-q5",
+      "topic_id": "maths-inequalities",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Solve the linear inequality with unknowns on both sides: 7x - 2 ≥ 3x + 18",
+      "options": [
+        "x ≥ 5 (subtract 3x, add 2, then divide by 4)",
+        "x ≥ 4 (subtract 3x, subtract 2, divide by 4)",
+        "x ≤ 5 (subtract 3x, add 2, and flip the sign)",
+        "x ≥ 1.6 (add 3x to get 10x ≥ 16, divide by 10)"
+      ],
+      "answer": "x ≥ 5 (subtract 3x, add 2, then divide by 4)",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Subtract 3x from both sides (4x - 2 ≥ 18), add 2 (4x ≥ 20), and divide by positive 4 (x ≥ 5).",
+      "explanation": "7x - 2 ≥ 3x + 18 → 4x - 2 ≥ 18 → 4x ≥ 20 → x ≥ 5."
+    },
+    {
+      "id": "maths-ineq-q6",
+      "topic_id": "maths-inequalities",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "How many integer values of n satisfy the compound inequality -3 ≤ n < 3? (Write the count of integers only).",
+      "options": [],
+      "answer": "6",
+      "accepted_answers": ["6", "six", "6 integers"],
+      "required_keywords": [],
+      "key_point": "The integers satisfying -3 ≤ n < 3 are -3, -2, -1, 0, 1, and 2 (6 integers in total).",
+      "explanation": "-3 is included (≤) and 3 is excluded (<), giving the 6 integers: -3, -2, -1, 0, 1, 2."
+    },
+    {
+      "id": "maths-ineq-q7",
+      "topic_id": "maths-inequalities",
+      "type": "mcq",
+      "difficulty": "challenge",
+      "prompt": "What is the correct solution when you solve the inequality 12 - 3x < 27?",
+      "options": [
+        "x > -5 (dividing both sides by -3 flips the inequality sign from < to >)",
+        "x < -5 (dividing both sides by -3 keeps the inequality sign pointing left)",
+        "x > 5 (subtracting 12 from 27 and dividing by +3 gives positive five)",
+        "x < -13 (adding 12 to 27 and dividing by -3 keeps the original symbol)"
+      ],
+      "answer": "x > -5 (dividing both sides by -3 flips the inequality sign from < to >)",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Subtract 12 from both sides to get -3x < 15; dividing by negative 3 (-3) flips < to >, giving x > -5.",
+      "explanation": "Whenever you divide or multiply both sides of an inequality by a negative number (-3), the inequality sign must reverse direction: -3x < 15 → x > -5."
+    },
+    {
+      "id": "maths-ineq-q8",
+      "topic_id": "maths-inequalities",
+      "type": "non_mcq",
+      "difficulty": "challenge",
+      "prompt": "Find the SMALLEST integer value of x that satisfies 5x + 1 > 2x + 13 (write the number only).",
+      "options": [],
+      "answer": "5",
+      "accepted_answers": ["5", "x = 5", "x=5"],
+      "required_keywords": [],
+      "key_point": "Solving 5x + 1 > 2x + 13 gives 3x > 12 → x > 4. The smallest integer strictly greater than 4 is 5.",
+      "explanation": "Subtract 2x and 1: 3x > 12 → x > 4. Since x must be strictly greater than 4, the smallest integer is 5."
+    },
+    {
+      "id": "maths-fpa-q1",
+      "topic_id": "maths-fractions-percentages-averages",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "Work out 3/4 ÷ 9/10 in its simplest form.",
+      "options": ["5/6", "27/40", "6/5", "3/10"],
+      "answer": "5/6",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Keep, Flip, Change: 3/4 ÷ 9/10 = 3/4 × 10/9 = 30/36 = 5/6.",
+      "explanation": "Flip the second fraction and multiply: (3 × 10) / (4 × 9) = 30/36. Divide top and bottom by 6 to get 5/6."
+    },
+    {
+      "id": "maths-fpa-q2",
+      "topic_id": "maths-fractions-percentages-averages",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "Find the median of these seven quiz scores: 14, 9, 18, 11, 7, 15, 12 (write the number only).",
+      "options": [],
+      "answer": "12",
+      "accepted_answers": ["12"],
+      "required_keywords": [],
+      "key_point": "Order the numbers from smallest to largest first (7, 9, 11, 12, 14, 15, 18) and pick the middle value.",
+      "explanation": "In ascending order: 7, 9, 11, 12, 14, 15, 18. The 4th (middle) number is 12."
+    },
+    {
+      "id": "maths-fpa-q3",
+      "topic_id": "maths-fractions-percentages-averages",
+      "type": "non_mcq",
+      "difficulty": "challenge",
+      "prompt": "The mean mass of 4 parcels is 6 kg. When a 5th parcel is added, the mean mass of all 5 parcels becomes 8 kg. What is the mass of the 5th parcel in kg? (Write the number only).",
+      "options": [],
+      "answer": "16",
+      "accepted_answers": ["16", "16 kg", "16kg"],
+      "required_keywords": [],
+      "key_point": "Total = Mean × Count. Find the total of 4 parcels (24 kg) and the total of 5 parcels (40 kg), then subtract.",
+      "explanation": "Total mass of 4 parcels = 4 × 6 = 24 kg. Total mass of 5 parcels = 5 × 8 = 40 kg. Mass of 5th parcel = 40 − 24 = 16 kg."
+    },
+    {
+      "id": "maths-ap-q1",
+      "topic_id": "maths-angles-polygons",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "What is the size of ONE interior angle of a regular octagon (8 sides)?",
+      "options": ["135°", "108°", "120°", "140°"],
+      "answer": "135°",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Exterior angle of a regular octagon = 360° ÷ 8 = 45°, so Interior angle = 180° − 45° = 135°.",
+      "explanation": "Each exterior angle is 360° ÷ 8 = 45°. Since interior + exterior = 180°, each interior angle is 180° − 45° = 135°."
+    },
+    {
+      "id": "maths-ap-q2",
+      "topic_id": "maths-angles-polygons",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "Each exterior angle of a regular polygon is 30°. How many sides does the polygon have? (Write the number only).",
+      "options": [],
+      "answer": "12",
+      "accepted_answers": ["12", "12 sides", "dodecagon"],
+      "required_keywords": [],
+      "key_point": "Number of sides n = 360° ÷ Exterior angle.",
+      "explanation": "Since exterior angles always sum to 360°, n = 360° ÷ 30° = 12 sides."
+    },
+    {
+      "id": "maths-at-q1",
+      "topic_id": "maths-area-trapezia",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "A trapezium has parallel sides of length 7 cm and 11 cm, and a perpendicular height of 5 cm. What is its area?",
+      "options": ["45 cm²", "90 cm²", "38.5 cm²", "55 cm²"],
+      "answer": "45 cm²",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Area of a trapezium = ½ × (a + b) × h.",
+      "explanation": "Area = ½ × (7 + 11) × 5 = ½ × 18 × 5 = 9 × 5 = 45 cm²."
+    },
+    {
+      "id": "maths-at-q2",
+      "topic_id": "maths-area-trapezia",
+      "type": "non_mcq",
+      "difficulty": "foundation",
+      "prompt": "A parallelogram has a base of 9 cm, a slanted side of 6 cm, and a perpendicular height of 4 cm. What is its area in cm²? (Write the number only).",
+      "options": [],
+      "answer": "36",
+      "accepted_answers": ["36", "36 cm^2", "36 cm²", "36cm2"],
+      "required_keywords": [],
+      "key_point": "Area of a parallelogram = base × perpendicular height (ignore the slanted side!).",
+      "explanation": "Area = base × perpendicular height = 9 cm × 4 cm = 36 cm²."
+    },
+    {
+      "id": "maths-pd-q1",
+      "topic_id": "maths-probability-data",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "In a survey of 60 Year 8 students, 15 chose Latin as their favourite subject. If this data is drawn on a pie chart, what angle should represent Latin?",
+      "options": ["90°", "60°", "15°", "45°"],
+      "answer": "90°",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Pie chart sector angle = (Category Frequency ÷ Total Frequency) × 360°.",
+      "explanation": "Angle = (15 ÷ 60) × 360° = ¼ × 360° = 90°."
+    },
+    {
+      "id": "maths-pd-q2",
+      "topic_id": "maths-probability-data",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "A biased spinner lands on Blue with probability 0.3. If Malak spins it 150 times, how many times would she expect it to land on Blue? (Write the number only).",
+      "options": [],
+      "answer": "45",
+      "accepted_answers": ["45", "45 times"],
+      "required_keywords": [],
+      "key_point": "Expected frequency = Probability × Number of trials.",
+      "explanation": "Expected frequency = 0.3 × 150 = 45 times."
+    },
+    {
+      "id": "maths-c3d-q1",
+      "topic_id": "maths-circles-3d-shapes",
+      "type": "mcq",
+      "difficulty": "core",
+      "prompt": "A circle has a diameter of 12 cm. What is its area in terms of π?",
+      "options": ["36π cm²", "144π cm²", "12π cm²", "24π cm²"],
+      "answer": "36π cm²",
+      "accepted_answers": [],
+      "required_keywords": [],
+      "key_point": "Halve the diameter first to find radius r = 6 cm, then use Area = πr².",
+      "explanation": "Radius r = 12 ÷ 2 = 6 cm. Area = π × 6² = 36π cm²."
+    },
+    {
+      "id": "maths-c3d-q2",
+      "topic_id": "maths-circles-3d-shapes",
+      "type": "non_mcq",
+      "difficulty": "core",
+      "prompt": "A triangular prism has a cross-sectional area of 15 cm² and a length of 8 cm. Calculate its volume in cm³ (write the number only).",
+      "options": [],
+      "answer": "120",
+      "accepted_answers": ["120", "120 cm^3", "120 cm³", "120cm3"],
+      "required_keywords": [],
+      "key_point": "Volume of any prism = Area of cross-section × Length.",
+      "explanation": "Volume = 15 cm² × 8 cm = 120 cm³."
+    }
+  ]
+}
